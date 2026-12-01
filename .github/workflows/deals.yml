@@ -1,0 +1,55 @@
+name: 6pm deals
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"   # GitHub often skips scheduled runs; bot.py runs at most once per ~50 min
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (do not post)"
+        default: "0"
+      ping:
+        description: "Only check the Telegram connection"
+        default: "0"
+permissions:
+  contents: write
+concurrency:
+  group: deals
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Get latest state
+        run: git pull -q --ff-only origin main || true
+      - name: Run bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
+          OWNER_CHAT_ID: ${{ vars.OWNER_CHAT_ID }}
+          CONTACT: ${{ vars.CONTACT }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+          PING: ${{ github.event.inputs.ping || '0' }}
+        run: python bot.py
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "deals-bot"
+          git config user.email "deals-bot@users.noreply.github.com"
+          cp state/posted.json /tmp/local_state.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python tools/merge_state.py state/posted.json /tmp/local_state.json > /tmp/merged.json
+            cp /tmp/merged.json state/posted.json
+            git add state/posted.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "state: $(date -u +%FT%TZ)"
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
