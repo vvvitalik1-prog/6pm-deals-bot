@@ -43,7 +43,8 @@ async function handleClient(env, m) {
       await tg(env, "sendMessage", { chat_id: chat, text:
         `Дякуємо за інтерес${title ? " до «" + title + "»" : ""}! 🙌\n\n` +
         "Напишіть, будь ласка, одним повідомленням:\n• розмір\n• ім'я та прізвище\n• місто і номер відділення Нової пошти\n\n" +
-        "Менеджер перевірить наявність і надішле реквізити для оплати тут, у цьому чаті." });
+        "Товар замовляється на ваше ім'я та адресу прямо з іноземного сайту; повернення чи обмін у іноземний магазин " +
+        "ви оформлюєте самостійно.\n\nМенеджер перевірить наявність і надішле реквізити для оплати тут, у цьому чаті." });
       await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
         `🛒 Нове замовлення від ${who(m)} ${tag}\n${title || "товар"}\n${url}\n\nВідповідайте реплаєм на це повідомлення.` });
     } else {
@@ -75,7 +76,10 @@ async function handleOwner(env, m) {
       "Щоб відповісти клієнту, зробіть «Відповісти» (reply) на його повідомлення з позначкою #c…" });
     return;
   }
-  const r = await tg(env, "copyMessage", { chat_id: Number(t[1]), from_chat_id: m.chat.id, message_id: m.message_id });
+  // text goes out as a fresh bot message (no trace of the owner); media is copied anonymously
+  const r = m.text
+    ? await tg(env, "sendMessage", { chat_id: Number(t[1]), text: m.text })
+    : await tg(env, "copyMessage", { chat_id: Number(t[1]), from_chat_id: m.chat.id, message_id: m.message_id });
   await tg(env, "sendMessage", { chat_id: m.chat.id, reply_to_message_id: m.message_id,
     text: r.ok ? "✓ надіслано клієнту" : `✗ не надіслано: ${r.description || "помилка"}` });
 }
