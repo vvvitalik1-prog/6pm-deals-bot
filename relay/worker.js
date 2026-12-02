@@ -45,7 +45,7 @@ async function sendLinkInvoice(env, chat, store, pid, cid) {
   await tg(env, "sendInvoice", {
     chat_id: chat, title: title.length > 32 ? title.slice(0, 31) + "…" : title,
     description: `Пряме посилання на «${title}» в офіційному магазині США + покрокова інструкція, як замовити з доставкою ` +
-      "Новою поштою. Якщо вашого розміру вже немає — напишіть сюди, повернемо Stars.".slice(0, 255),
+      "Новою поштою. Наявність розмірів у магазині змінюється — перевірте розмір у пості перед оплатою.".slice(0, 255),
     payload: `l_${store}_${pid}_${cid}`, currency: "XTR", prices: [{ label: "Посилання на товар", amount: stars }],
   });
 }
@@ -61,7 +61,7 @@ async function deliverLink(env, m) {
     "2. На сайті магазину оберіть розмір і оформіть замовлення як гість, вказавши адресу складу NP Shopping у США.\n" +
     "3. NP Shopping сам зареєструє посилку; доставка до вашого відділення — 1,5–3 тижні.\n" +
     "4. Посилка до €150 — без мита. Повернення чи обмін у магазин ви оформлюєте самостійно.\n\n" +
-    "Якщо вашого розміру вже немає — напишіть сюди, повернемо Stars або підберемо інший товар." });
+    "Посилання — цифровий товар, оплата не повертається. Питання — пишіть сюди." });
   await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
     `💰 Продано посилання (${p.total_amount} ⭐) — ${who(m)} #c${m.chat.id}\n${url}\ncharge: ${p.telegram_payment_charge_id}` });
 }
