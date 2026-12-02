@@ -66,8 +66,22 @@ async function deliverLink(env, m) {
     `💰 Продано посилання (${p.total_amount} ⭐) — ${who(m)} #c${m.chat.id}\n${url}\ncharge: ${p.telegram_payment_charge_id}` });
 }
 
+const PAY_TERMS =
+  "💳 Оплата і умови\n\n" +
+  "• «Посилання — 100 грн» (оплата Telegram Stars) — це цифровий товар: пряме посилання на товар в офіційному " +
+  "іноземному магазині та інструкція, як його замовити. Посилання надсилається одразу після оплати.\n" +
+  "• Наявність розмірів і ціни в іноземному магазині можуть змінитися — перевіряйте розмір у пості перед оплатою.\n" +
+  "• Оскільки посилання передається одразу, оплата за нього не повертається.\n" +
+  "• Замовлення, доставку, повернення чи обмін товару в іноземному магазині ви оформлюєте самостійно.\n\n" +
+  "Якщо посилання не прийшло або є інше питання щодо оплати — напишіть сюди, менеджер відповість.";
+
 async function handleClient(env, m) {
   if (m.successful_payment) return deliverLink(env, m);
+  if (/^\/(paysupport|terms)\b/.test(m.text || "")) {
+    await tg(env, "sendMessage", { chat_id: m.chat.id, text: PAY_TERMS });
+    await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, text: `ℹ️ ${who(m)} #c${m.chat.id} відкрив(ла) /paysupport` });
+    return;
+  }
   const lk = (m.text || "").match(/^\/start\s+l_([a-z0-9]+)_(\d+)_(\d+)/);
   if (lk) return sendLinkInvoice(env, m.chat.id, lk[1], lk[2], lk[3]);
   const chat = m.chat.id;
@@ -132,6 +146,10 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname === "/setup" && url.searchParams.get("key") === env.WEBHOOK_SECRET) {
+      await tg(env, "setMyCommands", { commands: [
+        { command: "start", description: "Почати" },
+        { command: "paysupport", description: "Оплата і умови" },
+        { command: "terms", description: "Умови покупки" }] });
       const r = await tg(env, "setWebhook", { url: `${url.origin}/webhook`, secret_token: env.WEBHOOK_SECRET,
         allowed_updates: ["message", "pre_checkout_query"], drop_pending_updates: true });
       return new Response(JSON.stringify({ ok: r.ok, description: r.description }), { headers: { "content-type": "application/json" } });
