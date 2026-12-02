@@ -168,7 +168,7 @@ export default {
       try {
         const isOwner = String(m.chat.id) === String(env.OWNER_CHAT_ID);
         // the owner pressing "Замовити" sees exactly what a client sees (preview / self-test)
-        if (isOwner && !(m.text || "").startsWith("/start")) await handleOwner(env, m);
+        if (isOwner && !/^\/(start|paysupport|terms)\b/.test(m.text || "")) await handleOwner(env, m);
         else await handleClient(env, m);
       } catch (e) { /* never make Telegram retry forever */ }
     }
