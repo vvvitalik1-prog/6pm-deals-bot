@@ -43,7 +43,7 @@ async function sendLinkInvoice(env, chat, store, pid, cid) {
   const title = (await productTitle(url)) || "Товар зі знижкою";
   const stars = Number(env.LINK_STARS || LINK_STARS_DEFAULT);
   await tg(env, "sendInvoice", {
-    chat_id: chat, title: `Посилання: ${title}`.slice(0, 32),
+    chat_id: chat, title: title.length > 32 ? title.slice(0, 31) + "…" : title,
     description: `Пряме посилання на «${title}» в офіційному магазині США + покрокова інструкція, як замовити з доставкою ` +
       "Новою поштою. Якщо вашого розміру вже немає — напишіть сюди, повернемо Stars.".slice(0, 255),
     payload: `l_${store}_${pid}_${cid}`, currency: "XTR", prices: [{ label: "Посилання на товар", amount: stars }],
