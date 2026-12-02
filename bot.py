@@ -38,6 +38,7 @@ import urllib.request
 CONFIG = {
     "slots": ["sized", "one_size"],
     "posts_per_run": 5,
+    "link_price_uah": 100,                    # shown on the button; charged as LINK_STARS in the relay
     "min_minutes_between_runs": 50,                       # owner decision 2026-12-01
     "max_per_slot": {"sized": 5, "one_size": 2},
     # BUY-FOR-ME service (owner decision 2026-12-01): the channel shows the full price in UAH, the client
@@ -581,6 +582,15 @@ def order_link(item):
     return f"https://t.me/{BOT_USERNAME}?start=o_{store}_{m.group(1)}_{m.group(2)}"
 
 
+def buttons(link):
+    """Two ways to buy: the link only (paid in Telegram Stars) or the full buy-for-me service."""
+    if not link:
+        return {}
+    rows = [[{"text": f"🔗 Посилання — {CONFIG['link_price_uah']} грн", "url": link.replace("start=o_", "start=l_")}],
+            [{"text": "🛒 Замовити під ключ", "url": link}]]
+    return {"reply_markup": json.dumps({"inline_keyboard": rows})}
+
+
 def caption(item, sp, ua):
     if item["slot"] == "one_size":
         size_line = "Без розміру — підійде кожному"
@@ -598,6 +608,8 @@ def caption(item, sp, ua):
         lines.append(f"У США зараз −{round(100 * (1 - item['price'] / item['original']))}% від звичайної ціни")
     flag, country, adj = STORE_COUNTRY.get(item["source"], ("🌍", "закордон", "іноземного"))
     lines += ["", f"{flag} Магазин: {country}",
+              f"🔗 Посилання на товар — {CONFIG['link_price_uah']} грн: замовляєте самі через NP Shopping.",
+              f"🛒 Під ключ — ціна вище: замовимо за вас.",
               f"Оригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного {adj} сайту "
               "і доставляється Новою поштою до вашого відділення за 2–3 тижні.",
               f"Передоплата 100%. Повернення чи обмін у {adj.replace('ого', 'ий')} магазин ви оформлюєте самостійно, "
@@ -765,7 +777,7 @@ def main():
 
 def post_item(item, pr, cap, note, link):
     if True:
-        extra = {"reply_markup": json.dumps({"inline_keyboard": [[{"text": "🛒 Замовити", "url": link}]]})} if link else {}
+        extra = buttons(link)
         photos = (item.get("images") or [])[:CONFIG["photos_per_post"]]
         if len(photos) >= 2:
             media = [{"type": "photo", "media": u} for u in photos]

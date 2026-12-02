@@ -31,7 +31,45 @@ async function productTitle(url) {
   } catch { return null; }
 }
 
+const LINK_STARS_DEFAULT = 120;  // ≈ 100 UAH for the buyer
+
+function productUrl(store, pid, cid) {
+  return STORES[store] ? `${STORES[store]}/product/${pid}/color/${cid}` : null;
+}
+
+async function sendLinkInvoice(env, chat, store, pid, cid) {
+  const url = productUrl(store, pid, cid);
+  if (!url) return;
+  const title = (await productTitle(url)) || "Товар зі знижкою";
+  const stars = Number(env.LINK_STARS || LINK_STARS_DEFAULT);
+  await tg(env, "sendInvoice", {
+    chat_id: chat, title: `Посилання: ${title}`.slice(0, 32),
+    description: `Пряме посилання на «${title}» в офіційному магазині США + покрокова інструкція, як замовити з доставкою ` +
+      "Новою поштою. Якщо вашого розміру вже немає — напишіть сюди, повернемо Stars.".slice(0, 255),
+    payload: `l_${store}_${pid}_${cid}`, currency: "XTR", prices: [{ label: "Посилання на товар", amount: stars }],
+  });
+}
+
+async function deliverLink(env, m) {
+  const p = m.successful_payment;
+  const g = (p.invoice_payload || "").match(/^l_([a-z0-9]+)_(\d+)_(\d+)$/);
+  const url = g && productUrl(g[1], g[2], g[3]);
+  await tg(env, "sendMessage", { chat_id: m.chat.id, disable_web_page_preview: false, text:
+    `✅ Дякуємо за оплату! Ось товар:\n${url}\n\n` +
+    "Як замовити самостійно:\n" +
+    "1. Зареєструйтеся на npshopping.com (Нова пошта) — отримаєте свою адресу складу в США.\n" +
+    "2. На сайті магазину оберіть розмір і оформіть замовлення як гість, вказавши адресу складу NP Shopping у США.\n" +
+    "3. NP Shopping сам зареєструє посилку; доставка до вашого відділення — 1,5–3 тижні.\n" +
+    "4. Посилка до €150 — без мита. Повернення чи обмін у магазин ви оформлюєте самостійно.\n\n" +
+    "Якщо вашого розміру вже немає — напишіть сюди, повернемо Stars або підберемо інший товар." });
+  await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
+    `💰 Продано посилання (${p.total_amount} ⭐) — ${who(m)} #c${m.chat.id}\n${url}\ncharge: ${p.telegram_payment_charge_id}` });
+}
+
 async function handleClient(env, m) {
+  if (m.successful_payment) return deliverLink(env, m);
+  const lk = (m.text || "").match(/^\/start\s+l_([a-z0-9]+)_(\d+)_(\d+)/);
+  if (lk) return sendLinkInvoice(env, m.chat.id, lk[1], lk[2], lk[3]);
   const chat = m.chat.id;
   const tag = `#c${chat}`;
   const text = m.text || "";
@@ -69,6 +107,12 @@ async function handleClient(env, m) {
 
 async function handleOwner(env, m) {
   const ref = m.reply_to_message;
+  if (ref && /^\/refund/.test(m.text || "")) {
+    const c = (ref.text || "").match(/#c(\d+)[\s\S]*charge: (\S+)/);
+    const r = c ? await tg(env, "refundStarPayment", { user_id: Number(c[1]), telegram_payment_charge_id: c[2] }) : { ok: false };
+    await tg(env, "sendMessage", { chat_id: m.chat.id, text: r.ok ? "✓ Stars повернено" : "✗ не вдалося повернути" });
+    return;
+  }
   const src = ref && (ref.text || ref.caption || "");
   const t = src && src.match(/#c(-?\d+)/);
   if (!t) {
@@ -89,7 +133,7 @@ export default {
     const url = new URL(req.url);
     if (url.pathname === "/setup" && url.searchParams.get("key") === env.WEBHOOK_SECRET) {
       const r = await tg(env, "setWebhook", { url: `${url.origin}/webhook`, secret_token: env.WEBHOOK_SECRET,
-        allowed_updates: ["message"], drop_pending_updates: true });
+        allowed_updates: ["message", "pre_checkout_query"], drop_pending_updates: true });
       return new Response(JSON.stringify({ ok: r.ok, description: r.description }), { headers: { "content-type": "application/json" } });
     }
     if (url.pathname !== "/webhook" || req.method !== "POST"
@@ -97,6 +141,10 @@ export default {
       return new Response("ok");
     }
     const upd = await req.json();
+    if (upd.pre_checkout_query) {  // Stars payment: always accept (digital goods delivered right after)
+      await tg(env, "answerPreCheckoutQuery", { pre_checkout_query_id: upd.pre_checkout_query.id, ok: true });
+      return new Response("ok");
+    }
     const m = upd.message;
     if (m && m.chat && m.chat.type === "private") {
       try {
