@@ -559,6 +559,10 @@ def fmt(n):
 BOT_USERNAME = None
 
 
+STORE_COUNTRY = {"6pm": ("🇺🇸", "США", "американського"), "Zappos": ("🇺🇸", "США", "американського"),
+                 "Modivo": ("🇪🇺", "ЄС", "європейського")}
+
+
 def order_link(item):
     """Deep link into the bot: the relay (relay/worker.js) forwards the order to the owner; clients never see the
     owner's account. Payload: o_<store>_<productId>_<colorId>."""
@@ -592,9 +596,11 @@ def caption(item, sp, ua):
         lines.append(f"В офіційних магазинах України: {fmt(ua['price'])} грн (економія {fmt(ua['price'] - sp['price'])} грн)")
     elif item["original"] > item["price"]:
         lines.append(f"У США зараз −{round(100 * (1 - item['price'] / item['original']))}% від звичайної ціни")
-    lines += ["", "🇺🇸 Оригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного "
-              "американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.",
-              "Передоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, "
+    flag, country, adj = STORE_COUNTRY.get(item["source"], ("🌍", "закордон", "іноземного"))
+    lines += ["", f"{flag} Магазин: {country}",
+              f"Оригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного {adj} сайту "
+              "і доставляється Новою поштою до вашого відділення за 2–3 тижні.",
+              f"Передоплата 100%. Повернення чи обмін у {adj.replace('ого', 'ий')} магазин ви оформлюєте самостійно, "
               "тож перевірте розмір перед оплатою."]
     return "\n".join(l for l in lines if l is not None).strip()
 
