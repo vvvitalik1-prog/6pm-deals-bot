@@ -258,6 +258,9 @@ def sixpm_enrich(item):
     imgs = sorted((i for i in style.get("images") or [] if isinstance(i, dict) and i.get("imageId")),
                   key=lambda i: order.get(i.get("type"), 9))
     item["images"] = [f"https://m.media-amazon.com/images/I/{i['imageId']}._AC_SR1000,1000_.jpg" for i in imgs]
+    g = {x.lower() for x in d.get("genders") or []}
+    item["gender"] = ("unisex" if {"women", "men"} <= g else "women" if "women" in g else "men" if "men" in g
+                      else "kids" if g & {"girls", "boys", "kids"} else "")
     item.update(type=ptype, color=style.get("color") or "", sizes=sizes, image=d.get("defaultImageUrl"),
                 slot="one_size" if one_size else "sized")
     return bool(sizes)  # nothing in stock -> skip
@@ -608,8 +611,14 @@ def hashtags(item):
         tags.append("#взуття")
     if item["slot"] == "one_size" or any(w in text for w in GIFT_WORDS):
         tags.append("#подарунки")
-    if re.search(r"kid|toddler|infant|youth", item["name"].lower()):
+    kids = re.search(r"kid|toddler|infant|youth", item["name"].lower()) or item.get("gender") == "kids"
+    main = tags[0]  # #взуття / #одяг / #сумки_аксесуари
+    if kids:
         tags.append("#дитяче")
+    elif main in ("#взуття", "#одяг") and item.get("gender") in ("women", "men"):
+        # split sections by gender: #жіноче_взуття, #чоловічий_одяг ...
+        tags.append({"women": {"#взуття": "#жіноче_взуття", "#одяг": "#жіночий_одяг"},
+                     "men": {"#взуття": "#чоловіче_взуття", "#одяг": "#чоловічий_одяг"}}[item["gender"]][main])
     tags.append("#" + re.sub(r"[^0-9a-zA-Zа-яА-ЯіїєґІЇЄҐ]+", "_", item["brand"]).strip("_"))
     return " ".join(tags)
 
