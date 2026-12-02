@@ -591,6 +591,29 @@ def buttons(link):
     return {"reply_markup": json.dumps({"inline_keyboard": rows})}
 
 
+GIFT_WORDS = ("bag", "tote", "crossbody", "wallet", "backpack", "scarf", "beanie", "hat", "glove", "mitten",
+              "sunglass", "watch", "slipper", "candle", "set", "jewelry", "earring", "necklace", "bracelet")
+
+
+def hashtags(item):
+    """Telegram channels have no topics: hashtags work as clickable sections (tap #подарунки to see all)."""
+    text = f"{item['name']} {item['type']}".lower()
+    tags = []
+    if item["slot"] == "one_size" or any(w in text for w in ("bag", "tote", "crossbody", "backpack", "wallet")):
+        tags.append("#сумки_аксесуари")
+    elif any(w in text for w in ("jacket", "coat", "parka", "hoodie", "sweater", "fleece", "pant", "jean", "dress",
+                                 "shirt", "vest", "clothing")):
+        tags.append("#одяг")
+    else:
+        tags.append("#взуття")
+    if item["slot"] == "one_size" or any(w in text for w in GIFT_WORDS):
+        tags.append("#подарунки")
+    if re.search(r"kid|toddler|infant|youth", item["name"].lower()):
+        tags.append("#дитяче")
+    tags.append("#" + re.sub(r"[^0-9a-zA-Zа-яА-ЯіїєґІЇЄҐ]+", "_", item["brand"]).strip("_"))
+    return " ".join(tags)
+
+
 def caption(item, sp, ua):
     if item["slot"] == "one_size":
         size_line = "Без розміру — підійде кожному"
@@ -613,7 +636,7 @@ def caption(item, sp, ua):
               f"Оригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного {adj} сайту "
               "і доставляється Новою поштою до вашого відділення за 2–3 тижні.",
               f"Передоплата 100%. Повернення чи обмін у {adj.replace('ого', 'ий')} магазин ви оформлюєте самостійно, "
-              "тож перевірте розмір перед оплатою."]
+              "тож перевірте розмір перед оплатою.", "", hashtags(item)]
     return "\n".join(l for l in lines if l is not None).strip()
 
 
