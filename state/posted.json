@@ -81,6 +81,41 @@
    "offer": 5309,
    "key": "sorel slabtown 62 explorer alpine tundra black",
    "name": "SOREL Slabtown 62' Explorer"
+  },
+  "6pm:9965450": {
+   "t": 1796220678,
+   "slot": "sized",
+   "offer": 4399,
+   "key": "ugg classic mini mod chestnut",
+   "name": "UGG Classic Mini Mod"
+  },
+  "6pm:10008032": {
+   "t": 1796220678,
+   "slot": "sized",
+   "offer": 9439,
+   "key": "the north face freedom insulated jacket print new taupe green edge of light print tnf black",
+   "name": "The North Face Freedom Insulated Jacket Print"
+  },
+  "6pm:9601451": {
+   "t": 1796220678,
+   "slot": "sized",
+   "offer": 2379,
+   "key": "the north face antora rain jacket little kid big kid moonstone grey tnf camo small print",
+   "name": "The North Face Antora Rain Jacket (Little Kid/Big Kid)"
+  },
+  "6pm:10064337": {
+   "t": 1796220678,
+   "slot": "sized",
+   "offer": 6399,
+   "key": "dr martens 1460 croco black",
+   "name": "Dr. Martens 1460 Croco"
+  },
+  "6pm:10011782": {
+   "t": 1796220678,
+   "slot": "sized",
+   "offer": 3519,
+   "key": "the north face thermoball hooded jacket toddler tnf black",
+   "name": "The North Face THERMOBALL Hooded Jacket (Toddler)"
   }
  },
  "ua_cache": {
@@ -810,51 +845,57 @@
    }
   },
   "kasta|6pm|ugg classic ultra mini": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|ugg classic ultra mini spotted": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|ugg classic ultra mini plains": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|ugg classic ultra mini sun stitched": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|ugg classic ultra mini sun stitched": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|ugg botanic embroidered skirt": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|ugg botanic embroidered skirt": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|ugg classic ultra mini new heights": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|ugg classic micro": {
-   "t": 1796132497,
-   "ua": null
+   "t": 1796220678,
+   "ua": {
+    "price": 6760.0,
+    "title": "угг мікро замшеві classic micro boot UGG",
+    "href": "https://kasta.ua/uk/product/38449910:623/",
+    "old": null,
+    "source": "Kasta"
+   }
   },
   "kasta|6pm|ugg tasman maxi curly": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|ugg classic ultra stretch cuff": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|ugg tasman ii": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": {
     "price": 3900.0,
     "title": "Дитячі сліпери kids tasman ii (s/n 1019066k),, розмір (us 6), 24.5 см UGG зелені для дівчинки",
@@ -864,19 +905,19 @@
    }
   },
   "kasta|zappos|ugg tasman maxi curly": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|ugg tazz molded": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|ugg tasman spotted": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|ugg lo lowmel": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": {
     "price": 5471.0,
     "title": "UGG Lo Lowmel Sneaker, рожеві, жіночі уггі-кросівки з хутром Vakko (419894962)",
@@ -886,27 +927,27 @@
    }
   },
   "kasta|6pm|timberland allington heights 6\" boots": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|ugg tazz sun stitch": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|naturalizer gem": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|ugg tazz molded": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|naturalizer harmony": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|ugg lowmel spotted": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": {
     "price": 8320.0,
     "title": "угг кросівки з хутром lowmel spotted leopard print UGG",
@@ -920,7 +961,7 @@
    "ua": null
   },
   "kasta|zappos|ugg lo lowmel": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": {
     "price": 5471.0,
     "title": "UGG Lo Lowmel Sneaker, рожеві, жіночі уггі-кросівки з хутром Vakko (419894962)",
@@ -930,101 +971,89 @@
    }
   },
   "kasta|6pm|new balance 574": {
-   "t": 1796132497,
-   "ua": {
-    "price": 4339.0,
-    "title": "Сірі кросівки 574 39 (7) 25 см (U5746O5) New Balance U574_classic сірі",
-    "href": "https://kasta.ua/uk/product/35870105:674/",
-    "old": 6199.0,
-    "source": "Kasta"
-   }
+   "t": 1796220678,
+   "ua": null
   },
   "kasta|6pm|new balance u574v2": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|new balance 574 greens v2": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|ugg lowmel": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|new balance 574 bungee lace": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|new balance 574v1": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|new balance 574 newb hook & loop": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|new balance 574 vulc": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|new balance 530": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": {
     "price": 4549.0,
-    "title": "Сріблясті кросівки 530 40 (7,5) 25,5 см (U530KLA) New Balance U530 сірі",
-    "href": "https://kasta.ua/uk/product/35870137:674/",
+    "title": "Білі кросівки 530 40 (7,5) 25,5 см (U530KLB) New Balance U530 білі",
+    "href": "https://kasta.ua/uk/product/36332947:584/",
     "old": 6499.0,
     "source": "Kasta"
    }
   },
   "kasta|zappos|timberland genuine suede two-tone venetian moccasin slipper": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|new balance 530 bungee": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|timberland genuine suede moccasin with tie slipper": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|new balance 997r": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|steve madden reyes": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|new balance 327": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|new balance u574v2": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|new balance 574 core": {
-   "t": 1796132497,
-   "ua": {
-    "price": 5699.0,
-    "title": "Сірі кросівки 574 Core 37,5 (7) 24 см (WL574EVW) New Balance WL574 сірі",
-    "href": "https://kasta.ua/uk/product/34341257:674/",
-    "old": null,
-    "source": "Kasta"
-   }
+   "t": 1796220678,
+   "ua": null
   },
   "kasta|6pm|new balance 327 spikeless golf shoes": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|new balance 327 new-b hook & loop": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|hoka clifton 10": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": {
     "price": 6100.0,
     "title": "Кросівки One One W Clifton 10 (s/n 1162031 WTLC), Білий, Розмір 40 (US 8.5B), 25 см HOKA білі повсякденні",
@@ -1034,11 +1063,11 @@
    }
   },
   "kasta|zappos|new balance 574 new-b hook-and-loop": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|hoka bondi 7": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": {
     "price": 6200.0,
     "title": "Жіночі кросівки One Bondi 7 1110519 HST, Розмір 42 (US 9.5), 26.5 см, Сірий HOKA сірі повсякденні",
@@ -1048,15 +1077,15 @@
    }
   },
   "kasta|zappos|new balance 574": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|hoka speedgoat 6": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|6pm|skechers go walk arch fit 2.0 - paityn": {
-   "t": 1796132497,
+   "t": 1796220678,
    "ua": null
   },
   "kasta|zappos|new balance 574 core hook & loop": {
@@ -3648,7 +3677,27 @@
   "kasta|6pm|allsaints vivian boots": {
    "t": 1796212477,
    "ua": null
+  },
+  "kasta|6pm|ugg classic mini mod": {
+   "t": 1796220678,
+   "ua": {
+    "price": 10400.0,
+    "title": "УГГ Міні Шкіряні Classic Mini Mod UGG (420105974)",
+    "href": "https://kasta.ua/uk/product/40589288:623/",
+    "old": null,
+    "source": "Kasta"
+   }
+  },
+  "kasta|zappos|ugg classic mini mod": {
+   "t": 1796220678,
+   "ua": {
+    "price": 10400.0,
+    "title": "УГГ Міні Шкіряні Classic Mini Mod UGG (420105974)",
+    "href": "https://kasta.ua/uk/product/40589288:623/",
+    "old": null,
+    "source": "Kasta"
+   }
   }
  },
- "last_run": 1796212477
+ "last_run": 1796220677
 }
