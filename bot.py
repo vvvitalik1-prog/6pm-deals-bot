@@ -71,7 +71,8 @@ CONFIG = {
         "autumn": {"months": [9, 10], "in": ["boot", "jacket", "hoodie", "sneaker", "6 inch", "1460", "fleece"],
                    "off": ["sandal", "slide", "flip", "swim", "tank", "bikini"]},
     },
-    "max_enrich": 30,
+    "max_enrich": 40,
+    "repost_after_days": 10,                  # the same product may come back after this many days
     "excluded_stores": ["amazon", "ebay"],    # owner decision: never use these as suppliers
     "min_margin": 0.40,                        # owner decision 2026-12-01 (was 0.50)
     "min_margin_by_source": {},               # per-source override, e.g. {"Modivo": 0.30}
@@ -88,7 +89,8 @@ CONFIG = {
                     "michael kors crossbody", "michael kors tote", "coach crossbody", "kate spade crossbody",
                     "tory burch crossbody", "herschel backpack", "fjallraven kanken", "the north face backpack",
                     "ugg scarf", "ugg beanie", "oakley sunglasses", "fossil watch", "longchamp le pliage"],
-    "hot_pages_per_query": 1,
+    "hot_pages_per_query": 2,
+    "min_discount_any": 0.35,                 # fallback tier: any UA-sold brand, in season, US discount >= 35%
     "ua_discount": 0.40,
     "max_ratio_to_ua": 0.90,
     "max_lookups": 50,                         # Ukrainian price lookups per run (cached 24h)
@@ -721,9 +723,9 @@ def main():
     order = [x for pair in __import__("itertools").zip_longest(*by_src.values()) for x in pair if x]
     order.sort(key=lambda x: not x["hot"])  # hot models first (stable sort keeps the interleaving)
 
-    recent = {v.get("key") for v in state["posted"].values() if now - v.get("t", 0) < 30 * 86400}
+    recent = {v.get("key") for v in state["posted"].values() if now - v.get("t", 0) < CONFIG["repost_after_days"] * 86400}
     recent |= {re.sub(r"[^a-z0-9]+", " ", (v.get("name") or "").lower()).strip()
-               for v in state["posted"].values() if now - v.get("t", 0) < 30 * 86400}
+               for v in state["posted"].values() if now - v.get("t", 0) < CONFIG["repost_after_days"] * 86400}
     ranked = []
     for item in order:
         if re.sub(r"[^a-z0-9]+", " ", f"{item['brand']} {item['name']}".lower()).strip() in recent:
@@ -756,6 +758,8 @@ def main():
             ranked.append((2, fit, ua["price"] - sp["price"], item, ua))      # proven big saving vs official store
         elif item["hot"] and fit > 0 and disc >= CONFIG["min_discount_no_ua"] and not ua:
             ranked.append((1, fit, disc * item["original"] * usd, item, None))  # big US discount, hot, in season
+        elif fit >= 0 and disc >= CONFIG["min_discount_any"] and not (ua and sp["price"] > ua["price"]):
+            ranked.append((0, fit, disc * item["original"] * usd, item, None))  # fallback: any brand sold in UA
     ranked.sort(key=lambda r: (r[0], r[1], r[2]), reverse=True)
     print(f"ranked {len(ranked)} (with UA saving: {sum(1 for r in ranked if r[0] == 2)}), lookups {lookups}")
 
