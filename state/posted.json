@@ -634,6 +634,34 @@
    "offer": 9559,
    "key": "stuart weitzman val slingback 85 dusty berry",
    "name": "Stuart Weitzman Val Slingback 85"
+  },
+  "6pm:9991416": {
+   "t": 1796394142,
+   "slot": "sized",
+   "offer": 7269,
+   "key": "kate spade new york colby tall heeled boots bone",
+   "name": "Kate Spade New York Colby Tall Heeled Boots"
+  },
+  "6pm:9978660": {
+   "t": 1796394142,
+   "slot": "sized",
+   "offer": 6209,
+   "key": "johnston murphy charlotte knee high boots black",
+   "name": "Johnston & Murphy Charlotte Knee High Boots"
+  },
+  "6pm:10021769": {
+   "t": 1796394142,
+   "slot": "sized",
+   "offer": 5079,
+   "key": "cole haan maggie 75mm booties dark chocolate suede tonal stretknit",
+   "name": "Cole Haan Maggie 75mm Booties"
+  },
+  "6pm:10026321": {
+   "t": 1796394142,
+   "slot": "sized",
+   "offer": 5049,
+   "key": "madewell the lexie ankle boot in haircalf dark carob multi",
+   "name": "Madewell The Lexie Ankle Boot in Haircalf"
   }
  },
  "ua_cache": {
@@ -2833,7 +2861,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden lawrence loafer": {
-   "t": 1796294717,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|steve madden elegant": {
@@ -3703,7 +3731,7 @@
    "ua": null
   },
   "kasta|6pm|naturalizer fae wide calf": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|paige arellia ankle in cosmic embellished": {
@@ -3715,7 +3743,7 @@
    "ua": null
   },
   "kasta|6pm|paige high-rise laurel canyon 32\" seamed beltloops in big sky": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|paige eden top": {
@@ -3735,7 +3763,7 @@
    "ua": null
   },
   "kasta|6pm|allsaints paloma tee": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|tommy bahama ikat stripe midi dress": {
@@ -3747,7 +3775,7 @@
    "ua": null
   },
   "kasta|6pm|naturalizer dovie": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|joe's jeans the mia petite": {
@@ -3763,23 +3791,23 @@
    "ua": null
   },
   "kasta|6pm|joe's jeans the billie cropped in milk": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|paige high-rise brigitte raw hem cuf in white noise distressed": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|paige stella straight 31\\\" seamed beltloops in fascinate destructed": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|allsaints marina iona dress": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|dolce vita gitel": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|eileen fisher jewel neck sweater": {
@@ -3787,7 +3815,7 @@
    "ua": null
   },
   "kasta|zappos|paige arellia ankle in cosmic embellished": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|vince double face v-neck": {
@@ -3795,23 +3823,23 @@
    "ua": null
   },
   "kasta|zappos|dolce vita wixie": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|sam edelman elia": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|franco sarto jayton": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|dolce vita b.ntcd": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|splendid livie stripe pullover": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|kate spade new york bianca heel": {
@@ -3819,7 +3847,7 @@
    "ua": null
   },
   "kasta|zappos|splendid livie stripe pullover": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|splendid simone fringe sweater": {
@@ -3827,7 +3855,7 @@
    "ua": null
   },
   "kasta|zappos|free people morning meadows long-sleeve maxi dress": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|marc fisher ltd hallyn": {
@@ -3835,7 +3863,7 @@
    "ua": null
   },
   "kasta|zappos|dolce vita witny": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|tommy bahama isla sands stripe single pleat": {
@@ -3843,11 +3871,11 @@
    "ua": null
   },
   "kasta|zappos|johnston & murphy space dye full zip": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|paige claudine in lived in crisp white surfside": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|lauren ralph lauren ponte sleeveless sheath dress": {
@@ -3867,7 +3895,7 @@
    "ua": null
   },
   "kasta|6pm|paige leenah 32\" seamed beltloops in stones": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|dolce vita baiden": {
@@ -3903,7 +3931,7 @@
    "ua": null
   },
   "kasta|6pm|marc fisher ltd valena": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|vince oasis-w lace-up shoes": {
@@ -3999,11 +4027,11 @@
    "ua": null
   },
   "kasta|6pm|paige alexis in low key": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|paige sasha 32in in low key": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|herschel supply co. novel carry-on duffel": {
@@ -4011,7 +4039,7 @@
    "ua": null
   },
   "kasta|6pm|eileen fisher willow wedge": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|dolce vita laini": {
@@ -4095,7 +4123,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden dollie": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|naturalizer 27 edit carla": {
@@ -4215,14 +4243,8 @@
    "ua": null
   },
   "kasta|zappos|hoka speedgoat 6 gtx": {
-   "t": 1796244011,
-   "ua": {
-    "price": 6695.0,
-    "title": "Кросівки для бігу ( 1155152 ) M SPEEDGOAT 6 MID GTX 2024 HOKA сірі",
-    "href": "https://kasta.ua/uk/product/39186898:674/",
-    "old": 7725.0,
-    "source": "Kasta"
-   }
+   "t": 1796394142,
+   "ua": null
   },
   "kasta|6pm|crocs classic lined glitter clog": {
    "t": 1796244011,
@@ -4341,7 +4363,7 @@
    }
   },
   "kasta|zappos|crocs batman batmobile classic clog": {
-   "t": 1796276474,
+   "t": 1796394142,
    "ua": {
     "price": 3970.0,
     "title": "Крокси Batman Batmobile Crocs Classic Clog (403302160)",
@@ -4371,7 +4393,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden tallie": {
-   "t": 1796294717,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|herschel supply co. realtree herschel retreat backpack": {
@@ -4391,7 +4413,7 @@
    "ua": null
   },
   "kasta|zappos|ugg tazz spotted": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|steve madden krista": {
@@ -4399,7 +4421,7 @@
    "ua": null
   },
   "kasta|6pm|splendid meadow": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|joe's jeans the mia": {
@@ -4419,7 +4441,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden alluring": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|veronica beard tia lattice": {
@@ -4427,15 +4449,15 @@
    "ua": null
   },
   "kasta|6pm|johnston & murphy brushed button-front knit": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|dolce vita caddile plush": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|6pm|tommy bahama st. lucia wrap pull on skirt": {
-   "t": 1796303151,
+   "t": 1796394142,
    "ua": null
   },
   "kasta|zappos|johnston & murphy emmalynn boat shoes": {
@@ -5733,7 +5755,69 @@
   "kasta|6pm|tommy bahama san lucio island tapestry s/s shirt": {
    "t": 1796388885,
    "ua": null
+  },
+  "kasta|zappos|on cloudmonster": {
+   "t": 1796394142,
+   "ua": {
+    "price": 7821.0,
+    "title": "Кросівки Running CLOUDMONSTER Void White ON комбіновані",
+    "href": "https://kasta.ua/uk/product/34585522:621/",
+    "old": null,
+    "source": "Kasta"
+   }
+  },
+  "kasta|6pm|steve madden adair": {
+   "t": 1796394142,
+   "ua": null
+  },
+  "kasta|6pm|madewell the lexie ankle boot in suede": {
+   "t": 1796394142,
+   "ua": null
+  },
+  "kasta|6pm|madewell the lexie ankle boot in haircalf": {
+   "t": 1796394142,
+   "ua": null
+  },
+  "kasta|zappos|guess funzy": {
+   "t": 1796394142,
+   "ua": null
+  },
+  "kasta|6pm|cole haan originalgrand cityspectre": {
+   "t": 1796394142,
+   "ua": null
+  },
+  "kasta|zappos|joe's jeans knit polo": {
+   "t": 1796394142,
+   "ua": null
+  },
+  "kasta|6pm|cole haan grandpro tennis ii": {
+   "t": 1796394142,
+   "ua": null
+  },
+  "kasta|zappos|nike pegasus 41": {
+   "t": 1796394142,
+   "ua": null
+  },
+  "kasta|6pm|nydj teresa ankle jeans in optic white": {
+   "t": 1796394142,
+   "ua": null
+  },
+  "kasta|6pm|nydj straight triple stitch jeans in vintage white": {
+   "t": 1796394142,
+   "ua": null
+  },
+  "kasta|zappos|steve madden ajay": {
+   "t": 1796394142,
+   "ua": null
+  },
+  "kasta|6pm|lauren ralph lauren ribbed sleeveless mockneck sweater dress": {
+   "t": 1796394142,
+   "ua": null
+  },
+  "kasta|6pm|dolce vita halley-561": {
+   "t": 1796394142,
+   "ua": null
   }
  },
- "last_run": 1796388884
+ "last_run": 1796394142
 }
