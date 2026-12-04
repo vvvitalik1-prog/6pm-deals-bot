@@ -536,6 +536,34 @@
    "offer": 3159,
    "key": "crocs classic clogs glitter chunky sandstone",
    "name": "Crocs Classic Clogs - Glitter"
+  },
+  "6pm:10037519": {
+   "t": 1796377152,
+   "slot": "sized",
+   "offer": 5439,
+   "key": "naturalizer ontime wide calf knee high boots english tea brown leather",
+   "name": "Naturalizer Ontime Wide Calf Knee High Boots"
+  },
+  "6pm:9987401": {
+   "t": 1796377152,
+   "slot": "sized",
+   "offer": 4129,
+   "key": "naturalizer soul naturalizer orchid wide calf boots water repellent black smooth synthetic",
+   "name": "Naturalizer SOUL Naturalizer Orchid - Wide Calf Boots - Water Repellent"
+  },
+  "6pm:9951570": {
+   "t": 1796377152,
+   "slot": "sized",
+   "offer": 3179,
+   "key": "splendid avril button down calypso stripe",
+   "name": "Splendid Avril Button Down"
+  },
+  "6pm:10048288": {
+   "t": 1796377152,
+   "slot": "sized",
+   "offer": 3059,
+   "key": "sanctuary snow bunny statement sweater chalk",
+   "name": "Sanctuary Snow Bunny Statement Sweater"
   }
  },
  "ua_cache": {
@@ -3813,7 +3841,7 @@
    "ua": null
   },
   "kasta|zappos|vince pull-on slip skirt": {
-   "t": 1796203947,
+   "t": 1796377152,
    "ua": null
   },
   "kasta|6pm|paige hr laurel canyon petite in bespoke": {
@@ -3833,7 +3861,7 @@
    "ua": null
   },
   "kasta|zappos|sanctuary only yours ribbed zip sweater": {
-   "t": 1796203947,
+   "t": 1796377152,
    "ua": null
   },
   "kasta|6pm|free people milena mini": {
@@ -3845,7 +3873,7 @@
    "ua": null
   },
   "kasta|zappos|sanctuary haven jacket": {
-   "t": 1796203947,
+   "t": 1796377152,
    "ua": null
   },
   "kasta|6pm|naturalizer think royln x naturalizer: crosswalk boot - water repellent": {
@@ -3857,7 +3885,7 @@
    "ua": null
   },
   "kasta|zappos|eileen fisher airy organic cotton twill cami": {
-   "t": 1796203947,
+   "t": 1796377152,
    "ua": null
   },
   "kasta|zappos|johnston & murphy tristen western bootie": {
@@ -3869,7 +3897,7 @@
    "ua": null
   },
   "kasta|zappos|free people suns out bootcut jumpsuit": {
-   "t": 1796203947,
+   "t": 1796377152,
    "ua": null
   },
   "kasta|6pm|sam edelman reese": {
@@ -3933,7 +3961,7 @@
    "ua": null
   },
   "kasta|zappos|allsaints filippa top": {
-   "t": 1796212477,
+   "t": 1796377152,
    "ua": null
   },
   "kasta|zappos|polo ralph lauren anders leather driver": {
@@ -5027,7 +5055,183 @@
   "kasta|6pm|sanctuary nostalgia embroidered blouse": {
    "t": 1796372314,
    "ua": null
+  },
+  "kasta|6pm|the north face teen glacier full zip hooded jacket": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|steve madden melody": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|steve madden melody": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|michael kors laila medium satchel": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|herschel supply co. settlement backpack diaper bag": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|allsaints aastha fur boat shoes": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|johnston & murphy baldwin penny loafers": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|sanctuary rugby tie front tee": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|sanctuary boho lace top": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|sanctuary greenhouse jacket": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|dolce vita caddie plush": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|sanctuary open knit 1/2 zip sweater": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|vince crew neck sweater tunic": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|free people we the free truro baggy puddle jeans": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|ag stella mid-rise ankle palazzo jeans in indigo shade": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|ag brinley mid-rise straight in carpinteria": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|allsaints luna micro paper bag": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|madewell the perfect vintage wide-leg crop jean": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|dolce vita nedi": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|steve madden westport": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|free people linney velvet mini": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|naturalizer vera": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|free people all you need denim covera": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|free people oracle low rise slim stra": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|michael kors alina flex sling pump": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|ecco zurich buckle ankle boot": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|ag rian super high rise straight jeans in angeleno": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|herschel supply co. little america backpack": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|johnston & murphy five-pocket pants": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|sanctuary snow bunny statement sweater": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|sam edelman shea": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|sanctuary forever striped mock neck": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|sam edelman amelie": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|johnston & murphy lindsey ring slingback": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|marc fisher ltd agustaly": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|tommy bahama cotton clip embellished tier dress": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|steve madden aahron": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|free people farrah western boots": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|dolce vita kanika": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|allsaints lil dress": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|zappos|mizuno pro select fastpitch tpu": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|free people katana mini dress": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|free people kerri mini dress": {
+   "t": 1796377152,
+   "ua": null
+  },
+  "kasta|6pm|clarks emily 2 pearl": {
+   "t": 1796377152,
+   "ua": null
   }
  },
- "last_run": 1796372313
+ "last_run": 1796377151
 }
