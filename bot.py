@@ -671,7 +671,11 @@ def register_link(item, price):
     if not key:
         return False
     body = json.dumps({link_id(item): {"url": item["url"], "title": f"{item['brand']} {model_name(item)}"[:60],
-                                       "store": item.get("store") or item["source"], "price": price}}).encode()
+                                       "store": item.get("store") or item["source"], "price": price,
+                                       "kind": "s" if item["source"] == "Shopify" else "z",
+                                       "color": item.get("color") or "",
+                                       "one_size": item.get("slot") == "one_size",
+                                       "sizes": (item.get("sizes") or [])[:30]}}).encode()
     req = urllib.request.Request(CONFIG["relay_url"] + "/links", data=body,
                                  headers={"X-Links-Key": key, "content-type": "application/json", "User-Agent": UA})
     with urllib.request.urlopen(req, timeout=20) as r:

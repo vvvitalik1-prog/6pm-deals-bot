@@ -41,6 +41,113 @@ async function product(env, pid) {
   return v ? JSON.parse(v) : null;
 }
 
+// Live sizes straight from the store at the moment the client presses the button (owner decision 2026-12-05).
+function sortSizes(a) {
+  const n = (x) => { const m = String(x).match(/\d+(\.\d+)?/); return m ? parseFloat(m[0]) : 999; };
+  const order = ["XXS", "XS", "S", "M", "L", "XL", "XXL", "2XL", "3XL"];
+  return a.sort((x, y) => (order.indexOf(x) >= 0 && order.indexOf(y) >= 0) ? order.indexOf(x) - order.indexOf(y) : n(x) - n(y));
+}
+
+async function liveSizes(p) {
+  const r = await liveSizesRaw(p);
+  return r ? sortSizes(r) : r;
+}
+
+async function liveSizesRaw(p) {
+  try {
+    if (p.one_size) return [];
+    if (p.kind === "s") {  // Shopify: /products/<handle>.js
+      const r = await fetch(p.url.split("?")[0] + ".js", { headers: { "user-agent": "Mozilla/5.0" } });
+      const j = await r.json();
+      const names = (j.options || []).map((o) => String(o.name || o).toLowerCase());
+      const si = names.indexOf("size"), ci = names.indexOf("color");
+      const out = [];
+      for (const v of j.variants || []) {
+        if (!v.available) continue;
+        if (ci >= 0 && p.color && v.options[ci] !== p.color) continue;
+        const size = si >= 0 ? v.options[si] : v.title;
+        if (size && !out.includes(size)) out.push(size);
+      }
+      return out;
+    }
+    if (p.kind === "z" || /6pm\.com|zappos\.com/.test(p.url)) {  // 6pm / Zappos product page
+      const cid = (p.url.match(/\/color\/(\d+)/) || [])[1];
+      const html = await (await fetch(p.url, { headers: { "user-agent": "Mozilla/5.0", "accept-language": "en-US" } })).text();
+      const re = new RegExp(`"colorId":"${cid}","countryOrUnit":"(\\w+)"[^{}]*?"onHand":(\\d+),"sizeLabel":"([^"]+)"[^{}]*?"stockId":"(\\d+)"`, "g");
+      const by = new Map();
+      let m;
+      while ((m = re.exec(html))) {
+        if (Number(m[2]) <= 0) continue;
+        const e = by.get(m[4]) || {};
+        e[m[1]] = m[3];
+        by.set(m[4], e);
+      }
+      const out = [];
+      for (const e of by.values()) {
+        const label = e.EU && e.US ? `EU ${e.EU} / US ${e.US}` : e.US ? `US ${e.US}` : e.EU ? `EU ${e.EU}` : Object.values(e)[0];
+        if (label && !out.includes(label)) out.push(label);
+      }
+      return out;
+    }
+  } catch (e) { /* fall back to the snapshot */ }
+  return null;
+}
+
+function sizeKb(kind, pid, sizes) {
+  const rows = [];
+  for (let i = 0; i < sizes.length && i < 30; i += 3) {
+    rows.push(sizes.slice(i, i + 3).map((sz, k) => ({ text: sz, callback_data: `sz:${kind}:${pid}:${i + k}` })));
+  }
+  return { inline_keyboard: rows };
+}
+
+async function notifyOwner(env, m, chat, kind, pid, p, size) {
+  const tag = `#c${chat}`;
+  const sizeLine = size ? `Розмір: ${size}\n` : "";
+  if (kind === "l") {
+    await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
+      `🔗 Запит на ПОСИЛАННЯ від ${who(m)} ${tag} #p${pid}\n${p.title || ""}\n${sizeLine}${p.url}\n\n` +
+      "Кнопки нижче — швидкі відповіді (✅ Є → рахунок клієнту). Або реплай текстом.",
+      reply_markup: ownerKb(chat, pid, "l") });
+  } else {
+    await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
+      `🛒 Замовлення ПІД КЛЮЧ від ${who(m)} ${tag} #p${pid}\n${p.title || ""}\n${sizeLine}${p.url}\n` +
+      (p.price ? `Ціна в каналі: ${p.price} грн\n` : "") +
+      "\nКнопки нижче — швидкі відповіді; реквізити й інше — реплаєм текстом.",
+      reply_markup: ownerKb(chat, pid, "o") });
+  }
+}
+
+async function afterSize(env, m, chat, kind, pid, p, size) {
+  const name = p.title ? `«${p.title}»` : "товар";
+  const sz = size ? `, розмір ${size}` : "";
+  if (kind === "l") {
+    await tg(env, "sendMessage", { chat_id: chat, text:
+      `Дякуємо! ${name}${sz} 🙌\n\nМенеджер підтвердить наявність, і тут з'явиться рахунок на 100 грн (Telegram Stars). ` +
+      "Після оплати ви отримаєте посилання на товар та інструкцію. Нічого не оплачуйте до підтвердження." });
+  } else {
+    await tg(env, "sendMessage", { chat_id: chat, text:
+      `Дякуємо! ${name}${sz} 🙌\n\nНапишіть, будь ласка, одним повідомленням:\n• ім'я та прізвище\n• місто і номер ` +
+      "відділення Нової пошти\n\nМенеджер підтвердить наявність і надішле реквізити для оплати тут. Нічого не оплачуйте " +
+      "до підтвердження. Повернення чи обмін у іноземний магазин ви оформлюєте самостійно." });
+  }
+  await notifyOwner(env, m, chat, kind, pid, p, size);
+}
+
+async function handleSizeCallback(env, q) {
+  const [, kind, pid, idx] = q.data.split(":");
+  const p = await product(env, pid);
+  const chat = q.message.chat.id;
+  if (!p) return tg(env, "answerCallbackQuery", { callback_query_id: q.id, text: "Товар не знайдено" });
+  const sizes = (await liveSizes(p)) || p.sizes || [];
+  const size = sizes[Number(idx)];
+  await tg(env, "answerCallbackQuery", { callback_query_id: q.id, text: size ? `Розмір ${size}` : "" });
+  if (!size) {
+    return tg(env, "sendMessage", { chat_id: chat, text: "😔 Цей розмір щойно закінчився. Натисніть кнопку під товаром ще раз, щоб побачити актуальні розміри." });
+  }
+  await afterSize(env, { from: q.from }, chat, kind, pid, p, size);
+}
+
 const HOWTO =
   "Як замовити самостійно:\n" +
   "1. Зареєструйтеся на npshopping.com (Нова пошта) — отримаєте свою адресу складу в США.\n" +
@@ -98,28 +205,17 @@ async function handleClient(env, m) {
     const kind = st[1], pid = st[2];
     const p = pid ? await product(env, pid) : null;
     if (kind && p) {
-      const name = p.title ? `«${p.title}»` : "товар";
-      if (kind === "l") {
+      const live = await liveSizes(p);
+      const sizes = live || p.sizes || [];
+      if (p.one_size || (live === null && !sizes.length)) {
+        await afterSize(env, m, chat, kind, pid, p, p.one_size ? "One size" : "");
+      } else if (!sizes.length) {
         await tg(env, "sendMessage", { chat_id: chat, text:
-          `Дякуємо за інтерес до ${name}! 🙌\n\nНапишіть, будь ласка, потрібний розмір.\n\n` +
-          "Менеджер перевірить наявність. Після підтвердження тут з'явиться рахунок на 100 грн (Telegram Stars), " +
-          "а після оплати — посилання на товар та інструкція. Нічого не оплачуйте до підтвердження." });
-        await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
-          `🔗 Запит на ПОСИЛАННЯ від ${who(m)} ${tag} #p${pid}\n${p.title || ""}\n${p.url}\n\n` +
-          "Кнопки нижче — швидкі відповіді (✅ Є → рахунок клієнту). Або реплай текстом.",
-          reply_markup: ownerKb(chat, pid, "l") });
+          `😔 На жаль, «${p.title || "цей товар"}» щойно розібрали — розмірів у наявності вже немає. Слідкуйте за каналом!` });
       } else {
         await tg(env, "sendMessage", { chat_id: chat, text:
-          `Дякуємо за інтерес до ${name}! 🙌\n\n` +
-          "Напишіть, будь ласка, одним повідомленням:\n• розмір\n• ім'я та прізвище\n• місто і номер відділення Нової пошти\n\n" +
-          "Менеджер перевірить наявність і ціну, а потім надішле реквізити для оплати тут. Нічого не оплачуйте до " +
-          "підтвердження. Товар замовляється на ваше ім'я прямо з іноземного сайту; повернення чи обмін у іноземний " +
-          "магазин ви оформлюєте самостійно." });
-        await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
-          `🛒 Замовлення ПІД КЛЮЧ від ${who(m)} ${tag} #p${pid}\n${p.title || ""}\n${p.url}\n` +
-          (p.price ? `Ціна в каналі: ${p.price} грн\n` : "") +
-          "\nКнопки нижче — швидкі відповіді; реквізити й інше — реплаєм текстом.",
-          reply_markup: ownerKb(chat, pid, "o") });
+          `«${p.title || "Товар"}»${p.color ? " (" + p.color + ")" : ""}\n\nОберіть свій розмір — показані лише ті, що ` +
+          "зараз є в наявності на сайті магазину:", reply_markup: sizeKb(kind, pid, sizes) });
       }
     } else {
       await tg(env, "sendMessage", { chat_id: chat, text:
@@ -240,7 +336,8 @@ export default {
       let n = 0;
       for (const [id, v] of Object.entries(items || {})) {
         if (!/^[A-Za-z0-9_-]{4,40}$/.test(id) || !v || !/^https:\/\//.test(v.url || "")) continue;
-        await env.LINKS.put(id, JSON.stringify({ url: v.url, title: v.title || "", store: v.store || "", price: v.price || 0 }),
+        await env.LINKS.put(id, JSON.stringify({ url: v.url, title: v.title || "", store: v.store || "", price: v.price || 0,
+          kind: v.kind || "", color: v.color || "", one_size: !!v.one_size, sizes: (v.sizes || []).slice(0, 30) }),
           { expirationTtl: 60 * 86400 });
         n++;
       }
@@ -252,7 +349,10 @@ export default {
     }
     const upd = await req.json();
     if (upd.callback_query) {
-      try { await handleCallback(env, upd.callback_query); } catch (e) { /* ignore */ }
+      try {
+        if ((upd.callback_query.data || "").startsWith("sz:")) await handleSizeCallback(env, upd.callback_query);
+        else await handleCallback(env, upd.callback_query);
+      } catch (e) { /* ignore */ }
       return new Response("ok");
     }
     if (upd.pre_checkout_query) {  // invoices are sent only after the owner's /ok
