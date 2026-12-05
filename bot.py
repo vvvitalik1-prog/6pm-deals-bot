@@ -47,7 +47,7 @@ CONFIG = {
     "max_per_slot": {"sized": 5, "one_size": 2},
     # BUY-FOR-ME service (owner decision 2026-12-01): the channel shows the full price in UAH, the client
     # pre-pays 100%, the owner orders as a guest and ships via NP Shopping to the client.
-    "service_sources": ["6pm", "Zappos", "Shopify"],  # Modivo excluded: Ukrainians can order there directly
+    "service_sources": ["6pm", "Zappos", "Shopify", "Kasta"],  # Modivo excluded: Ukrainians can order there directly
     # US brand stores on Shopify with an open product feed (tested 2026-12-05, all USD)
     "shopify_stores": {"Steve Madden": "www.stevemadden.com", "Reebok": "www.reebok.com",
                        "Champion": "www.champion.com", "Herschel": "herschel.com", "KEEN": "www.keenfootwear.com",
@@ -56,6 +56,13 @@ CONFIG = {
                        "Frye": "www.thefryecompany.com", "Vince Camuto": "www.vincecamuto.com",
                        "Allbirds": "www.allbirds.com"},
     "shopify_pages": 3,
+    # Ukrainian stores (owner decision 2026-12-05): posted honestly as Ukrainian, bought by the client directly via a
+    # partner link (affiliate template from env AFF_<STORE>, e.g. "https://ad.admitad.com/g/XXXX/?ulp={url}").
+    "kasta_queries": ["ugg", "timberland", "new balance", "puma", "adidas", "nike", "tommy hilfiger", "calvin klein",
+                      "guess", "michael kors", "levis", "columbia", "the north face", "skechers", "crocs", "vans",
+                      "converse", "dr. martens", "birkenstock", "lacoste", "hoka", "asics", "reebok", "under armour"],
+    "kasta_min_discount": 0.40,
+    "kasta_min_price_uah": 800,
     "relay_url": "https://deals-bot-relay.zndeals.workers.dev",
     "commission_pct": 0.10,                   # owner fee, % of goods value
     "commission_min_uah": 400,
@@ -431,7 +438,56 @@ def shopify_items():
     return items
 
 
+def kasta_items():
+    """Kasta.ua search results per brand: current price, old price, in-stock sizes, photo (Ukrainian store)."""
+    items, seen = [], set()
+    for q in CONFIG["kasta_queries"]:
+        try:
+            page = get(f"https://kasta.ua/uk/search/?q={urllib.parse.quote(q)}")
+        except Exception as e:
+            print(f"Kasta {q} failed: {e}", file=sys.stderr)
+            continue
+        tiles = {}
+        for chunk in page.split('href="/uk/product/')[1:]:
+            pid = chunk.split('"', 1)[0].strip("/")
+            t = tiles.setdefault(pid, {"img": None, "title": None, "prices": [], "sizes": []})
+            head = chunk[:6000]
+            img = re.search(r'https://cdn\.kasta\.ua/image/\d+/[^" ]+?\.(?:jpeg|jpg|png|webp)', head)
+            if img and not t["img"]:
+                t["img"] = img.group(0).replace("/image/345/", "/image/1035/")
+            ttl = re.search(r'title="([^"]{8,200})"', head)
+            if ttl and not t["title"]:
+                t["title"] = html.unescape(ttl.group(1))
+            text = html.unescape(re.sub(r"<[^>]+>", " | ", head))
+            if "Оберіть розмір" in text and not t["prices"]:
+                part = text.split("Оберіть розмір:", 1)[1]
+                t["prices"] = [money(x) for x in re.findall(r"([\d\u202f\u00a0 ]{3,})\s*₴", part)][:3]
+                t["sizes"] = re.findall(r'class="button button--white size_item[^"]*"[^>]*>([^<]+)<', head)
+        for pid, t in tiles.items():
+            if pid in seen or not t["title"] or len(t["prices"]) < 2 or not t["sizes"] and "сумк" not in t["title"].lower():
+                continue
+            price, old = t["prices"][0], t["prices"][1]
+            if old <= price or price < CONFIG["kasta_min_price_uah"] or 1 - price / old < CONFIG["kasta_min_discount"]:
+                continue
+            title = re.sub(r"\s*\(\d+\)\s*$", "", t["title"].split("|")[0]).strip()
+            title = re.sub(r"\b(\w[\w'.-]*)(\s+\1\b)+", r"\1", title, flags=re.I)  # "Timberland Timberland"
+            brand = next((b for b in CONFIG["brands_ua"] + [q] if f" {b} " in f" {title.lower()} "), q).title()
+            if q.split()[0] not in title.lower():
+                continue  # search noise
+            seen.add(pid)
+            one = "сумк" in title.lower() or "рюкзак" in title.lower()
+            items.append(make_item(source="Kasta", store="Kasta", id=f"kasta:{pid}", brand=brand, name=title,
+                                   price=price, original=old, currency="UAH", imported=False, domestic=True,
+                                   url=f"https://kasta.ua/uk/product/{pid}/", image=t["img"],
+                                   images=[t["img"]] if t["img"] else [],
+                                   sizes=["One size"] if one else [x.strip() for x in t["sizes"]],
+                                   slot="one_size" if one else "sized", type="Accessories" if one else "Shoes"))
+        time.sleep(1.5)
+    return items
+
+
 SOURCES = {"6pm": (sixpm_items, sixpm_enrich), "Zappos": (zappos_items, sixpm_enrich),
+           "Kasta": (kasta_items, lambda item: True),
            "Shopify": (shopify_items, lambda item: True),
            # "Modivo": (modivo_items, modivo_enrich),  # off: ships from Poland, Ukrainians order it directly
            }
@@ -698,6 +754,17 @@ def order_link(item):
     return f"https://t.me/{BOT_USERNAME}?start=o_{link_id(item)}"
 
 
+def domestic_price(item):
+    return {"price": int(item["price"]), "goods": int(item["price"]), "delivery": 0, "tax": 0, "fee": 0, "kg": 0}
+
+
+def store_link(item):
+    """Direct link to a Ukrainian store. A partner link template can be enabled later via env AFF_<STORE>
+    (e.g. AFF_KASTA="https://ad.admitad.com/g/XXXX/?ulp={url}"); owner 2026-12-05: not yet, plain links only."""
+    tpl = os.environ.get("AFF_" + re.sub(r"[^A-Z0-9]", "", (item.get("store") or item["source"]).upper()), "")
+    return tpl.replace("{url}", urllib.parse.quote(item["url"], safe="")) if "{url}" in tpl else item["url"]
+
+
 def buttons(link):
     """Two ways to buy: the link only (paid in Telegram Stars) or the full buy-for-me service."""
     if not link:
@@ -736,7 +803,20 @@ def hashtags(item):
     return " ".join(tags)
 
 
+def caption_domestic(item):
+    size_line = "Без розміру" if item["slot"] == "one_size" else \
+        "Розміри в наявності: " + (", ".join(item["sizes"][:16]) if item["sizes"] else "уточнюйте на сайті")
+    disc = round(100 * (1 - item["price"] / item["original"])) if item["original"] else 0
+    lines = [f"<b>{html.escape(item['name'])}</b>", html.escape(size_line), "",
+             f"💰 <b>{fmt(item['price'])} грн</b> <s>{fmt(item['original'])} грн</s> (−{disc}%)", "",
+             f"🇺🇦 Магазин: {html.escape(item.get('store') or item['source'])} (Україна). Купуєте напряму в магазині, "
+             "доставка і повернення — за правилами магазину.", "", hashtags(item) + " #Україна"]
+    return "\n".join(lines).strip()
+
+
 def caption(item, sp, ua):
+    if item.get("domestic"):
+        return caption_domestic(item)
     if item["slot"] == "one_size":
         size_line = "Без розміру — підійде кожному"
     else:
@@ -765,6 +845,12 @@ def caption(item, sp, ua):
 
 
 def owner_note(item, sp, ua):
+    if item.get("domestic"):
+        return f"Нове оголошення (Україна): {item['name']}\n{item.get('store')}: {item['url']}\n{fmt(item['price'])} грн (було {fmt(item['original'])})"
+    return owner_note_import(item, sp, ua)
+
+
+def owner_note_import(item, sp, ua):
     return (f"Нове оголошення [{item['slot']}]: {item['brand']} {item['name']} ({item['color']})\n"
             f"{item.get('store') or item['source']}: {item['url']}\n"
             f"Ціна ${item['price']} (звичайна ${item['original']}), вага ≈{sp['kg']} кг\n"
@@ -850,6 +936,10 @@ def main():
             continue
         if item["source"] not in CONFIG["service_sources"]:
             continue
+        if item.get("domestic"):  # Ukrainian store: honest store price, no service price, no UA lookup
+            disc = 1 - item["price"] / item["original"] if item["original"] else 0
+            ranked.append((0, round(disc, 1), -item["price"], item, None))
+            continue
         key = f"{'+'.join(CONFIG['ua_reference'])}|{item['source']}|{query_for(item)}".lower()
         if key in cache:
             ua = cache[key].get("ua")
@@ -894,7 +984,7 @@ def main():
         except Exception as e:
             print(f"enrich failed {item['url']}: {e}", file=sys.stderr)
             continue
-        sp = service_price(item, usd, eur)  # weight by real product type
+        sp = domestic_price(item) if item.get("domestic") else service_price(item, usd, eur)  # real product type
         if ua and (sp["price"] > ua["price"] * (1 - CONFIG["min_saving_vs_ua"])
                    or ua["price"] - sp["price"] < CONFIG["min_saving_uah"]):
             continue
@@ -914,12 +1004,13 @@ def main():
         slot = item["slot"]
         if n:
             time.sleep(4)  # be gentle with Telegram limits
-        cap, note, link = caption(item, pr, ua), owner_note(item, pr, ua), order_link(item)
+        cap, note = caption(item, pr, ua), owner_note(item, pr, ua)
+        link = None if item.get("domestic") else order_link(item)
         if dry:
             print(f"DRY RUN [{slot}]\nphotos: {len(item.get('images') or [])}\n{cap}\n[button] {link}\n---\n{note}\n")
             continue
         try:
-            if not register_link(item, pr["price"]):
+            if not item.get("domestic") and not register_link(item, pr["price"]):
                 print(f"link registration failed for {item['url']}", file=sys.stderr)
                 continue
             msgs = post_item(item, pr, cap, note, link)
@@ -937,7 +1028,8 @@ def main():
 def post_item(item, pr, cap, note, link):
     """Post to the channel; returns where the caption and the order buttons live (for later sold-out edits)."""
     ch = os.environ["TELEGRAM_CHANNEL"]
-    extra = buttons(link)
+    extra = buttons(link) if link else {"reply_markup": json.dumps({"inline_keyboard": [[
+        {"text": f"🛍 Купити на {item.get('store') or item['source']}", "url": store_link(item)}]]})}
     photos = (item.get("images") or [])[:CONFIG["photos_per_post"]]
     msgs = {"cap": None, "btn": None, "kind": None, "btn_text": None}
     if len(photos) >= 2:
@@ -945,7 +1037,7 @@ def post_item(item, pr, cap, note, link):
         media[0].update(caption=cap, parse_mode="HTML")
         res = tg("sendMediaGroup", chat_id=ch, media=json.dumps(media)).get("result") or []
         msgs.update(cap=res[0]["message_id"] if res else None, kind="album")
-        if link:  # albums cannot carry buttons: a short message with the order buttons follows
+        if True:  # albums cannot carry buttons: a short message with the buttons follows
             bt = f"🛒 <b>{html.escape(item['brand'])} {html.escape(model_name(item))}</b> — {fmt(pr['price'])} грн"
             r = tg("sendMessage", chat_id=ch, text=bt, parse_mode="HTML", **extra).get("result") or {}
             msgs.update(btn=r.get("message_id"), btn_text=bt)
@@ -977,6 +1069,9 @@ def still_available(entry):
             ci = names.index("color") if "color" in names else -1
             return any(v.get("available") and (ci < 0 or not color or v["options"][ci] == color)
                        for v in j.get("variants") or [])
+        if entry.get("source") == "Kasta":
+            page = get(url)
+            return "Оберіть розмір" in page or "Додати в кошик" in page
         m = re.search(r"/color/(\d+)", url)
         if not m:
             return None
