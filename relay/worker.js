@@ -164,7 +164,7 @@ async function sendJarRequest(env, chat, pid) {
   const url = `${env.MONO_JAR}${env.MONO_JAR.includes("?") ? "&" : "?"}a=${LINK_PRICE_UAH}&t=${encodeURIComponent(code)}`;
   const r = await tg(env, "sendMessage", { chat_id: chat, disable_web_page_preview: true, text:
     `✅ Наявність підтверджено: «${p.title || "товар"}».\n\nОплатіть ${LINK_PRICE_UAH} грн на банку Monobank:\n${url}\n` +
-    `Код замовлення в коментарі: ${code}\n\n🇺🇦 20% від кожної оплати ми передаємо на ЗСУ.\n\n` +
+    `Код замовлення в коментарі: ${code}\n\n` +
     "Після оплати менеджер перевірить надходження і бот надішле вам посилання на товар." });
   await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, text:
     `💳 Клієнту #c${chat} #p${pid} надіслано банку (код ${code}, ${LINK_PRICE_UAH} грн). Коли гроші надійдуть — натисніть ` +
@@ -176,7 +176,7 @@ async function sendPaidLink(env, chat, pid) {
   const p = await product(env, pid);
   if (!p) return "✗ товар не знайдено";
   const r = await tg(env, "sendMessage", { chat_id: chat, text: `✅ Дякуємо за оплату! Ось товар:\n${p.url}\n\n${HOWTO}` });
-  return r.ok ? "✓ посилання надіслано клієнту (не забудьте 20% на ЗСУ)" : "✗ не надіслано";
+  return r.ok ? "✓ посилання надіслано клієнту" : "✗ не надіслано";
 }
 
 async function sendLinkInvoice(env, chat, pid) {  // Telegram Stars (kept for later; not used now)
