@@ -246,7 +246,7 @@ async function handleClient(env, m) {
       }
     } else {
       await tg(env, "sendMessage", { chat_id: chat, text:
-        "Вітаємо! Тут можна замовити товари з каналу «Брендові знижки: США та Європа». " +
+        "Вітаємо! Тут можна замовити товари з каналу «Бренди зі знижкою». " +
         "Щоб замовити, натисніть кнопку під товаром у каналі." });
     }
     return;
@@ -351,6 +351,8 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname === "/setup" && url.searchParams.get("key") === env.WEBHOOK_SECRET) {
+      await tg(env, "setMyName", { name: "Бренди зі знижкою" });
+      await tg(env, "setMyShortDescription", { short_description: "Замовлення товарів з каналу «Бренди зі знижкою»" });
       await tg(env, "setMyCommands", { commands: [
         { command: "start", description: "Почати" },
         { command: "paysupport", description: "Оплата і умови" },
