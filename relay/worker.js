@@ -149,9 +149,8 @@ async function handleSizeCallback(env, q) {
 }
 
 const HOWTO =
-  "Як замовити: оформіть замовлення на сайті магазину на свою адресу складу NP Shopping у США — покрокова " +
-  "інструкція від Нової пошти: https://npshopping.com/instructions\n" +
-  "Вартість доставки в Україну можна порахувати тут: https://npshopping.com/calculator";
+  "Як замовити: оформіть замовлення на сайті магазину на адресу свого складу в США — будь-яким зручним вам " +
+  "сервісом доставки (форвардером). Якщо користуєтесь NP Shopping, їхня інструкція: https://npshopping.com/instructions";
 
 async function sendLinkInvoice(env, chat, pid) {
   const p = await product(env, pid);
@@ -161,7 +160,7 @@ async function sendLinkInvoice(env, chat, pid) {
   const r = await tg(env, "sendInvoice", {
     chat_id: chat, title: title.length > 32 ? title.slice(0, 31) + "…" : title,
     description: (`Наявність підтверджено. Пряме посилання на «${title}» в офіційному магазині + інструкція, як ` +
-      "замовити з доставкою Новою поштою.").slice(0, 255),
+      "замовити з доставкою в Україну.").slice(0, 255),
     payload: `l_${pid}`, currency: "XTR", prices: [{ label: "Посилання на товар", amount: stars }],
   });
   return r.ok;
