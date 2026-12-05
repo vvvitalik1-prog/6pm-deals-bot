@@ -58,6 +58,9 @@ CONFIG = {
     "fx_buffer": 0.02,                        # card FX vs NBU rate
     "shipping_buffer": 0.15,                  # weight is only estimated before the warehouse weighs it
     "np_registration_usd": 1.0,               # NP Shopping auto-registration fee
+    # store's own US shipping to the NP Shopping warehouse (Delaware: no sales tax). 6pm charged $3.95 on a
+    # $58.50 order (owner's order 2026-12-05); Shopify brand stores usually charge ~$5-8 under their free threshold.
+    "store_shipping_usd": {"6pm": 3.95, "Zappos": 0.0, "Shopify": 7.0},
     "np_domestic_uah": 0,                     # NP Shopping tariff already includes delivery to a branch
     "min_saving_vs_ua": 0.25,                 # vs an official Ukrainian store: client saves >= 25% ...
     "min_saving_uah": 1500,                   # ... and at least this many UAH
@@ -586,7 +589,7 @@ def price_offer(item, ua_price, usd_uah, eur_uah):
 def service_price(item, usd_uah, eur_uah):
     """Full client price for the buy-for-me service (all included), with a breakdown for the owner."""
     fx = usd_uah * (1 + CONFIG["fx_buffer"])
-    goods = item["price"] * fx
+    goods = (item["price"] + CONFIG["store_shipping_usd"].get(item["source"], 5.0)) * fx
     kg = CONFIG["weight_kg"].get(item["type"], CONFIG["weight_kg"]["default"])
     ship = ((CONFIG["shipping_usd_fixed"] + kg * CONFIG["shipping_usd_per_kg"]) * (1 + CONFIG["shipping_buffer"])
             + CONFIG["np_registration_usd"]) * fx + CONFIG["np_domestic_uah"]
