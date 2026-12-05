@@ -106,8 +106,8 @@ async function handleClient(env, m) {
           "а після оплати — посилання на товар та інструкція. Нічого не оплачуйте до підтвердження." });
         await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
           `🔗 Запит на ПОСИЛАННЯ від ${who(m)} ${tag} #p${pid}\n${p.title || ""}\n${p.url}\n\n` +
-          "Перевірте наявність і відповідайте реплаєм:\n/ok — надіслати клієнту рахунок\n/no — товару/розміру немає\n" +
-          "або будь-який текст — відповідь клієнту." });
+          "Кнопки нижче — швидкі відповіді (✅ Є → рахунок клієнту). Або реплай текстом.",
+          reply_markup: ownerKb(chat, pid, "l") });
       } else {
         await tg(env, "sendMessage", { chat_id: chat, text:
           `Дякуємо за інтерес до ${name}! 🙌\n\n` +
@@ -118,7 +118,8 @@ async function handleClient(env, m) {
         await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
           `🛒 Замовлення ПІД КЛЮЧ від ${who(m)} ${tag} #p${pid}\n${p.title || ""}\n${p.url}\n` +
           (p.price ? `Ціна в каналі: ${p.price} грн\n` : "") +
-          "\nПеревірте наявність і відповідайте реплаєм (реквізити, питання) або /no — немає." });
+          "\nКнопки нижче — швидкі відповіді; реквізити й інше — реплаєм текстом.",
+          reply_markup: ownerKb(chat, pid, "o") });
       }
     } else {
       await tg(env, "sendMessage", { chat_id: chat, text:
@@ -129,7 +130,8 @@ async function handleClient(env, m) {
   }
   // any other client message -> owner, tagged
   if (m.text) {
-    await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, text: `💬 ${who(m)} ${tag}:\n${m.text}` });
+    await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, text: `💬 ${who(m)} ${tag}:\n${m.text}`,
+      reply_markup: ownerKb(chat, null, "o") });
   } else {
     const r = await tg(env, "copyMessage", { chat_id: env.OWNER_CHAT_ID, from_chat_id: chat, message_id: m.message_id,
       caption: `💬 ${who(m)} ${tag}${m.caption ? ":\n" + m.caption : ""}` });
@@ -138,6 +140,45 @@ async function handleClient(env, m) {
       await tg(env, "copyMessage", { chat_id: env.OWNER_CHAT_ID, from_chat_id: chat, message_id: m.message_id });
     }
   }
+}
+
+// Quick replies for the owner (inline buttons under every client request/message). Owner decision 2026-12-05.
+const TEMPLATES = {
+  wait: "⏳ Дякуємо! Перевіряємо наявність товару і вашого розміру — відповімо найближчим часом.",
+  size: "📏 Уточніть, будь ласка, розмір (US або EU) і колір, щоб ми перевірили наявність.",
+  no: "😔 На жаль, цього товару або вашого розміру вже немає в наявності. Оплату не списано. " +
+      "Слідкуйте за каналом — нові знижки з'являються щодня.",
+  yes: "✅ Товар і ваш розмір є в наявності! Реквізити для оплати надішлемо наступним повідомленням.",
+  paid: "✅ Оплату отримали, дякуємо! Замовлення оформлено, трек-номер надішлемо, щойно посилка вирушить.",
+  time: "🚚 Доставка — 2–3 тижні до вашого відділення Нової пошти після оплати.",
+  ret: "↩️ Повернення чи обмін у іноземний магазин ви оформлюєте самостійно — підкажемо, як це зробити.",
+  thx: "🙏 Дякуємо за звернення! Якщо будуть питання — пишіть сюди.",
+};
+const LABELS = { ok: "✅ Є → рахунок", yes: "✅ Є в наявності", no: "❌ Немає", wait: "⏳ Перевіряємо",
+  size: "📏 Уточнити розмір", paid: "💳 Оплату отримали", time: "🚚 Терміни", ret: "↩️ Повернення", thx: "🙏 Дякуємо" };
+
+function ownerKb(client, pid, kind) {
+  const b = (a) => ({ text: LABELS[a], callback_data: `${a}:${client}:${pid || "-"}` });
+  const first = kind === "l" && pid ? [b("ok"), b("no")] : [b("yes"), b("no")];
+  return { inline_keyboard: [first, [b("wait"), b("size")], [b("paid"), b("time")], [b("ret"), b("thx")]] };
+}
+
+async function handleCallback(env, q) {
+  if (String(q.from.id) !== String(env.OWNER_CHAT_ID)) {
+    return tg(env, "answerCallbackQuery", { callback_query_id: q.id });
+  }
+  const [action, client, pid] = (q.data || "").split(":");
+  let note;
+  if (action === "ok") {
+    note = (pid && pid !== "-" && await sendLinkInvoice(env, Number(client), pid)) ? "✓ рахунок надіслано" : "✗ товар не знайдено";
+  } else if (TEMPLATES[action]) {
+    const r = await tg(env, "sendMessage", { chat_id: Number(client), text: TEMPLATES[action] });
+    note = r.ok ? `✓ надіслано: ${LABELS[action]}` : `✗ не надіслано: ${r.description || "помилка"}`;
+  } else {
+    note = "невідома дія";
+  }
+  await tg(env, "answerCallbackQuery", { callback_query_id: q.id, text: note });
+  await tg(env, "sendMessage", { chat_id: q.message.chat.id, reply_to_message_id: q.message.message_id, text: note });
 }
 
 async function ack(env, m, text) {
@@ -159,6 +200,10 @@ async function handleOwner(env, m) {
   }
   const client = Number(c[1]);
   const p = src.match(/#p([A-Za-z0-9_-]+)/);
+  if (TEMPLATES[text.replace(/^\//, "")]) {  // e.g. reply "/wait" or "/time"
+    const r = await tg(env, "sendMessage", { chat_id: client, text: TEMPLATES[text.replace(/^\//, "")] });
+    return ack(env, m, r.ok ? "✓ надіслано клієнту" : "✗ не надіслано");
+  }
   if (/^\/ok\b/i.test(text)) {
     if (!p) return ack(env, m, "✗ /ok працює лише як реплай на запит із позначкою #p (запит на посилання).");
     const ok = await sendLinkInvoice(env, client, p[1]);
@@ -186,7 +231,7 @@ export default {
         { command: "paysupport", description: "Оплата і умови" },
         { command: "terms", description: "Умови покупки" }] });
       const r = await tg(env, "setWebhook", { url: `${url.origin}/webhook`, secret_token: env.WEBHOOK_SECRET,
-        allowed_updates: ["message", "pre_checkout_query"], drop_pending_updates: true });
+        allowed_updates: ["message", "pre_checkout_query", "callback_query"], drop_pending_updates: true });
       return new Response(JSON.stringify({ ok: r.ok, description: r.description }), { headers: { "content-type": "application/json" } });
     }
     if (url.pathname === "/links" && req.method === "POST") {
@@ -206,6 +251,10 @@ export default {
       return new Response("ok");
     }
     const upd = await req.json();
+    if (upd.callback_query) {
+      try { await handleCallback(env, upd.callback_query); } catch (e) { /* ignore */ }
+      return new Response("ok");
+    }
     if (upd.pre_checkout_query) {  // invoices are sent only after the owner's /ok
       await tg(env, "answerPreCheckoutQuery", { pre_checkout_query_id: upd.pre_checkout_query.id, ok: true });
       return new Response("ok");
