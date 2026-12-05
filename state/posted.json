@@ -359,6 +359,24 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Long Sleeve Golf Sweatshirt</b> — 2 459 грн"
    },
    "link_id": "ce44e3369df5"
+  },
+  "6pm:9945616": {
+   "t": 1796501583,
+   "slot": "sized",
+   "offer": 3289,
+   "key": "seychelles paloma black",
+   "name": "Seychelles Paloma",
+   "url": "https://www.6pm.com/p/seychelles-paloma-black/product/9945616/color/3",
+   "source": "6pm",
+   "color": "Black",
+   "cap": "<b>Seychelles — Paloma</b>\nКолір: Black\nРозміри: 10\n\n💰 <b>3 289 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Seychelles",
+   "msgs": {
+    "cap": 1210,
+    "btn": 1215,
+    "kind": "album",
+    "btn_text": "🛒 <b>Seychelles Paloma</b> — 3 289 грн"
+   },
+   "link_id": "c391e8c8d318"
   }
  },
  "ua_cache": {
@@ -1588,14 +1606,8 @@
    }
   },
   "kasta|6pm|crocs classic clogs": {
-   "t": 1796414128,
-   "ua": {
-    "price": 2514.0,
-    "title": "Сабо крокси Crocs Classic Crush Butterfly Clogs (273901187)",
-    "href": "https://kasta.ua/uk/product/16715093:584/",
-    "old": 3299.0,
-    "source": "Kasta"
-   }
+   "t": 1796501583,
+   "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal bex": {
    "t": 1796494749,
@@ -1606,7 +1618,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic clogs with floral cut out design": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal flower": {
@@ -1628,35 +1640,35 @@
    "ua": null
   },
   "kasta|6pm|crocs classic clogs - seasonal graphic": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 women's nappa leather lace up boots": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs classic unfurgettable clogs": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 women's patent leather lace up boots": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs classic frosted clog": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 nappa leather lace up boots": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs classic buckle clogs": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal max": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs classic clogs - glitter": {
@@ -1672,15 +1684,15 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 hardware": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs classic stacked clogs platform sneakers": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs animal crossing classic clogs": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 frill": {
@@ -1692,11 +1704,11 @@
    "ua": null
   },
   "kasta|6pm|crocs classic glitter clogs": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 serena zip": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs classic crafted vegan suede clogs": {
@@ -1704,15 +1716,15 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal warm lined": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs classic crafted canvas clogs": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 leather lace-up boots": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": {
     "price": 10879.0,
     "title": "Черевики 11822207 1460 Smooth Leather Lace Up Boots 8 люверсів зелені Dr. Martens (409903340)",
@@ -1726,7 +1738,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 vegan 8-eye boot": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs classic lined glitter clogs": {
@@ -1734,15 +1746,15 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 warmwair grizzly leather boots": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs classic peppa pig clogs": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 smooth leather boots": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": {
     "price": 10879.0,
     "title": "Черевики 11822207 1460 Smooth Leather Lace Up Boots 8 люверсів зелені Dr. Martens (409903340)",
@@ -1756,7 +1768,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 crazy horse leather boots": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs bluey classic clogs": {
@@ -1764,7 +1776,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal deboss floral": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs squishmallows classic clogs": {
@@ -1782,17 +1794,17 @@
    }
   },
   "kasta|6pm|crocs classic platform clog": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": {
     "price": 2199.0,
-    "title": "Крокси Crocs Classic Platform Clog (303899387)",
-    "href": "https://kasta.ua/uk/product/19592686:702/",
+    "title": "Крокси Crocs Classic Platform Clog (303899390)",
+    "href": "https://kasta.ua/uk/product/19592686:584/",
     "old": 2900.0,
     "source": "Kasta"
    }
   },
   "kasta|6pm|crocs toy story classic clog": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 ltt fl": {
@@ -1800,11 +1812,11 @@
    "ua": null
   },
   "kasta|6pm|crocs classic coca-cola clogs": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 j": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|ugg tasman ii spotted": {
@@ -1830,43 +1842,43 @@
    }
   },
   "kasta|6pm|crocs classic i am clogs": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs classic star wars grogu clog": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 t": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs shrek classic clog": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 y": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs star wars classic clogs": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 sr 8-eye boots": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs spongebob squarepants classic clog": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 quad harness": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|crocs classic all-terrain clogs - camo graphics": {
@@ -1904,7 +1916,7 @@
    }
   },
   "kasta|6pm|crocs cocomelon classic clog": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|saucony shadow 5000": {
@@ -2688,7 +2700,7 @@
    "ua": null
   },
   "kasta|6pm|columbia bugaboo v pant": {
-   "t": 1796414128,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|6pm|kate spade new york duo crinkle metallic leather crossbody bag": {
@@ -3080,7 +3092,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic lined clogs": {
-   "t": 1796398820,
+   "t": 1796501583,
    "ua": {
     "price": 2990.0,
     "title": "Жіночі крокси утеплені Сині Classic Lined Clogs Navy Crocs (349724285)",
@@ -5732,11 +5744,11 @@
    "ua": null
   },
   "kasta|zappos|steve madden monnet": {
-   "t": 1796409934,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|steve madden ripper": {
-   "t": 1796409934,
+   "t": 1796501583,
    "ua": null
   },
   "kasta|zappos|steve madden zephyr": {
@@ -7908,8 +7920,36 @@
   "kasta|shopify|reebok women's club c double revenge shoes": {
    "t": 1796498380,
    "ua": null
+  },
+  "kasta|shopify|reebok men's viva speed shoes": {
+   "t": 1796501583,
+   "ua": null
+  },
+  "kasta|shopify|reebok technical running cap with drawcord": {
+   "t": 1796501583,
+   "ua": null
+  },
+  "kasta|shopify|reebok men's zignition running shoes": {
+   "t": 1796501583,
+   "ua": null
+  },
+  "kasta|shopify|reebok men's phase advantage tennis shoes": {
+   "t": 1796501583,
+   "ua": null
+  },
+  "kasta|shopify|reebok pump omni zone ii retro basketball shoes": {
+   "t": 1796501583,
+   "ua": null
+  },
+  "kasta|shopify|reebok nano 2.0 training shoes": {
+   "t": 1796501583,
+   "ua": null
+  },
+  "kasta|shopify|reebok women's energen lux running shoes": {
+   "t": 1796501583,
+   "ua": null
   }
  },
- "last_run": 1796498379,
+ "last_run": 1796501582,
  "last_loud": "2026-12-05"
 }
