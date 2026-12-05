@@ -107,7 +107,7 @@ async function notifyOwner(env, m, chat, kind, pid, p, size) {
   if (kind === "l") {
     await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
       `🔗 Запит на ПОСИЛАННЯ від ${who(m)} ${tag} #p${pid}\n${p.title || ""}\n${sizeLine}${p.url}\n\n` +
-      "Кнопки нижче — швидкі відповіді (✅ Є → рахунок клієнту). Або реплай текстом.",
+      "Кнопки нижче — швидкі відповіді (✅ Є → клієнт отримає банку на 100 грн). Або реплай текстом.",
       reply_markup: ownerKb(chat, pid, "l") });
   } else {
     await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
@@ -123,8 +123,8 @@ async function afterSize(env, m, chat, kind, pid, p, size) {
   const sz = size ? `, розмір ${size}` : "";
   if (kind === "l") {
     await tg(env, "sendMessage", { chat_id: chat, text:
-      `Дякуємо! ${name}${sz} 🙌\n\nМенеджер підтвердить наявність, і тут з'явиться рахунок на 100 грн (Telegram Stars). ` +
-      "Після оплати ви отримаєте посилання на товар та інструкцію. Нічого не оплачуйте до підтвердження." });
+      `Дякуємо! ${name}${sz} 🙌\n\nМенеджер підтвердить наявність, і тут з'явиться посилання на оплату 100 грн ` +
+      "(банка Monobank, 20% — на ЗСУ). Після оплати ви отримаєте посилання на товар. Нічого не оплачуйте до підтвердження." });
   } else {
     await tg(env, "sendMessage", { chat_id: chat, text:
       `Дякуємо! ${name}${sz} 🙌\n\nНапишіть, будь ласка, одним повідомленням:\n• ім'я та прізвище\n• місто і номер ` +
@@ -152,7 +152,34 @@ const HOWTO =
   "Як замовити: оформіть замовлення на сайті магазину на адресу свого складу в США — будь-яким зручним вам " +
   "сервісом доставки (форвардером). Якщо користуєтесь NP Shopping, їхня інструкція: https://npshopping.com/instructions";
 
-async function sendLinkInvoice(env, chat, pid) {
+// Payment for a link: Monobank jar (owner decision 2026-12-05), 20% of every payment goes to the Armed Forces.
+// The owner checks the jar and presses "💳 Отримали → посилання"; the bot then sends the link.
+const LINK_PRICE_UAH = 100;
+
+async function sendJarRequest(env, chat, pid) {
+  const p = await product(env, pid);
+  if (!p) return "✗ товар не знайдено";
+  if (!env.MONO_JAR) return "✗ не налаштовано банку (MONO_JAR)";
+  const code = `${pid.slice(0, 6)}-${String(chat).slice(-4)}`;
+  const url = `${env.MONO_JAR}${env.MONO_JAR.includes("?") ? "&" : "?"}a=${LINK_PRICE_UAH}&t=${encodeURIComponent(code)}`;
+  const r = await tg(env, "sendMessage", { chat_id: chat, disable_web_page_preview: true, text:
+    `✅ Наявність підтверджено: «${p.title || "товар"}».\n\nОплатіть ${LINK_PRICE_UAH} грн на банку Monobank:\n${url}\n` +
+    `Код замовлення в коментарі: ${code}\n\n🇺🇦 20% від кожної оплати ми передаємо на ЗСУ.\n\n` +
+    "Після оплати менеджер перевірить надходження і бот надішле вам посилання на товар." });
+  await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, text:
+    `💳 Клієнту #c${chat} #p${pid} надіслано банку (код ${code}, ${LINK_PRICE_UAH} грн). Коли гроші надійдуть — натисніть ` +
+    "кнопку нижче.", reply_markup: { inline_keyboard: [[{ text: "💳 Отримали → посилання", callback_data: `lp:${chat}:${pid}` }]] } });
+  return r.ok ? "✓ клієнту надіслано банку" : "✗ не надіслано";
+}
+
+async function sendPaidLink(env, chat, pid) {
+  const p = await product(env, pid);
+  if (!p) return "✗ товар не знайдено";
+  const r = await tg(env, "sendMessage", { chat_id: chat, text: `✅ Дякуємо за оплату! Ось товар:\n${p.url}\n\n${HOWTO}` });
+  return r.ok ? "✓ посилання надіслано клієнту (не забудьте 20% на ЗСУ)" : "✗ не надіслано";
+}
+
+async function sendLinkInvoice(env, chat, pid) {  // Telegram Stars (kept for later; not used now)
   const p = await product(env, pid);
   if (!p) return false;
   const title = p.title || "Товар зі знижкою";
@@ -180,7 +207,8 @@ async function deliverLink(env, m) {
 const PAY_TERMS =
   "💳 Оплата і умови\n\n" +
   "• Спершу менеджер перевіряє наявність товару і вашого розміру. Нічого не оплачуйте до підтвердження.\n" +
-  "• «Посилання — 100 грн» (Telegram Stars): після підтвердження наявності ви отримуєте рахунок; після оплати — " +
+  "• «Посилання — 100 грн»: після підтвердження наявності ви отримуєте посилання на банку Monobank (20% від кожної " +
+  "оплати передаємо на ЗСУ); після оплати — " +
   "пряме посилання на товар в офіційному іноземному магазині та інструкцію, як його замовити. Це цифровий товар, " +
   "оплата за нього не повертається.\n" +
   "• «Під ключ»: менеджер підтверджує наявність і ціну, потім надсилає реквізити; ми замовляємо товар на ваше ім'я.\n" +
@@ -249,7 +277,7 @@ const TEMPLATES = {
   ret: "↩️ Повернення чи обмін у іноземний магазин ви оформлюєте самостійно.",
   thx: "🙏 Дякуємо за звернення!",
 };
-const LABELS = { ok: "✅ Є → рахунок", yes: "✅ Є в наявності", no: "❌ Немає", wait: "⏳ Перевіряємо",
+const LABELS = { ok: "✅ Є → банка на оплату", yes: "✅ Є в наявності", no: "❌ Немає", wait: "⏳ Перевіряємо",
   size: "📏 Уточнити розмір", paid: "💳 Оплату отримали", time: "🚚 Терміни", ret: "↩️ Повернення", thx: "🙏 Дякуємо" };
 
 function ownerKb(client, pid, kind) {
@@ -265,7 +293,9 @@ async function handleCallback(env, q) {
   const [action, client, pid] = (q.data || "").split(":");
   let note;
   if (action === "ok") {
-    note = (pid && pid !== "-" && await sendLinkInvoice(env, Number(client), pid)) ? "✓ рахунок надіслано" : "✗ товар не знайдено";
+    note = pid && pid !== "-" ? await sendJarRequest(env, Number(client), pid) : "✗ товар не знайдено";
+  } else if (action === "lp") {
+    note = await sendPaidLink(env, Number(client), pid);
   } else if (TEMPLATES[action]) {
     const r = await tg(env, "sendMessage", { chat_id: Number(client), text: TEMPLATES[action] });
     note = r.ok ? `✓ надіслано: ${LABELS[action]}` : `✗ не надіслано: ${r.description || "помилка"}`;
@@ -301,8 +331,7 @@ async function handleOwner(env, m) {
   }
   if (/^\/ok\b/i.test(text)) {
     if (!p) return ack(env, m, "✗ /ok працює лише як реплай на запит із позначкою #p (запит на посилання).");
-    const ok = await sendLinkInvoice(env, client, p[1]);
-    return ack(env, m, ok ? "✓ клієнту надіслано рахунок" : "✗ не вдалося: товар не знайдено");
+    return ack(env, m, await sendJarRequest(env, client, p[1]));
   }
   if (/^\/no\b/i.test(text)) {
     await tg(env, "sendMessage", { chat_id: client, text:
