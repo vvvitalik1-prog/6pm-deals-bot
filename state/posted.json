@@ -921,6 +921,20 @@
    "offer": 2759,
    "key": "madewell marl cozy cotton stevie crew sweater heather dusk grey marl",
    "name": "Madewell Marl Cozy Cotton Stevie Crew Sweater"
+  },
+  "6pm:10026988": {
+   "t": 1796464596,
+   "slot": "sized",
+   "offer": 3419,
+   "key": "sorel kinetic impact wedge honest beige sea salt",
+   "name": "SOREL Kinetic Impact Wedge"
+  },
+  "6pm:9977589": {
+   "t": 1796464596,
+   "slot": "sized",
+   "offer": 3009,
+   "key": "sam edelman harper cozy oat light oat nature mist shearling",
+   "name": "Sam Edelman Harper Cozy"
   }
  },
  "ua_cache": {
@@ -4192,7 +4206,7 @@
    "ua": null
   },
   "kasta|zappos|vince pull-on slip skirt": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|6pm|paige hr laurel canyon petite in bespoke": {
@@ -4224,7 +4238,7 @@
    "ua": null
   },
   "kasta|zappos|sanctuary haven jacket": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|6pm|naturalizer think royln x naturalizer: crosswalk boot - water repellent": {
@@ -4236,7 +4250,7 @@
    "ua": null
   },
   "kasta|zappos|eileen fisher airy organic cotton twill cami": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|johnston & murphy tristen western bootie": {
@@ -4248,7 +4262,7 @@
    "ua": null
   },
   "kasta|zappos|free people suns out bootcut jumpsuit": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|6pm|sam edelman reese": {
@@ -4312,7 +4326,7 @@
    "ua": null
   },
   "kasta|zappos|allsaints filippa top": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|polo ralph lauren anders leather driver": {
@@ -5128,7 +5142,7 @@
    "ua": null
   },
   "kasta|6pm|naturalizer soul naturalizer respect": {
-   "t": 1796359409,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|6pm|dolce vita hellen pearl": {
@@ -5198,15 +5212,15 @@
    "ua": null
   },
   "kasta|zappos|ag adria low rise baggy wide leg in mondrian": {
-   "t": 1796366914,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|free people maddie printed tunic": {
-   "t": 1796366914,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|calvin klein gwena": {
-   "t": 1796366914,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|steve madden lucia": {
@@ -5274,7 +5288,7 @@
    "ua": null
   },
   "kasta|zappos|ag saige mid-rise wide leg in luminance": {
-   "t": 1796366914,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|dolce vita notice": {
@@ -5342,7 +5356,7 @@
    "ua": null
   },
   "kasta|zappos|nydj denim jacket": {
-   "t": 1796372314,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|sam edelman louisa": {
@@ -5350,11 +5364,11 @@
    "ua": null
   },
   "kasta|zappos|ag sydney mid-rise stovepipe in recoup": {
-   "t": 1796372314,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|sam edelman arlo": {
-   "t": 1796372314,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|6pm|cole haan camea lug loafer": {
@@ -5390,7 +5404,7 @@
    "ua": null
   },
   "kasta|6pm|nydj petite sheri ankle fray hem in ballet": {
-   "t": 1796372314,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|6pm|sanctuary better days blouse": {
@@ -5406,19 +5420,19 @@
    "ua": null
   },
   "kasta|6pm|steve madden melody": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|steve madden melody": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|michael kors laila medium satchel": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|herschel supply co. settlement backpack diaper bag": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|allsaints aastha fur boat shoes": {
@@ -5426,15 +5440,15 @@
    "ua": null
   },
   "kasta|zappos|johnston & murphy baldwin penny loafers": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|sanctuary rugby tie front tee": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|sanctuary boho lace top": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|sanctuary greenhouse jacket": {
@@ -5442,7 +5456,7 @@
    "ua": null
   },
   "kasta|6pm|dolce vita caddie plush": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|sanctuary open knit 1/2 zip sweater": {
@@ -5450,7 +5464,7 @@
    "ua": null
   },
   "kasta|zappos|vince crew neck sweater tunic": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|free people we the free truro baggy puddle jeans": {
@@ -5462,7 +5476,7 @@
    "ua": null
   },
   "kasta|zappos|ag brinley mid-rise straight in carpinteria": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|allsaints luna micro paper bag": {
@@ -5474,7 +5488,7 @@
    "ua": null
   },
   "kasta|zappos|dolce vita nedi": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|steve madden westport": {
@@ -5514,7 +5528,7 @@
    "ua": null
   },
   "kasta|6pm|johnston & murphy five-pocket pants": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|6pm|sanctuary snow bunny statement sweater": {
@@ -5526,7 +5540,7 @@
    "ua": null
   },
   "kasta|6pm|sanctuary forever striped mock neck": {
-   "t": 1796377152,
+   "t": 1796464596,
    "ua": null
   },
   "kasta|zappos|sam edelman amelie": {
@@ -7312,7 +7326,99 @@
   "kasta|zappos|franco sarto alberta trendy": {
    "t": 1796460955,
    "ua": null
+  },
+  "kasta|6pm|cole haan greenwich chelsea waterproof": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|johnston & murphy cormac cap toe": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|veronica beard moritz": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|johnston & murphy addison buckle strap wedge": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|eileen fisher spell": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|seychelles kipper": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|seychelles musical v": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|sam edelman linnie": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|madewell midrise kick out with patch pocket in lenoir wash": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|sorel kinetic impact wedge": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|sanctuary reversible fur liner": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|sanctuary there she goes blouse": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|marc fisher ltd agusta": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|marc fisher ltd garissa": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|sam edelman lila": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|stuart weitzman alyssa wedge": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|marc fisher ltd itzia": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|splendid maria bobble cardigan": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|sam edelman pippy": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|sam edelman harper cozy": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|marc fisher ltd amellie": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|zappos|marc fisher ltd amellie": {
+   "t": 1796464596,
+   "ua": null
+  },
+  "kasta|6pm|nydj drawstring teresa wide leg": {
+   "t": 1796464596,
+   "ua": null
   }
  },
- "last_run": 1796460954
+ "last_run": 1796464595
 }
