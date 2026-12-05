@@ -123,8 +123,8 @@ async function afterSize(env, m, chat, kind, pid, p, size) {
   const sz = size ? `, розмір ${size}` : "";
   if (kind === "l") {
     await tg(env, "sendMessage", { chat_id: chat, text:
-      `Дякуємо! ${name}${sz} 🙌\n\nМенеджер підтвердить наявність, і тут з'явиться рахунок у Telegram Stars (≈100 грн, ` +
-      "20% — на ЗСУ). Одразу після оплати бот надішле посилання на товар. Нічого не оплачуйте до підтвердження." });
+      `Дякуємо! ${name}${sz} 🙌\n\nМенеджер підтвердить наявність, і тут з'явиться рахунок у Telegram Stars (≈100 грн). ` +
+      "Одразу після оплати бот надішле посилання на товар. Нічого не оплачуйте до підтвердження." });
   } else {
     await tg(env, "sendMessage", { chat_id: chat, text:
       `Дякуємо! ${name}${sz} 🙌\n\nНапишіть, будь ласка, одним повідомленням:\n• ім'я та прізвище\n• місто і номер ` +
@@ -187,7 +187,7 @@ async function sendLinkInvoice(env, chat, pid) {  // Telegram Stars (kept for la
   const r = await tg(env, "sendInvoice", {
     chat_id: chat, title: title.length > 32 ? title.slice(0, 31) + "…" : title,
     description: (`Наявність підтверджено. Пряме посилання на «${title}» в офіційному магазині + інструкція, як ` +
-      "замовити з доставкою в Україну. 20% від оплати передаємо на ЗСУ 🇺🇦").slice(0, 255),
+      "замовити з доставкою в Україну. ").slice(0, 255),
     payload: `l_${pid}`, currency: "XTR", prices: [{ label: "Посилання на товар", amount: stars }],
   });
   return r.ok;
@@ -201,14 +201,13 @@ async function deliverLink(env, m) {
   await tg(env, "sendMessage", { chat_id: m.chat.id, text:
     `✅ Дякуємо за оплату! Ось товар:\n${url}\n\n${HOWTO}` });
   await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
-    `💰 Продано посилання (${pay.total_amount} ⭐) — ${who(m)} #c${m.chat.id}\n${url}\ncharge: ${pay.telegram_payment_charge_id}\n` +
-    "Нагадування: 20% — на ЗСУ." });
+    `💰 Продано посилання (${pay.total_amount} ⭐) — ${who(m)} #c${m.chat.id}\n${url}\ncharge: ${pay.telegram_payment_charge_id}` });
 }
 
 const PAY_TERMS =
   "💳 Оплата і умови\n\n" +
   "• Спершу менеджер перевіряє наявність товару і вашого розміру. Нічого не оплачуйте до підтвердження.\n" +
-  "• «Посилання — 100 грн» (Telegram Stars; 20% від кожної оплати передаємо на ЗСУ): після підтвердження наявності " +
+  "• «Посилання — 100 грн» (Telegram Stars): після підтвердження наявності " +
   "ви отримуєте рахунок; одразу після оплати — " +
   "пряме посилання на товар в офіційному іноземному магазині та інструкцію, як його замовити. Це цифровий товар, " +
   "оплата за нього не повертається.\n" +
