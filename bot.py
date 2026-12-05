@@ -488,7 +488,7 @@ def kasta_items():
 
 
 SOURCES = {"6pm": (sixpm_items, sixpm_enrich), "Zappos": (zappos_items, sixpm_enrich),
-           "Kasta": (kasta_items, lambda item: True),
+           # "Kasta": (kasta_items, lambda item: True),  # off (owner 2026-12-05): a free ad for Kasta; code kept
            "Shopify": (shopify_items, lambda item: True),
            # "Modivo": (modivo_items, modivo_enrich),  # off: ships from Poland, Ukrainians order it directly
            }
