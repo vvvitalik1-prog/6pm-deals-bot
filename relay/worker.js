@@ -201,7 +201,10 @@ async function handleClient(env, m) {
   if (st) {
     const kind = st[1], pid = st[2];
     const p = pid ? await product(env, pid) : null;
-    if (kind && p) {
+    if (kind && p && p.sold) {
+      await tg(env, "sendMessage", { chat_id: chat, text:
+        `😔 На жаль, «${p.title || "цей товар"}» уже продано — його немає в наявності. Слідкуйте за каналом!` });
+    } else if (kind && p) {
       const live = await liveSizes(p);
       const sizes = live || p.sizes || [];
       if (p.one_size || (live === null && !sizes.length)) {
@@ -333,6 +336,14 @@ export default {
       let n = 0;
       for (const [id, v] of Object.entries(items || {})) {
         if (!/^[A-Za-z0-9_-]{4,40}$/.test(id) || !v || !/^https:\/\//.test(v.url || "")) continue;
+        if (v.sold) {  // bot.py found it sold out: keep the record, flag it
+          const old = await env.LINKS.get(id);
+          const rec = old ? JSON.parse(old) : { url: v.url, title: v.title || "" };
+          rec.sold = true;
+          await env.LINKS.put(id, JSON.stringify(rec), { expirationTtl: 60 * 86400 });
+          n++;
+          continue;
+        }
         await env.LINKS.put(id, JSON.stringify({ url: v.url, title: v.title || "", store: v.store || "", price: v.price || 0,
           kind: v.kind || "", color: v.color || "", one_size: !!v.one_size, sizes: (v.sizes || []).slice(0, 30) }),
           { expirationTtl: 60 * 86400 });

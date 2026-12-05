@@ -38,6 +38,9 @@ import urllib.request
 CONFIG = {
     "slots": ["sized", "one_size"],
     "posts_per_run": 5,
+    "recheck_days": 21,                       # re-check availability of posts younger than this
+    "recheck_every_h": 6,
+    "recheck_per_run": 40,
     "max_per_store": 2,
     "link_price_uah": 100,                    # shown on the button; charged as LINK_STARS in the relay
     "min_minutes_between_runs": 50,                       # owner decision 2026-12-01
@@ -809,6 +812,11 @@ def main():
         save_state(state)
     state.setdefault("posted", {})
     cache = state.setdefault("ua_cache", {})
+    try:
+        check_posted(state, dry)
+    except Exception as e:
+        print(f"re-check failed: {e}", file=sys.stderr)
+    save_state(state)
     usd, eur = nbu_rate("USD"), nbu_rate("EUR")
     now, lookups = int(time.time()), 0
     for k in [k for k, v in cache.items() if now - v.get("t", 0) > 86400]:
@@ -913,36 +921,128 @@ def main():
             if not register_link(item, pr["price"]):
                 print(f"link registration failed for {item['url']}", file=sys.stderr)
                 continue
-            post_item(item, pr, cap, note, link)
+            msgs = post_item(item, pr, cap, note, link)
         except Exception as e:
             print(f"post failed for {item['brand']} {item['name']}: {e}", file=sys.stderr)
             continue
-        state["posted"][item["id"]] = {"t": now, "slot": slot, "offer": pr["price"], "key": dedupe_key(item), "name": f"{item['brand']} {item['name']}"}
+        state["posted"][item["id"]] = {"t": now, "slot": slot, "offer": pr["price"], "key": dedupe_key(item),
+                                       "name": f"{item['brand']} {item['name']}", "url": item["url"],
+                                       "source": item["source"], "color": item.get("color") or "", "cap": cap,
+                                       "msgs": msgs, "link_id": link_id(item)}
         print(f"Posted [{slot}]: {item['brand']} {item['name']}")
         save_state(state)
 
 
 def post_item(item, pr, cap, note, link):
-    if True:
-        extra = buttons(link)
-        photos = (item.get("images") or [])[:CONFIG["photos_per_post"]]
-        if len(photos) >= 2:
-            media = [{"type": "photo", "media": u} for u in photos]
-            media[0].update(caption=cap, parse_mode="HTML")
-            tg("sendMediaGroup", chat_id=os.environ["TELEGRAM_CHANNEL"], media=json.dumps(media))
-            if link:  # albums cannot carry buttons: a short message with the order button follows
-                tg("sendMessage", chat_id=os.environ["TELEGRAM_CHANNEL"],
-                   text=f"🛒 <b>{html.escape(item['brand'])} {html.escape(model_name(item))}</b> — {fmt(pr['price'])} грн",
-                   parse_mode="HTML", **extra)
-        elif item["image"]:
-            tg("sendPhoto", chat_id=os.environ["TELEGRAM_CHANNEL"], photo=item["image"], caption=cap, parse_mode="HTML", **extra)
-        else:
-            tg("sendMessage", chat_id=os.environ["TELEGRAM_CHANNEL"], text=cap, parse_mode="HTML", **extra)
-        if os.environ.get("OWNER_CHAT_ID"):
-            try:
-                tg("sendMessage", chat_id=os.environ["OWNER_CHAT_ID"], text=note, disable_web_page_preview="true")
-            except Exception as e:  # the channel post already went out: do not repost it
-                print(f"owner note failed: {e}", file=sys.stderr)
+    """Post to the channel; returns where the caption and the order buttons live (for later sold-out edits)."""
+    ch = os.environ["TELEGRAM_CHANNEL"]
+    extra = buttons(link)
+    photos = (item.get("images") or [])[:CONFIG["photos_per_post"]]
+    msgs = {"cap": None, "btn": None, "kind": None, "btn_text": None}
+    if len(photos) >= 2:
+        media = [{"type": "photo", "media": u} for u in photos]
+        media[0].update(caption=cap, parse_mode="HTML")
+        res = tg("sendMediaGroup", chat_id=ch, media=json.dumps(media)).get("result") or []
+        msgs.update(cap=res[0]["message_id"] if res else None, kind="album")
+        if link:  # albums cannot carry buttons: a short message with the order buttons follows
+            bt = f"🛒 <b>{html.escape(item['brand'])} {html.escape(model_name(item))}</b> — {fmt(pr['price'])} грн"
+            r = tg("sendMessage", chat_id=ch, text=bt, parse_mode="HTML", **extra).get("result") or {}
+            msgs.update(btn=r.get("message_id"), btn_text=bt)
+    elif item["image"]:
+        r = tg("sendPhoto", chat_id=ch, photo=item["image"], caption=cap, parse_mode="HTML", **extra).get("result") or {}
+        msgs.update(cap=r.get("message_id"), btn=r.get("message_id"), kind="photo")
+    else:
+        r = tg("sendMessage", chat_id=ch, text=cap, parse_mode="HTML", **extra).get("result") or {}
+        msgs.update(cap=r.get("message_id"), btn=r.get("message_id"), kind="text")
+    if os.environ.get("OWNER_CHAT_ID"):
+        try:
+            tg("sendMessage", chat_id=os.environ["OWNER_CHAT_ID"], text=note, disable_web_page_preview="true")
+        except Exception as e:  # the channel post already went out: do not repost it
+            print(f"owner note failed: {e}", file=sys.stderr)
+    return msgs
+
+
+# ---------------- sold-out handling (owner decision 2026-12-05) ----------------
+SOLD_BANNER = "❌ <b>ПРОДАНО — немає в наявності</b>\n\n"
+
+
+def still_available(entry):
+    """True / False from the live store page; None when the check itself failed (then we do nothing)."""
+    url, color = entry.get("url", ""), entry.get("color") or ""
+    try:
+        if entry.get("source") == "Shopify":
+            j = get(url.split("?")[0] + ".js", True)
+            names = [str(o.get("name", o) if isinstance(o, dict) else o).lower() for o in j.get("options") or []]
+            ci = names.index("color") if "color" in names else -1
+            return any(v.get("available") and (ci < 0 or not color or v["options"][ci] == color)
+                       for v in j.get("variants") or [])
+        m = re.search(r"/color/(\d+)", url)
+        if not m:
+            return None
+        page = get(url)
+        return any(int(x) > 0 for x in re.findall(r'"colorId":"%s","countryOrUnit":"\w+"[^{}]*?"onHand":(\d+)' % m.group(1), page))
+    except urllib.error.HTTPError as e:
+        return False if e.code == 404 else None
+    except Exception:
+        return None
+
+
+def mark_sold(entry):
+    """Strike the post: banner on the caption, order buttons removed (the button message says 'sold')."""
+    ch, msgs = os.environ["TELEGRAM_CHANNEL"], entry.get("msgs") or {}
+    if not msgs.get("cap"):
+        return False
+    empty = json.dumps({"inline_keyboard": []})
+    tg("editMessageCaption" if msgs.get("kind") in ("album", "photo") else "editMessageText", chat_id=ch,
+       message_id=msgs["cap"], parse_mode="HTML",
+       **({"caption": SOLD_BANNER + entry.get("cap", "")} if msgs.get("kind") in ("album", "photo")
+          else {"text": SOLD_BANNER + entry.get("cap", "")}),
+       **({"reply_markup": empty} if msgs.get("btn") == msgs.get("cap") else {}))
+    if msgs.get("btn") and msgs.get("btn") != msgs.get("cap"):
+        tg("editMessageText", chat_id=ch, message_id=msgs["btn"], parse_mode="HTML",
+           text="❌ <s>" + re.sub(r"</?b>", "", msgs.get("btn_text") or "") + "</s> — немає в наявності",
+           reply_markup=empty)
+    return True
+
+
+def check_posted(state, dry):
+    """Re-check older posts each run; sold out -> mark the post and stop taking orders for it."""
+    now = int(time.time())
+    todo = sorted((v for v in state["posted"].values()
+                   if v.get("msgs") and not v.get("sold") and now - v.get("t", 0) < CONFIG["recheck_days"] * 86400
+                   and now - v.get("checked", v.get("t", 0)) > CONFIG["recheck_every_h"] * 3600),
+                  key=lambda v: v.get("checked", v.get("t", 0)))[:CONFIG["recheck_per_run"]]
+    sold = 0
+    for v in todo:
+        ok = still_available(v)
+        v["checked"] = now
+        if ok is False:
+            if dry:
+                print(f"DRY sold out: {v.get('name')}")
+            else:
+                try:
+                    if mark_sold(v):
+                        v["sold"] = now
+                        sold += 1
+                        mark_link_sold(v)
+                except Exception as e:
+                    print(f"mark sold failed for {v.get('name')}: {e}", file=sys.stderr)
+        time.sleep(1)
+    print(f"re-checked {len(todo)} posts, sold out {sold}")
+
+
+def mark_link_sold(v):
+    """Tell the relay the product is gone, so the bot answers 'sold out' even before its own live check."""
+    key = os.environ.get("LINKS_SECRET")
+    if not key or not v.get("link_id"):
+        return
+    body = json.dumps({v["link_id"]: {"url": v["url"], "title": v.get("name", "")[:60], "sold": True}}).encode()
+    req = urllib.request.Request(CONFIG["relay_url"] + "/links", data=body,
+                                 headers={"X-Links-Key": key, "content-type": "application/json", "User-Agent": UA})
+    try:
+        urllib.request.urlopen(req, timeout=20).read()
+    except Exception:
+        pass
 
 
 if __name__ == "__main__":
