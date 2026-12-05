@@ -107,7 +107,7 @@ async function notifyOwner(env, m, chat, kind, pid, p, size) {
   if (kind === "l") {
     await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
       `🔗 Запит на ПОСИЛАННЯ від ${who(m)} ${tag} #p${pid}\n${p.title || ""}\n${sizeLine}${p.url}\n\n` +
-      "Кнопки нижче — швидкі відповіді (✅ Є → клієнт отримає банку на 100 грн). Або реплай текстом.",
+      "Кнопки нижче — швидкі відповіді (✅ Є → клієнт отримає рахунок у Stars). Або реплай текстом.",
       reply_markup: ownerKb(chat, pid, "l") });
   } else {
     await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
@@ -123,8 +123,8 @@ async function afterSize(env, m, chat, kind, pid, p, size) {
   const sz = size ? `, розмір ${size}` : "";
   if (kind === "l") {
     await tg(env, "sendMessage", { chat_id: chat, text:
-      `Дякуємо! ${name}${sz} 🙌\n\nМенеджер підтвердить наявність, і тут з'явиться посилання на оплату 100 грн ` +
-      "(банка Monobank, 20% — на ЗСУ). Після оплати ви отримаєте посилання на товар. Нічого не оплачуйте до підтвердження." });
+      `Дякуємо! ${name}${sz} 🙌\n\nМенеджер підтвердить наявність, і тут з'явиться рахунок у Telegram Stars (≈100 грн, ` +
+      "20% — на ЗСУ). Одразу після оплати бот надішле посилання на товар. Нічого не оплачуйте до підтвердження." });
   } else {
     await tg(env, "sendMessage", { chat_id: chat, text:
       `Дякуємо! ${name}${sz} 🙌\n\nНапишіть, будь ласка, одним повідомленням:\n• ім'я та прізвище\n• місто і номер ` +
@@ -187,7 +187,7 @@ async function sendLinkInvoice(env, chat, pid) {  // Telegram Stars (kept for la
   const r = await tg(env, "sendInvoice", {
     chat_id: chat, title: title.length > 32 ? title.slice(0, 31) + "…" : title,
     description: (`Наявність підтверджено. Пряме посилання на «${title}» в офіційному магазині + інструкція, як ` +
-      "замовити з доставкою в Україну.").slice(0, 255),
+      "замовити з доставкою в Україну. 20% від оплати передаємо на ЗСУ 🇺🇦").slice(0, 255),
     payload: `l_${pid}`, currency: "XTR", prices: [{ label: "Посилання на товар", amount: stars }],
   });
   return r.ok;
@@ -201,14 +201,15 @@ async function deliverLink(env, m) {
   await tg(env, "sendMessage", { chat_id: m.chat.id, text:
     `✅ Дякуємо за оплату! Ось товар:\n${url}\n\n${HOWTO}` });
   await tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, disable_web_page_preview: true, text:
-    `💰 Продано посилання (${pay.total_amount} ⭐) — ${who(m)} #c${m.chat.id}\n${url}\ncharge: ${pay.telegram_payment_charge_id}` });
+    `💰 Продано посилання (${pay.total_amount} ⭐) — ${who(m)} #c${m.chat.id}\n${url}\ncharge: ${pay.telegram_payment_charge_id}\n` +
+    "Нагадування: 20% — на ЗСУ." });
 }
 
 const PAY_TERMS =
   "💳 Оплата і умови\n\n" +
   "• Спершу менеджер перевіряє наявність товару і вашого розміру. Нічого не оплачуйте до підтвердження.\n" +
-  "• «Посилання — 100 грн»: після підтвердження наявності ви отримуєте посилання на банку Monobank (20% від кожної " +
-  "оплати передаємо на ЗСУ); після оплати — " +
+  "• «Посилання — 100 грн» (Telegram Stars; 20% від кожної оплати передаємо на ЗСУ): після підтвердження наявності " +
+  "ви отримуєте рахунок; одразу після оплати — " +
   "пряме посилання на товар в офіційному іноземному магазині та інструкцію, як його замовити. Це цифровий товар, " +
   "оплата за нього не повертається.\n" +
   "• «Під ключ»: менеджер підтверджує наявність і ціну, потім надсилає реквізити; ми замовляємо товар на ваше ім'я.\n" +
@@ -277,7 +278,7 @@ const TEMPLATES = {
   ret: "↩️ Повернення чи обмін у іноземний магазин ви оформлюєте самостійно.",
   thx: "🙏 Дякуємо за звернення!",
 };
-const LABELS = { ok: "✅ Є → банка на оплату", yes: "✅ Є в наявності", no: "❌ Немає", wait: "⏳ Перевіряємо",
+const LABELS = { ok: "✅ Є → рахунок (Stars)", yes: "✅ Є в наявності", no: "❌ Немає", wait: "⏳ Перевіряємо",
   size: "📏 Уточнити розмір", paid: "💳 Оплату отримали", time: "🚚 Терміни", ret: "↩️ Повернення", thx: "🙏 Дякуємо" };
 
 function ownerKb(client, pid, kind) {
@@ -292,8 +293,8 @@ async function handleCallback(env, q) {
   }
   const [action, client, pid] = (q.data || "").split(":");
   let note;
-  if (action === "ok") {
-    note = pid && pid !== "-" ? await sendJarRequest(env, Number(client), pid) : "✗ товар не знайдено";
+  if (action === "ok") {  // owner 2026-12-05: Telegram Stars (jar flow kept in sendJarRequest, unused)
+    note = (pid && pid !== "-" && await sendLinkInvoice(env, Number(client), pid)) ? "✓ рахунок у Stars надіслано" : "✗ товар не знайдено";
   } else if (action === "lp") {
     note = await sendPaidLink(env, Number(client), pid);
   } else if (TEMPLATES[action]) {
@@ -331,7 +332,8 @@ async function handleOwner(env, m) {
   }
   if (/^\/ok\b/i.test(text)) {
     if (!p) return ack(env, m, "✗ /ok працює лише як реплай на запит із позначкою #p (запит на посилання).");
-    return ack(env, m, await sendJarRequest(env, client, p[1]));
+    const ok = await sendLinkInvoice(env, client, p[1]);
+    return ack(env, m, ok ? "✓ клієнту надіслано рахунок у Stars" : "✗ не вдалося: товар не знайдено");
   }
   if (/^\/no\b/i.test(text)) {
     await tg(env, "sendMessage", { chat_id: client, text:
