@@ -12,9 +12,6 @@ on:
         default: "0"
 permissions:
   contents: write
-concurrency:
-  group: deals-v2
-  cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
