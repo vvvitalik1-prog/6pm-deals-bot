@@ -13,7 +13,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: deals
+  group: deals-v2
   cancel-in-progress: false
 jobs:
   run:
