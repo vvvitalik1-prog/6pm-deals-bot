@@ -395,8 +395,17 @@ def shopify_items():
             opts = [o.get("name", "").lower() for o in p.get("options") or []]
             def opt(v, name):
                 return v.get(f"option{opts.index(name) + 1}") if name in opts else None
+            # one post = one colour: the colour of the cheapest available variant, with its sizes and price
+            cheapest = min(avail, key=lambda v: float(v["price"]))
+            colour = opt(cheapest, "color")
+            if colour:
+                avail = [v for v in avail if opt(v, "color") == colour]
+                price = min(float(v["price"]) for v in avail)
+                orig = max(float(v.get("compare_at_price") or 0) for v in avail)
+                if orig <= price:
+                    continue
             sizes = sorted({opt(v, "size") for v in avail if opt(v, "size")}, key=size_key)
-            colors = sorted({opt(v, "color") for v in avail if opt(v, "color")})
+            colors = [colour] if colour else []
             ptype = (p.get("product_type") or "").strip()
             text = f"{p.get('title', '')} {ptype}".lower()
             one_size = not sizes or any(w in text for w in BAG_WORDS)
@@ -413,7 +422,7 @@ def shopify_items():
                                    url=f"https://{domain}/products/{p.get('handle')}",
                                    images=[i.get("src") for i in (p.get("images") or [])[:CONFIG["photos_per_post"]]],
                                    image=((p.get("images") or [{}])[0]).get("src"),
-                                   sizes=["One size"] if one_size else sizes, color=", ".join(colors[:3]),
+                                   sizes=["One size"] if one_size else sizes, color=colors[0] if colors else "",
                                    slot="one_size" if one_size else "sized", gender=gender))
         time.sleep(2)
     return items
