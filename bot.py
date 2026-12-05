@@ -38,6 +38,7 @@ import urllib.request
 CONFIG = {
     "slots": ["sized", "one_size"],
     "posts_per_run": 5,
+    "loud_hour_utc": 10,                      # the first post after 10:00 UTC (12:00 Kyiv) rings once a day
     "recheck_days": 21,                       # re-check availability of posts younger than this
     "recheck_every_h": 6,
     "recheck_per_run": 40,
@@ -1013,7 +1014,11 @@ def main():
             if not item.get("domestic") and not register_link(item, pr["price"]):
                 print(f"link registration failed for {item['url']}", file=sys.stderr)
                 continue
-            msgs = post_item(item, pr, cap, note, link)
+            today = time.strftime("%Y-%m-%d", time.gmtime())
+            loud = state.get("last_loud") != today and int(time.strftime("%H", time.gmtime())) >= CONFIG["loud_hour_utc"]
+            msgs = post_item(item, pr, cap, note, link, silent=not loud)
+            if loud:
+                state["last_loud"] = today
         except Exception as e:
             print(f"post failed for {item['brand']} {item['name']}: {e}", file=sys.stderr)
             continue
@@ -1025,9 +1030,11 @@ def main():
         save_state(state)
 
 
-def post_item(item, pr, cap, note, link):
-    """Post to the channel; returns where the caption and the order buttons live (for later sold-out edits)."""
+def post_item(item, pr, cap, note, link, silent=True):
+    """Post to the channel; returns where the caption and the order buttons live (for later sold-out edits).
+    Owner 2026-12-05: posts are silent; only one post a day rings (CONFIG loud_hour_utc)."""
     ch = os.environ["TELEGRAM_CHANNEL"]
+    quiet = {"disable_notification": "true"} if silent else {}
     extra = buttons(link) if link else {"reply_markup": json.dumps({"inline_keyboard": [[
         {"text": f"🛍 Купити на {item.get('store') or item['source']}", "url": store_link(item)}]]})}
     photos = (item.get("images") or [])[:CONFIG["photos_per_post"]]
@@ -1035,17 +1042,18 @@ def post_item(item, pr, cap, note, link):
     if len(photos) >= 2:
         media = [{"type": "photo", "media": u} for u in photos]
         media[0].update(caption=cap, parse_mode="HTML")
-        res = tg("sendMediaGroup", chat_id=ch, media=json.dumps(media)).get("result") or []
+        res = tg("sendMediaGroup", chat_id=ch, media=json.dumps(media), **quiet).get("result") or []
         msgs.update(cap=res[0]["message_id"] if res else None, kind="album")
         if True:  # albums cannot carry buttons: a short message with the buttons follows
             bt = f"🛒 <b>{html.escape(item['brand'])} {html.escape(model_name(item))}</b> — {fmt(pr['price'])} грн"
-            r = tg("sendMessage", chat_id=ch, text=bt, parse_mode="HTML", **extra).get("result") or {}
+            r = tg("sendMessage", chat_id=ch, text=bt, parse_mode="HTML", disable_notification="true",
+                   **extra).get("result") or {}
             msgs.update(btn=r.get("message_id"), btn_text=bt)
     elif item["image"]:
-        r = tg("sendPhoto", chat_id=ch, photo=item["image"], caption=cap, parse_mode="HTML", **extra).get("result") or {}
+        r = tg("sendPhoto", chat_id=ch, photo=item["image"], caption=cap, parse_mode="HTML", **quiet, **extra).get("result") or {}
         msgs.update(cap=r.get("message_id"), btn=r.get("message_id"), kind="photo")
     else:
-        r = tg("sendMessage", chat_id=ch, text=cap, parse_mode="HTML", **extra).get("result") or {}
+        r = tg("sendMessage", chat_id=ch, text=cap, parse_mode="HTML", **quiet, **extra).get("result") or {}
         msgs.update(cap=r.get("message_id"), btn=r.get("message_id"), kind="text")
     if os.environ.get("OWNER_CHAT_ID"):
         try:

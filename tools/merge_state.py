@@ -21,4 +21,5 @@ for key in ("posted", "ua_cache"):
             merged[k] = v
     out[key] = merged
 out["last_run"] = max(a.get("last_run", 0), b.get("last_run", 0))
+out["last_loud"] = max(a.get("last_loud", ""), b.get("last_loud", ""))
 json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
