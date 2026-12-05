@@ -38,6 +38,7 @@ import urllib.request
 CONFIG = {
     "slots": ["sized", "one_size"],
     "posts_per_run": 5,
+    "max_per_store": 2,
     "link_price_uah": 100,                    # shown on the button; charged as LINK_STARS in the relay
     "min_minutes_between_runs": 50,                       # owner decision 2026-12-01
     "max_per_slot": {"sized": 5, "one_size": 2},
@@ -861,6 +862,9 @@ def main():
             break
         if any(model_key(p[0]) == model_key(item) for p in picks):
             continue  # one colour of a model per run
+        shop = item.get("store") or item["source"]
+        if sum(1 for p in picks if (p[0].get("store") or p[0]["source"]) == shop) >= CONFIG["max_per_store"]:
+            continue  # variety: several stores per run
         enriched += 1
         try:
             if not SOURCES[item["source"]][1](item):
