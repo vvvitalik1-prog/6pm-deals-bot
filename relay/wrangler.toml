@@ -4,3 +4,7 @@ compatibility_date = "2026-11-01"
 workers_dev = true
 
 # Secrets (wrangler secret put): TELEGRAM_BOT_TOKEN, WEBHOOK_SECRET, OWNER_CHAT_ID
+
+[[kv_namespaces]]
+binding = "LINKS"
+id = "799f67ee4dad4f568c89b9788c6a072a"

@@ -29,6 +29,7 @@ jobs:
       - name: Run bot
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          LINKS_SECRET: ${{ secrets.LINKS_SECRET }}
           TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
           OWNER_CHAT_ID: ${{ vars.OWNER_CHAT_ID }}
           CONTACT: ${{ vars.CONTACT }}

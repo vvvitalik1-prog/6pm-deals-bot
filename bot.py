@@ -43,7 +43,16 @@ CONFIG = {
     "max_per_slot": {"sized": 5, "one_size": 2},
     # BUY-FOR-ME service (owner decision 2026-12-01): the channel shows the full price in UAH, the client
     # pre-pays 100%, the owner orders as a guest and ships via NP Shopping to the client.
-    "service_sources": ["6pm", "Zappos"],     # Modivo excluded: Ukrainians can order there directly
+    "service_sources": ["6pm", "Zappos", "Shopify"],  # Modivo excluded: Ukrainians can order there directly
+    # US brand stores on Shopify with an open product feed (tested 2026-12-05, all USD)
+    "shopify_stores": {"Steve Madden": "www.stevemadden.com", "Reebok": "www.reebok.com",
+                       "Champion": "www.champion.com", "Herschel": "herschel.com", "KEEN": "www.keenfootwear.com",
+                       "Superga": "www.superga-usa.com", "Sperry": "www.sperry.com", "Cole Haan": "www.colehaan.com",
+                       "Rockport": "www.rockport.com", "Dolce Vita": "www.dolcevita.com",
+                       "Frye": "www.thefryecompany.com", "Vince Camuto": "www.vincecamuto.com",
+                       "Allbirds": "www.allbirds.com"},
+    "shopify_pages": 3,
+    "relay_url": "https://deals-bot-relay.zndeals.workers.dev",
     "commission_pct": 0.10,                   # owner fee, % of goods value
     "commission_min_uah": 400,
     "fx_buffer": 0.02,                        # card FX vs NBU rate
@@ -90,7 +99,7 @@ CONFIG = {
                     "tory burch crossbody", "herschel backpack", "fjallraven kanken", "the north face backpack",
                     "ugg scarf", "ugg beanie", "oakley sunglasses", "fossil watch", "longchamp le pliage"],
     "hot_pages_per_query": 2,
-    "min_discount_any": 0.35,                 # fallback tier: any UA-sold brand, in season, US discount >= 35%
+    "min_discount_any": 0.40,                 # owner 2026-12-05: no seasonality, focus on cheap: US discount >= 40%
     "ua_discount": 0.40,
     "max_ratio_to_ua": 0.90,
     "max_lookups": 50,                         # Ukrainian price lookups per run (cached 24h)
@@ -339,7 +348,75 @@ def modivo_enrich(item):
     return True
 
 
+BAG_WORDS = ("bag", "backpack", "tote", "duffel", "wallet", "pack", "pouch", "crossbody", "hat", "cap", "beanie",
+             "sock", "belt", "scarf", "glove", "sunglass", "keychain", "case")
+
+
+def shopify_items():
+    """Discounted, in-stock products from US brand stores on Shopify (public /products.json feed)."""
+    items = []
+    for store, domain in CONFIG["shopify_stores"].items():
+        prods = []
+        for base in (f"https://{domain}/collections/sale/products.json", f"https://{domain}/products.json"):
+            got = []
+            for page in range(1, CONFIG["shopify_pages"] + 1):
+                batch = None
+                for attempt in range(3):  # Shopify rate-limits bursts (HTTP 429)
+                    try:
+                        batch = get(f"{base}?limit=250&page={page}", True).get("products") or []
+                        break
+                    except urllib.error.HTTPError as e:
+                        if e.code != 429:
+                            break
+                        time.sleep(15 * (attempt + 1))
+                    except Exception:
+                        break
+                if batch is None:
+                    break
+                got += batch
+                if len(batch) < 250:
+                    break
+                time.sleep(2)
+            if got:
+                prods = got
+                break
+        for p in prods:
+            avail = [v for v in p.get("variants") or [] if v.get("available")]
+            if not avail:
+                continue
+            price = min(float(v["price"]) for v in avail)
+            orig = max(float(v.get("compare_at_price") or 0) for v in avail)
+            if orig <= price or price < 20:
+                continue
+            opts = [o.get("name", "").lower() for o in p.get("options") or []]
+            def opt(v, name):
+                return v.get(f"option{opts.index(name) + 1}") if name in opts else None
+            sizes = sorted({opt(v, "size") for v in avail if opt(v, "size")}, key=size_key)
+            colors = sorted({opt(v, "color") for v in avail if opt(v, "color")})
+            ptype = (p.get("product_type") or "").strip()
+            text = f"{p.get('title', '')} {ptype}".lower()
+            one_size = not sizes or any(w in text for w in BAG_WORDS)
+            tags = " ".join(p.get("tags") or []).lower() + " " + p.get("title", "").lower()
+            gender = ("women" if re.search(r"\bwom[ae]n", tags) and not re.search(r"\bmen'?s?\b", tags)
+                      else "men" if re.search(r"\bmen'?s?\b", tags) and "women" not in tags else "")
+            kind = ("Bags" if one_size else "Boots" if "boot" in text else
+                    "Clothing" if any(w in text for w in ("shirt", "hoodie", "jacket", "pant", "short", "dress",
+                                                          "sweat", "tee", "jogger", "legging", "coat")) else "Shoes")
+            title = re.sub(r"\s+-\s+[^-]*$", "", p.get("title", "")) if colors else p.get("title", "")
+            items.append(make_item(source="Shopify", store=store, id=f"shop:{domain}:{p.get('id')}", brand=store,
+                                   name=html.unescape(title).replace("™", "").replace("®", ""), price=price,
+                                   currency="USD", original=orig, imported=True, type=kind,
+                                   url=f"https://{domain}/products/{p.get('handle')}",
+                                   images=[i.get("src") for i in (p.get("images") or [])[:CONFIG["photos_per_post"]]],
+                                   image=((p.get("images") or [{}])[0]).get("src"),
+                                   sizes=["One size"] if one_size else sizes, color=", ".join(colors[:3]),
+                                   slot="one_size" if one_size else "sized", gender=gender))
+        time.sleep(2)
+    return items
+
+
 SOURCES = {"6pm": (sixpm_items, sixpm_enrich), "Zappos": (zappos_items, sixpm_enrich),
+           "Shopify": (shopify_items, lambda item: True),
            "Modivo": (modivo_items, modivo_enrich)}
 
 
@@ -566,25 +643,38 @@ BOT_USERNAME = None
 
 
 STORE_COUNTRY = {"6pm": ("🇺🇸", "США", "американського"), "Zappos": ("🇺🇸", "США", "американського"),
+                 "Shopify": ("🇺🇸", "США", "американського"),
                  "Modivo": ("🇪🇺", "ЄС", "європейського")}
+
+
+def link_id(item):
+    return __import__("hashlib").sha1(item["id"].encode()).hexdigest()[:12]
+
+
+def register_link(item, price):
+    """Store the product URL in the relay (Cloudflare KV) so the bot can resolve /start o_<id> / l_<id>.
+    The URL itself never appears in the public channel or repo."""
+    key = os.environ.get("LINKS_SECRET")
+    if not key:
+        return False
+    body = json.dumps({link_id(item): {"url": item["url"], "title": f"{item['brand']} {model_name(item)}"[:60],
+                                       "store": item.get("store") or item["source"], "price": price}}).encode()
+    req = urllib.request.Request(CONFIG["relay_url"] + "/links", data=body,
+                                 headers={"X-Links-Key": key, "content-type": "application/json", "User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read().decode()).get("stored") == 1
 
 
 def order_link(item):
     """Deep link into the bot: the relay (relay/worker.js) forwards the order to the owner; clients never see the
-    owner's account. Payload: o_<store>_<productId>_<colorId>."""
+    owner's account. Payload: o_<id> (buy-for-me) / l_<id> (link), id resolved via the relay's KV."""
     global BOT_USERNAME
-    m = re.search(r"/product/(\d+)/color/(\d+)", item["url"])
-    if not m:
-        return None
-    store = {"6pm": "6pm", "Zappos": "zap"}.get(item["source"])
-    if not store:
-        return None
     if BOT_USERNAME is None:
         try:
             BOT_USERNAME = tg("getMe")["result"]["username"]
         except Exception:
             BOT_USERNAME = os.environ.get("BOT_USERNAME", "znyzhky_usa_eu_bot")
-    return f"https://t.me/{BOT_USERNAME}?start=o_{store}_{m.group(1)}_{m.group(2)}"
+    return f"https://t.me/{BOT_USERNAME}?start=o_{link_id(item)}"
 
 
 def buttons(link):
@@ -641,9 +731,11 @@ def caption(item, sp, ua):
     elif item["original"] > item["price"]:
         lines.append(f"У США зараз −{round(100 * (1 - item['price'] / item['original']))}% від звичайної ціни")
     flag, country, adj = STORE_COUNTRY.get(item["source"], ("🌍", "закордон", "іноземного"))
+    country = f"{country} ({item['store']})" if item.get("store") else country
     lines += ["", f"{flag} Магазин: {country}",
               f"🔗 Посилання на товар — {CONFIG['link_price_uah']} грн: замовляєте самі через NP Shopping.",
               f"🛒 Під ключ — ціна вище: замовимо за вас.",
+              "Оплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.",
               f"Оригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного {adj} сайту "
               "і доставляється Новою поштою до вашого відділення за 2–3 тижні.",
               f"Передоплата 100%. Повернення чи обмін у {adj.replace('ого', 'ий')} магазин ви оформлюєте самостійно, "
@@ -653,7 +745,7 @@ def caption(item, sp, ua):
 
 def owner_note(item, sp, ua):
     return (f"Нове оголошення [{item['slot']}]: {item['brand']} {item['name']} ({item['color']})\n"
-            f"{item['source']}: {item['url']}\n"
+            f"{item.get('store') or item['source']}: {item['url']}\n"
             f"Ціна ${item['price']} (звичайна ${item['original']}), вага ≈{sp['kg']} кг\n"
             f"Клієнт платить {fmt(sp['price'])} грн = товар {fmt(sp['goods'])} + доставка {fmt(sp['delivery'])} "
             f"+ мито/ПДВ {fmt(sp['tax'])} + ваша комісія {fmt(sp['fee'])}\n"
@@ -721,7 +813,7 @@ def main():
     for i in items:
         by_src.setdefault(i["source"], []).append(i)
     order = [x for pair in __import__("itertools").zip_longest(*by_src.values()) for x in pair if x]
-    order.sort(key=lambda x: not x["hot"])  # hot models first (stable sort keeps the interleaving)
+    order.sort(key=lambda x: not x["hot"])  # hot models first for the Ukrainian price lookups (stable sort)
 
     recent = {v.get("key") for v in state["posted"].values() if now - v.get("t", 0) < CONFIG["repost_after_days"] * 86400}
     recent |= {re.sub(r"[^a-z0-9]+", " ", (v.get("name") or "").lower()).strip()
@@ -731,8 +823,6 @@ def main():
         if re.sub(r"[^a-z0-9]+", " ", f"{item['brand']} {item['name']}".lower()).strip() in recent:
             continue
         if item["source"] not in CONFIG["service_sources"]:
-            continue
-        if season_fit(item) < 0:
             continue
         key = f"{'+'.join(CONFIG['ua_reference'])}|{item['source']}|{query_for(item)}".lower()
         if key in cache:
@@ -752,20 +842,18 @@ def main():
             ua = None
         sp = service_price(item, usd, eur)
         disc = 1 - item["price"] / item["original"] if item["original"] else 0
-        fit = season_fit(item)
+        # owner 2026-12-05: no seasonality; the deepest discounts and the cheapest prices first
         if ua and sp["price"] <= ua["price"] * (1 - CONFIG["min_saving_vs_ua"]) \
                 and ua["price"] - sp["price"] >= CONFIG["min_saving_uah"]:
-            ranked.append((2, fit, ua["price"] - sp["price"], item, ua))      # proven big saving vs official store
-        elif item["hot"] and fit > 0 and disc >= CONFIG["min_discount_no_ua"] and not ua:
-            ranked.append((1, fit, disc * item["original"] * usd, item, None))  # big US discount, hot, in season
-        elif fit >= 0 and disc >= CONFIG["min_discount_any"] and not (ua and sp["price"] > ua["price"]):
-            ranked.append((0, fit, disc * item["original"] * usd, item, None))  # fallback: any brand sold in UA
+            ranked.append((1, round(disc, 1), -sp["price"], item, ua))      # proven big saving vs official store
+        elif disc >= CONFIG["min_discount_any"] and not (ua and sp["price"] > ua["price"]):
+            ranked.append((0, round(disc, 1), -sp["price"], item, None))    # deep US discount
     ranked.sort(key=lambda r: (r[0], r[1], r[2]), reverse=True)
     print(f"ranked {len(ranked)} (with UA saving: {sum(1 for r in ranked if r[0] == 2)}), lookups {lookups}")
 
     picks, enriched = [], 0
     model_key = lambda it: re.sub(r"[^a-z0-9]+", " ", f"{it['brand']} {model_name(it)}".lower()).strip()
-    for tier, fit, score, item, ua in ranked:
+    for tier, disc_band, neg_price, item, ua in ranked:
         if len(picks) >= CONFIG["posts_per_run"] or enriched >= CONFIG["max_enrich"]:
             break
         if any(model_key(p[0]) == model_key(item) for p in picks):
@@ -802,6 +890,9 @@ def main():
             print(f"DRY RUN [{slot}]\nphotos: {len(item.get('images') or [])}\n{cap}\n[button] {link}\n---\n{note}\n")
             continue
         try:
+            if not register_link(item, pr["price"]):
+                print(f"link registration failed for {item['url']}", file=sys.stderr)
+                continue
             post_item(item, pr, cap, note, link)
         except Exception as e:
             print(f"post failed for {item['brand']} {item['name']}: {e}", file=sys.stderr)
