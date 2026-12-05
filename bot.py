@@ -433,7 +433,8 @@ def shopify_items():
 
 SOURCES = {"6pm": (sixpm_items, sixpm_enrich), "Zappos": (zappos_items, sixpm_enrich),
            "Shopify": (shopify_items, lambda item: True),
-           "Modivo": (modivo_items, modivo_enrich)}
+           # "Modivo": (modivo_items, modivo_enrich),  # off: ships from Poland, Ukrainians order it directly
+           }
 
 
 # ---------------- Ukrainian market prices ----------------
