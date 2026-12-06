@@ -532,7 +532,7 @@
     "btn_text": "🛒 <b>AllSaints Paloma Tee</b> — 2 729 грн"
    },
    "link_id": "252d1d81dcd3",
-   "checked": 1796553604
+   "checked": 1796576813
   },
   "6pm:9984638": {
    "t": 1796534757,
@@ -626,7 +626,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Splendid Emerson Stripe Short Sleeves Sweater</b> — 2 759 грн"
    },
-   "link_id": "d287892f42ec"
+   "link_id": "d287892f42ec",
+   "checked": 1796576813
   },
   "shop:www.reebok.com:9990987088176": {
    "t": 1796553607,
@@ -644,7 +645,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Reebok Men&#x27;s MK Dons Third Jersey</b> — 2 959 грн"
    },
-   "link_id": "f3344a908da0"
+   "link_id": "f3344a908da0",
+   "checked": 1796576813
   },
   "shop:www.reebok.com:9990988988720": {
    "t": 1796553607,
@@ -662,7 +664,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Reebok Men&#x27;s Charlton Away Jersey</b> — 2 959 грн"
    },
-   "link_id": "15bc1ae9cb18"
+   "link_id": "15bc1ae9cb18",
+   "checked": 1796576813
   },
   "6pm:9961387": {
    "t": 1796557020,
@@ -771,6 +774,42 @@
     "btn_text": "🛒 <b>Marc Fisher LTD Zakki</b> — 3 419 грн"
    },
    "link_id": "d4cc9f7ee240"
+  },
+  "6pm:9460509": {
+   "t": 1796576821,
+   "slot": "sized",
+   "offer": 3459,
+   "key": "ugg goldenstar sand",
+   "name": "UGG Goldenstar",
+   "url": "https://www.6pm.com/p/ugg-goldenstar-sand/product/9460509/color/621",
+   "source": "6pm",
+   "color": "Sand",
+   "cap": "<b>UGG — Goldenstar</b>\nКолір: Sand\nРозміри: 7\n\n💰 <b>3 459 грн</b> — з доставкою в Україну, все включено\nВ офіційних магазинах України: 5 195 грн (економія 1 736 грн)\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #UGG",
+   "msgs": {
+    "cap": 1332,
+    "btn": 1337,
+    "kind": "album",
+    "btn_text": "🛒 <b>UGG Goldenstar</b> — 3 459 грн"
+   },
+   "link_id": "cbd8207cf61c"
+  },
+  "6pm:9733732": {
+   "t": 1796576821,
+   "slot": "sized",
+   "offer": 3259,
+   "key": "saucony echelon 9 skyway",
+   "name": "Saucony Echelon 9",
+   "url": "https://www.6pm.com/p/saucony-echelon-9-skyway/product/9733732/color/128476",
+   "source": "6pm",
+   "color": "Skyway",
+   "cap": "<b>Saucony — Echelon 9</b>\nКолір: Skyway\nРозміри: 6\n\n💰 <b>3 259 грн</b> — з доставкою в Україну, все включено\nУ США зараз −79% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Saucony",
+   "msgs": {
+    "cap": 1338,
+    "btn": 1343,
+    "kind": "album",
+    "btn_text": "🛒 <b>Saucony Echelon 9</b> — 3 259 грн"
+   },
+   "link_id": "d1437ad99100"
   }
  },
  "ua_cache": {
@@ -1500,15 +1539,15 @@
    }
   },
   "kasta|6pm|ugg classic ultra mini": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|ugg classic ultra mini spotted": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|ugg classic ultra mini plains": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|ugg classic ultra mini sun stitched": {
@@ -1520,11 +1559,11 @@
    "ua": null
   },
   "kasta|6pm|ugg botanic embroidered skirt": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|ugg botanic embroidered skirt": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|ugg classic ultra mini new heights": {
@@ -1532,19 +1571,25 @@
    "ua": null
   },
   "kasta|zappos|ugg classic micro": {
-   "t": 1796487799,
-   "ua": null
+   "t": 1796576821,
+   "ua": {
+    "price": 6760.0,
+    "title": "угг мікро замшеві classic micro boot UGG",
+    "href": "https://kasta.ua/uk/product/38449910:623/",
+    "old": null,
+    "source": "Kasta"
+   }
   },
   "kasta|6pm|ugg tasman maxi curly": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|ugg classic ultra stretch cuff": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|ugg tasman ii": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": {
     "price": 3900.0,
     "title": "Дитячі сліпери kids tasman ii (s/n 1019066k),, розмір (us 6), 24.5 см UGG зелені для дівчинки",
@@ -1554,15 +1599,15 @@
    }
   },
   "kasta|zappos|ugg tasman maxi curly": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|ugg tazz molded": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|ugg tasman spotted": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|ugg lo lowmel": {
@@ -1580,23 +1625,23 @@
    "ua": null
   },
   "kasta|zappos|ugg tazz sun stitch": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|naturalizer gem": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|ugg tazz molded": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|naturalizer harmony": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|ugg lowmel spotted": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|steve madden reyes": {
@@ -1604,7 +1649,7 @@
    "ua": null
   },
   "kasta|zappos|ugg lo lowmel": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": {
     "price": 5471.0,
     "title": "UGG Lo Lowmel Sneaker, рожеві, жіночі уггі-кросівки з хутром Vakko (419894962)",
@@ -1614,7 +1659,7 @@
    }
   },
   "kasta|6pm|new balance 574": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": {
     "price": 4339.0,
     "title": "Сірі кросівки 574 39 (7) 25 см (U5746O5) New Balance U574_classic сірі",
@@ -1624,23 +1669,23 @@
    }
   },
   "kasta|6pm|new balance u574v2": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|new balance 574 greens v2": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|ugg lowmel": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|new balance 574 bungee lace": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|new balance 574v1": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|new balance 574 newb hook & loop": {
@@ -1648,11 +1693,11 @@
    "ua": null
   },
   "kasta|6pm|new balance 574 vulc": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|new balance 530": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": {
     "price": 4549.0,
     "title": "Білі кросівки 530 40 (7,5) 25,5 см (U530KLB) New Balance U530 білі",
@@ -1662,35 +1707,35 @@
    }
   },
   "kasta|zappos|timberland genuine suede two-tone venetian moccasin slipper": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|new balance 530 bungee": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|timberland genuine suede moccasin with tie slipper": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|new balance 997r": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|steve madden reyes": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|new balance 327": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|new balance u574v2": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|new balance 574 core": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": {
     "price": 5699.0,
     "title": "Сірі кросівки 574 Core 37,5 (7) 24 см (WL574EVW) New Balance WL574 сірі",
@@ -1708,7 +1753,7 @@
    "ua": null
   },
   "kasta|6pm|hoka clifton 10": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": {
     "price": 6100.0,
     "title": "Кросівки One One W Clifton 10 (s/n 1162031 WTLC), Білий, Розмір 40 (US 8.5B), 25 см HOKA білі повсякденні",
@@ -1718,11 +1763,11 @@
    }
   },
   "kasta|zappos|new balance 574 new-b hook-and-loop": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|hoka bondi 7": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": {
     "price": 6200.0,
     "title": "Жіночі кросівки One Bondi 7 1110519 HST, Розмір 42 (US 9.5), 26.5 см, Сірий HOKA сірі повсякденні",
@@ -1732,15 +1777,15 @@
    }
   },
   "kasta|zappos|new balance 574": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|hoka speedgoat 6": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|skechers go walk arch fit 2.0 - paityn": {
-   "t": 1796487799,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|new balance 574 core hook & loop": {
@@ -3770,7 +3815,7 @@
    "ua": null
   },
   "kasta|6pm|the north face antora rain jacket": {
-   "t": 1796475414,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|zappos|sorel callsign horizon low": {
@@ -4604,7 +4649,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden teon": {
-   "t": 1796321246,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|steve madden chayna": {
@@ -7080,7 +7125,7 @@
    "ua": null
   },
   "kasta|zappos|ugg classic ultra mini new heights": {
-   "t": 1796457810,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|6pm|the north face tnf easy wind pants": {
@@ -7922,11 +7967,11 @@
    "ua": null
   },
   "kasta|shopify|steve madden alaric red leather": {
-   "t": 1796482288,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|shopify|steve madden darling dot bikini bottom black multi": {
-   "t": 1796482288,
+   "t": 1796576821,
    "ua": null
   },
   "kasta|shopify|steve madden dazey fields multi bikini bottom": {
@@ -9050,8 +9095,34 @@
   "kasta|6pm|hoka speedgoat 6 gtx": {
    "t": 1796567448,
    "ua": null
+  },
+  "kasta|6pm|hoka clifton l suede": {
+   "t": 1796576821,
+   "ua": {
+    "price": 7800.0,
+    "title": "Кросівки One One U Clifton L Embroidery (s/n 1126854 LRCB), Сірий Розмір 42 2/3 (US 10W/9M), 27 см HOKA сірі повсякденні",
+    "href": "https://kasta.ua/uk/product/31151032:674/",
+    "old": null,
+    "source": "Kasta"
+   }
+  },
+  "kasta|6pm|asics gel-nimbus 27": {
+   "t": 1796576821,
+   "ua": null
+  },
+  "kasta|6pm|the north face glacier fleece jacket": {
+   "t": 1796576821,
+   "ua": null
+  },
+  "kasta|6pm|steve madden haze": {
+   "t": 1796576821,
+   "ua": null
+  },
+  "kasta|6pm|steve madden kiko": {
+   "t": 1796576821,
+   "ua": null
   }
  },
- "last_run": 1796573307,
+ "last_run": 1796576813,
  "last_loud": "2026-12-06"
 }
