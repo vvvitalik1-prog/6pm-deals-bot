@@ -263,7 +263,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Eileen Fisher Lightweight Organic Cotton Denim Round Neck Shell</b> — 2 639 грн"
    },
-   "link_id": "7439159da67a"
+   "link_id": "7439159da67a",
+   "checked": 1796519141
   },
   "6pm:10001026": {
    "t": 1796494749,
@@ -281,7 +282,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Tommy Bahama St. Lucia Wrap Pull On Skirt</b> — 2 639 грн"
    },
-   "link_id": "2697e9647425"
+   "link_id": "2697e9647425",
+   "checked": 1796519141
   },
   "shop:www.reebok.com:10066306433328": {
    "t": 1796494749,
@@ -299,7 +301,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Reebok Men&#x27;s Scuba Knit Crew Sweatshirt</b> — 2 459 грн"
    },
-   "link_id": "e12f946602c0"
+   "link_id": "e12f946602c0",
+   "checked": 1796519141
   },
   "shop:www.reebok.com:10007873487152": {
    "t": 1796494749,
@@ -317,7 +320,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Reebok Men&#x27;s Favorite 5-Pocket Relaxed Fit Golf Pants</b> — 2 459 грн"
    },
-   "link_id": "caaa7a200686"
+   "link_id": "caaa7a200686",
+   "checked": 1796519141
   },
   "6pm:10048150": {
    "t": 1796498380,
@@ -444,6 +448,24 @@
     "btn_text": "🛒 <b>Tommy Bahama Nova Wave Sunnyside Palms</b> — 2 669 грн"
    },
    "link_id": "f532e67ee02f"
+  },
+  "6pm:10023766": {
+   "t": 1796519147,
+   "slot": "sized",
+   "offer": 2659,
+   "key": "johnston murphy xc4 long sleeve dress knit shirt blue navy herringbone grid",
+   "name": "Johnston & Murphy XC4 Long-Sleeve Dress Knit Shirt",
+   "url": "https://www.6pm.com/p/johnston-murphy-xc4-long-sleeve-dress-knit-shirt-blue-navy-herringbone-grid/product/10023766/color/1118370",
+   "source": "6pm",
+   "color": "Blue/Navy Herringbone Grid",
+   "cap": "<b>Johnston &amp; Murphy — XC4 Long-Sleeve Dress Knit Shirt</b>\nКолір: Blue/Navy Herringbone Grid\nРозміри: 3XL, SM\n\n💰 <b>2 659 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#одяг #чоловічий_одяг #Johnston_Murphy",
+   "msgs": {
+    "cap": 1234,
+    "btn": 1239,
+    "kind": "album",
+    "btn_text": "🛒 <b>Johnston &amp; Murphy XC4 Long-Sleeve Dress Knit Shirt</b> — 2 659 грн"
+   },
+   "link_id": "210b1307eca3"
   }
  },
  "ua_cache": {
@@ -3551,7 +3573,7 @@
    "ua": null
   },
   "kasta|6pm|naturalizer dovie": {
-   "t": 1796394142,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|joe's jeans the mia petite": {
@@ -3587,7 +3609,7 @@
    "ua": null
   },
   "kasta|6pm|eileen fisher jewel neck sweater": {
-   "t": 1796303151,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|zappos|paige arellia ankle in cosmic embellished": {
@@ -3599,7 +3621,7 @@
    "ua": null
   },
   "kasta|zappos|dolce vita wixie": {
-   "t": 1796394142,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|zappos|sam edelman elia": {
@@ -3607,11 +3629,11 @@
    "ua": null
   },
   "kasta|6pm|franco sarto jayton": {
-   "t": 1796394142,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|zappos|dolce vita b.ntcd": {
-   "t": 1796394142,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|splendid livie stripe pullover": {
@@ -3623,15 +3645,15 @@
    "ua": null
   },
   "kasta|zappos|splendid livie stripe pullover": {
-   "t": 1796394142,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|splendid simone fringe sweater": {
-   "t": 1796303151,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|zappos|free people morning meadows long-sleeve maxi dress": {
-   "t": 1796394142,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|marc fisher ltd hallyn": {
@@ -3651,7 +3673,7 @@
    "ua": null
   },
   "kasta|6pm|paige claudine in lived in crisp white surfside": {
-   "t": 1796394142,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|zappos|lauren ralph lauren ponte sleeveless sheath dress": {
@@ -3671,7 +3693,7 @@
    "ua": null
   },
   "kasta|6pm|paige leenah 32\" seamed beltloops in stones": {
-   "t": 1796394142,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|zappos|dolce vita baiden": {
@@ -3707,7 +3729,7 @@
    "ua": null
   },
   "kasta|6pm|marc fisher ltd valena": {
-   "t": 1796394142,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|vince oasis-w lace-up shoes": {
@@ -3751,7 +3773,7 @@
    "ua": null
   },
   "kasta|6pm|naturalizer think royln x naturalizer: crosswalk boot - water repellent": {
-   "t": 1796203947,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|johnston & murphy space dye full zip": {
@@ -3907,7 +3929,7 @@
    "ua": null
   },
   "kasta|6pm|vince oversized wool cash polo": {
-   "t": 1796333568,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|zappos|marc fisher ltd poppy": {
@@ -3955,7 +3977,7 @@
    "ua": null
   },
   "kasta|6pm|dolce vita witny": {
-   "t": 1796421309,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|tommy bahama nova wave sunnyside palms": {
@@ -3967,7 +3989,7 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman esme belted zip boot": {
-   "t": 1796321246,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|zappos|marc fisher ltd hallyn": {
@@ -4015,7 +4037,7 @@
    }
   },
   "kasta|zappos|ugg tasman nubuck": {
-   "t": 1796354499,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|zappos|hoka speedgoat 6 gtx": {
@@ -4209,11 +4231,11 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman nudist poppy block 75": {
-   "t": 1796303151,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|eileen fisher peruvian cotton blend v-neck sweater": {
-   "t": 1796303151,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|steve madden alluring": {
@@ -4225,7 +4247,7 @@
    "ua": null
   },
   "kasta|6pm|johnston & murphy brushed button-front knit": {
-   "t": 1796394142,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|dolce vita caddile plush": {
@@ -4333,7 +4355,7 @@
    "ua": null
   },
   "kasta|6pm|marc fisher ltd narysa": {
-   "t": 1796409934,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|eileen fisher organic cotton pucker check scoop neck vest": {
@@ -4683,7 +4705,7 @@
    "ua": null
   },
   "kasta|6pm|vince parma strappy": {
-   "t": 1796359409,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|sam edelman laguna": {
@@ -4691,7 +4713,7 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman lina flat": {
-   "t": 1796359409,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|zappos|allsaints daisy dress": {
@@ -5349,7 +5371,7 @@
    "ua": null
   },
   "kasta|6pm|vince eris": {
-   "t": 1796388885,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|vince omega": {
@@ -5863,11 +5885,11 @@
    "ua": null
   },
   "kasta|6pm|sanctuary mariner": {
-   "t": 1796409934,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|marc fisher ltd calyn": {
-   "t": 1796409934,
+   "t": 1796519147,
    "ua": null
   },
   "kasta|6pm|naturalizer fae": {
@@ -8223,8 +8245,108 @@
   "kasta|zappos|paige mason ankle in vail": {
    "t": 1796515126,
    "ua": null
+  },
+  "kasta|shopify|reebok women's crewneck sweatshirt": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok women's mid-rise wide-leg pants": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|6pm|naturalizer reese boots": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok women's club c revenge vintage shoes": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|6pm|eileen fisher organic cotton lofty gauze ankle pants": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|6pm|eileen fisher nava sandal": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|6pm|naturalizer emily extra wide calf knee high boots": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|6pm|stuart weitzman poppy slide": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok men's floatzig 2 aha running shoes": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok women's energen run 4 running shoes": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok women's oversized full-zip hoodie": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok men's repeat pants": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok women's walk ultra 7 dmx max shoes": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|6pm|vince valeria slide sandals": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|6pm|ag wells drawstring shorts": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok floatzig encore running shoes": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok women's floatzig 2 running shoes": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|6pm|stuart weitzman stuart power buckle boots": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok bb 4000 ii shoes": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|6pm|naturalizer rena2 wide calf boots": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok campio xt kilty shoes": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok women's logo sweatpants": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok women's club c extra shoes": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|6pm|stuart weitzman dayna wedge slide": {
+   "t": 1796519147,
+   "ua": null
+  },
+  "kasta|shopify|reebok men's logo relaxed fleece pants": {
+   "t": 1796519147,
+   "ua": null
   }
  },
- "last_run": 1796515120,
+ "last_run": 1796519141,
  "last_loud": "2026-12-05"
 }
