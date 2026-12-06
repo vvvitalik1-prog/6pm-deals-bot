@@ -740,7 +740,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Dolce Vita Witny</b> — 3 419 грн"
    },
-   "link_id": "75597a849d74"
+   "link_id": "75597a849d74",
+   "checked": 1796588586
   },
   "6pm:8674289": {
    "t": 1796567448,
@@ -849,6 +850,42 @@
     "btn_text": "🛒 <b>Dolce Vita B.Ntcd</b> — 3 529 грн"
    },
    "link_id": "90d2f4aea209"
+  },
+  "6pm:9989304": {
+   "t": 1796588588,
+   "slot": "sized",
+   "offer": 3529,
+   "key": "cole haan cloudfeel keeton espadrille flatforms black leather",
+   "name": "Cole Haan Cloudfeel Keeton Espadrille Flatforms",
+   "url": "https://www.6pm.com/p/cole-haan-cloudfeel-keeton-espadrille-flatforms-black-leather/product/9989304/color/72",
+   "source": "6pm",
+   "color": "Black Leather",
+   "cap": "<b>Cole Haan — Cloudfeel Keeton Espadrille Flatforms</b>\nКолір: Black Leather\nРозміри: 9.5, 10, 10.5, 11\n\n💰 <b>3 529 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Cole_Haan",
+   "msgs": {
+    "cap": 1356,
+    "btn": 1361,
+    "kind": "album",
+    "btn_text": "🛒 <b>Cole Haan Cloudfeel Keeton Espadrille Flatforms</b> — 3 529 грн"
+   },
+   "link_id": "8074a629a9dc"
+  },
+  "shop:www.reebok.com:9990989218096": {
+   "t": 1796588588,
+   "slot": "sized",
+   "offer": 2959,
+   "key": "reebok men s charlton third jersey grey",
+   "name": "Reebok Men's Charlton Third Jersey",
+   "url": "https://www.reebok.com/products/reebok-mens-charlton-third-jersey-grey-172546",
+   "source": "Shopify",
+   "color": "Grey",
+   "cap": "<b>Reebok — Men&#x27;s Charlton Third Jersey</b>\nКолір: Grey\nРозміри: S\n\n💰 <b>2 959 грн</b> — з доставкою в Україну, все включено\nУ США зараз −71% від звичайної ціни\n\n🇺🇸 Магазин: США (Reebok)\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #чоловіче_взуття #Reebok",
+   "msgs": {
+    "cap": 1362,
+    "btn": 1366,
+    "kind": "album",
+    "btn_text": "🛒 <b>Reebok Men&#x27;s Charlton Third Jersey</b> — 2 959 грн"
+   },
+   "link_id": "4f48336ef2ab"
   }
  },
  "ua_cache": {
@@ -2084,7 +2121,7 @@
    }
   },
   "kasta|6pm|crocs classic clogs": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal bex": {
@@ -2096,7 +2133,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic clogs with floral cut out design": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal flower": {
@@ -2118,35 +2155,35 @@
    "ua": null
   },
   "kasta|6pm|crocs classic clogs - seasonal graphic": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 women's nappa leather lace up boots": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs classic unfurgettable clogs": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 women's patent leather lace up boots": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs classic frosted clog": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 nappa leather lace up boots": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs classic buckle clogs": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal max": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs classic clogs - glitter": {
@@ -2162,15 +2199,15 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 hardware": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs classic stacked clogs platform sneakers": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs animal crossing classic clogs": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 frill": {
@@ -2182,11 +2219,11 @@
    "ua": null
   },
   "kasta|6pm|crocs classic glitter clogs": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 serena zip": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs classic crafted vegan suede clogs": {
@@ -2194,15 +2231,15 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal warm lined": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs classic crafted canvas clogs": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 leather lace-up boots": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": {
     "price": 10879.0,
     "title": "Черевики 11822207 1460 Smooth Leather Lace Up Boots 8 люверсів зелені Dr. Martens (409903340)",
@@ -2216,7 +2253,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 vegan 8-eye boot": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs classic lined glitter clogs": {
@@ -2224,15 +2261,15 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 warmwair grizzly leather boots": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs classic peppa pig clogs": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 smooth leather boots": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": {
     "price": 10879.0,
     "title": "Черевики 11822207 1460 Smooth Leather Lace Up Boots 8 люверсів зелені Dr. Martens (409903340)",
@@ -2246,7 +2283,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 crazy horse leather boots": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs bluey classic clogs": {
@@ -2254,7 +2291,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal deboss floral": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs squishmallows classic clogs": {
@@ -2272,7 +2309,7 @@
    }
   },
   "kasta|6pm|crocs classic platform clog": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": {
     "price": 2199.0,
     "title": "Крокси Crocs Classic Platform Clog (303899390)",
@@ -2282,7 +2319,7 @@
    }
   },
   "kasta|6pm|crocs toy story classic clog": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 ltt fl": {
@@ -2290,11 +2327,11 @@
    "ua": null
   },
   "kasta|6pm|crocs classic coca-cola clogs": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 j": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|ugg tasman ii spotted": {
@@ -2320,43 +2357,43 @@
    }
   },
   "kasta|6pm|crocs classic i am clogs": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs classic star wars grogu clog": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 t": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs shrek classic clog": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 y": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs star wars classic clogs": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 sr 8-eye boots": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs spongebob squarepants classic clog": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 quad harness": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|crocs classic all-terrain clogs - camo graphics": {
@@ -2394,7 +2431,7 @@
    }
   },
   "kasta|6pm|crocs cocomelon classic clog": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|saucony shadow 5000": {
@@ -3178,7 +3215,7 @@
    "ua": null
   },
   "kasta|6pm|columbia bugaboo v pant": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|kate spade new york duo crinkle metallic leather crossbody bag": {
@@ -3238,7 +3275,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden liandra": {
-   "t": 1796498380,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco snake embossed leather small tulip tote": {
@@ -3570,7 +3607,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic lined clogs": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": {
     "price": 2990.0,
     "title": "Жіночі крокси утеплені Сині Classic Lined Clogs Navy Crocs (349724285)",
@@ -6222,11 +6259,11 @@
    "ua": null
   },
   "kasta|zappos|steve madden monnet": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|steve madden ripper": {
-   "t": 1796501583,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|zappos|steve madden zephyr": {
@@ -8062,15 +8099,15 @@
    "ua": null
   },
   "kasta|shopify|steve madden serenea blazer powder puff": {
-   "t": 1796487799,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|shopify|steve madden nayeli pant powder puff": {
-   "t": 1796487799,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|shopify|steve madden cressa top silver": {
-   "t": 1796487799,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|6pm|ugg classic ultra mini dazzle": {
@@ -8128,15 +8165,15 @@
    "ua": null
   },
   "kasta|shopify|steve madden scarlet black": {
-   "t": 1796491356,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|shopify|steve madden anaya white distressed": {
-   "t": 1796491356,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|shopify|steve madden jayla skirt wine": {
-   "t": 1796491356,
+   "t": 1796588588,
    "ua": null
   },
   "kasta|shopify|steve madden vivienne studded lace dress black": {
@@ -9190,6 +9227,6 @@
    "ua": null
   }
  },
- "last_run": 1796585414,
+ "last_run": 1796588586,
  "last_loud": "2026-12-06"
 }
