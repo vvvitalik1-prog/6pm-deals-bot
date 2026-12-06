@@ -112,7 +112,7 @@
     "btn_text": "🛒 <b>Marc Fisher LTD Vickee</b> — 3 189 грн"
    },
    "link_id": "78cfd60d580d",
-   "checked": 1796534747
+   "checked": 1796557012
   },
   "6pm:9921558": {
    "t": 1796487799,
@@ -151,7 +151,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Athlete Speed Running Tights</b> — 2 279 грн"
    },
    "link_id": "3f03ce99992e",
-   "checked": 1796534747
+   "checked": 1796557012
   },
   "shop:www.reebok.com:10028980732208": {
    "t": 1796487799,
@@ -170,7 +170,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Lawn Club French Terry Hoodie</b> — 2 319 грн"
    },
    "link_id": "d044bd3afbf1",
-   "checked": 1796534747
+   "checked": 1796557012
   },
   "6pm:10062622": {
    "t": 1796491356,
@@ -437,7 +437,7 @@
     "btn_text": "🛒 <b>Marc Fisher LTD Hallyn</b> — 3 299 грн"
    },
    "link_id": "660d25d6c2e9",
-   "checked": 1796534747
+   "checked": 1796557012
   },
   "6pm:10051112": {
    "t": 1796515126,
@@ -550,7 +550,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Native Shoes Apollo 10</b> — 3 359 грн"
    },
-   "link_id": "8187da7b4eb3"
+   "link_id": "8187da7b4eb3",
+   "checked": 1796557012
   },
   "6pm:10046128": {
    "t": 1796538387,
@@ -659,6 +660,42 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Charlton Away Jersey</b> — 2 959 грн"
    },
    "link_id": "15bc1ae9cb18"
+  },
+  "6pm:9961387": {
+   "t": 1796557020,
+   "slot": "sized",
+   "offer": 2619,
+   "key": "adidas truestrength seamless yoga leggings black",
+   "name": "adidas TrueStrength Seamless Yoga Leggings",
+   "url": "https://www.6pm.com/p/adidas-by-stella-mccartney-truestrength-seamless-yoga-leggings-black/product/9961387/color/3",
+   "source": "6pm",
+   "color": "Black",
+   "cap": "<b>adidas — TrueStrength Seamless Yoga Leggings</b>\nКолір: Black\nРозміри: MD\n\n💰 <b>2 619 грн</b> — з доставкою в Україну, все включено\nУ США зараз −78% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#одяг #жіночий_одяг #adidas",
+   "msgs": {
+    "cap": 1298,
+    "btn": 1302,
+    "kind": "album",
+    "btn_text": "🛒 <b>adidas TrueStrength Seamless Yoga Leggings</b> — 2 619 грн"
+   },
+   "link_id": "e210dad3d061"
+  },
+  "shop:www.reebok.com:9990986596656": {
+   "t": 1796557020,
+   "slot": "sized",
+   "offer": 2959,
+   "key": "reebok men s mk dons away jersey grey",
+   "name": "Reebok Men's MK Dons Away Jersey",
+   "url": "https://www.reebok.com/products/reebok-mens-mk-dons-away-jersey-grey-172534",
+   "source": "Shopify",
+   "color": "Grey",
+   "cap": "<b>Reebok — Men&#x27;s MK Dons Away Jersey</b>\nКолір: Grey\nРозміри: M, L\n\n💰 <b>2 959 грн</b> — з доставкою в Україну, все включено\nУ США зараз −71% від звичайної ціни\n\n🇺🇸 Магазин: США (Reebok)\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #чоловіче_взуття #Reebok",
+   "msgs": {
+    "cap": 1303,
+    "btn": 1307,
+    "kind": "album",
+    "btn_text": "🛒 <b>Reebok Men&#x27;s MK Dons Away Jersey</b> — 2 959 грн"
+   },
+   "link_id": "a2f59c050f24"
   }
  },
  "ua_cache": {
@@ -3612,7 +3649,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic clog": {
-   "t": 1796406419,
+   "t": 1796557020,
    "ua": {
     "price": 1999.0,
     "title": "Сабо крокси White Crocs Classic Geometric Clog (303899386)",
@@ -4130,7 +4167,7 @@
    "ua": null
   },
   "kasta|zappos|sanctuary everyday pointelle cardigan": {
-   "t": 1796388885,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|naturalizer pnina tornai for naturalizer - love 2": {
@@ -4138,11 +4175,11 @@
    "ua": null
   },
   "kasta|zappos|sanctuary femme muse button blouse": {
-   "t": 1796384805,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|sanctuary garden eyelet bubble dress": {
-   "t": 1796388885,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|lauren ralph lauren charmeuse halter cocktail dress": {
@@ -4150,7 +4187,7 @@
    "ua": null
   },
   "kasta|zappos|sanctuary effortless lace slip skirt": {
-   "t": 1796388885,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|vince double face v-neck": {
@@ -4166,7 +4203,7 @@
    "ua": null
   },
   "kasta|zappos|dolce vita notice stitch": {
-   "t": 1796366914,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|dolce vita witny": {
@@ -4202,7 +4239,7 @@
    "ua": null
   },
   "kasta|zappos|sanctuary rebel straight crop": {
-   "t": 1796402613,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|allsaints vivian boots": {
@@ -4564,15 +4601,15 @@
    "ua": null
   },
   "kasta|zappos|splendid georgie strp sweater": {
-   "t": 1796417688,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|splendid ottilie cargo pants": {
-   "t": 1796417688,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|steve madden obsession": {
-   "t": 1796417688,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|naturalizer katalina": {
@@ -4592,11 +4629,11 @@
    "ua": null
   },
   "kasta|zappos|columbia khyex pro wind jacket": {
-   "t": 1796321246,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|nike structure 26": {
-   "t": 1796417688,
+   "t": 1796557020,
    "ua": {
     "price": 6488.0,
     "title": "Кросівки чоловічі Structure 26 'Light Armory Diffused Blue' HJ1102-401 Nike блакитні",
@@ -4606,7 +4643,7 @@
    }
   },
   "kasta|zappos|steve madden dessa": {
-   "t": 1796417688,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|eileen fisher lightweight organic cotton denim high-waisted full-length trousers": {
@@ -4698,7 +4735,7 @@
    "ua": null
   },
   "kasta|zappos|madewell fawn open stitch stripe pullover": {
-   "t": 1796438559,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|madewell longline straight in rinse": {
@@ -4992,7 +5029,7 @@
    "ua": null
   },
   "kasta|zappos|joe's jeans the mia ankle w/ seams": {
-   "t": 1796468238,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|eileen fisher petite garment dyed terry bateau neck boxy top": {
@@ -5112,7 +5149,7 @@
    "ua": null
   },
   "kasta|zappos|lauren ralph lauren breton-stripe cotton ribbed midi dress": {
-   "t": 1796460955,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|naturalizer lane slingbacks": {
@@ -5148,7 +5185,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden melody": {
-   "t": 1796464596,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|michael kors laila medium satchel": {
@@ -5320,7 +5357,7 @@
    "ua": null
   },
   "kasta|zappos|free people sorrento stroll printed": {
-   "t": 1796381045,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|allsaints melani top": {
@@ -5344,7 +5381,7 @@
    "ua": null
   },
   "kasta|zappos|nydj teresa wide leg jeans in blue paradise": {
-   "t": 1796468238,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|sanctuary soleil 90s straight": {
@@ -5376,7 +5413,7 @@
    "ua": null
   },
   "kasta|zappos|nydj straight patch pockets jeans in vintage white": {
-   "t": 1796468238,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|new balance fuelcell romero duo trainer softball cleats": {
@@ -5384,7 +5421,7 @@
    "ua": null
   },
   "kasta|zappos|nydj straight front welt patch pockets in blue paradise": {
-   "t": 1796468238,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|dolce vita shauny": {
@@ -5392,7 +5429,7 @@
    "ua": null
   },
   "kasta|zappos|nydj marilyn straight fray hem jeans in wild river": {
-   "t": 1796468238,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|dolce vita gatsby": {
@@ -5400,7 +5437,7 @@
    "ua": null
   },
   "kasta|zappos|nydj mia palazzo jeans in vintage white": {
-   "t": 1796468238,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|dolce vita clara pearl": {
@@ -5424,7 +5461,7 @@
    "ua": null
   },
   "kasta|zappos|nydj straight front button patch pockets": {
-   "t": 1796468238,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|franco sarto jasmine": {
@@ -5616,7 +5653,7 @@
    "ua": null
   },
   "kasta|6pm|rockport tayo": {
-   "t": 1796388885,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|naturalizer 27 edit jaselle": {
@@ -5946,7 +5983,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden wendell": {
-   "t": 1796402613,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|free people misty mini": {
@@ -6202,7 +6239,7 @@
    "ua": null
   },
   "kasta|zappos|joe's jeans the harlowe": {
-   "t": 1796417688,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|nydj teresa wide leg ankle 3\" hem jeans": {
@@ -6294,7 +6331,7 @@
    "ua": null
   },
   "kasta|zappos|nydj teresa ankle jeans in port sea": {
-   "t": 1796417688,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|crocs classic all-terrain clog": {
@@ -6704,7 +6741,7 @@
    "ua": null
   },
   "kasta|6pm|ag hattie high rise barrel in candid": {
-   "t": 1796445913,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|paige mason ankle in big ben": {
@@ -6984,7 +7021,7 @@
    "ua": null
   },
   "kasta|6pm|franco sarto misty": {
-   "t": 1796457810,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|6pm|columbia double flake ii set": {
@@ -7144,15 +7181,15 @@
    "ua": null
   },
   "kasta|zappos|steve madden clog": {
-   "t": 1796468238,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|steve madden xavier": {
-   "t": 1796468238,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|madewell the balloon jean in rinse wash": {
-   "t": 1796468238,
+   "t": 1796557020,
    "ua": null
   },
   "kasta|zappos|nike free metcon 6": {
@@ -8866,8 +8903,76 @@
   "kasta|6pm|madewell balloon jean in greendale wash": {
    "t": 1796553607,
    "ua": null
+  },
+  "kasta|zappos|ugg lo lowmel plains": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|6pm|adidas truestrength seamless yoga leggings": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|6pm|franco sarto andria high shaft boots": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|zappos|stuart weitzman dayna platform sandal": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|zappos|madewell balloon jean in greendale wash": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|zappos|allsaints corbett shorts": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|zappos|sanctuary new day mesh midi dress": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|shopify|reebok women's logo high-rise leggings": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|shopify|reebok bb 1000 retro basketball shoes": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|shopify|reebok workout plus ripple shoes": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|shopify|reebok women's oversized crewneck sweatshirt": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|zappos|madewell embroidered pull-on shorts in poplin": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|zappos|cole haan calli single band sandal": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|zappos|joe's jeans the frankie tailored shortie": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|shopify|reebok nano gym 2.0 training shoes": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|6pm|ag tellis slim fit pants": {
+   "t": 1796557020,
+   "ua": null
+  },
+  "kasta|zappos|joe's jeans the crochet boatneck tank": {
+   "t": 1796557020,
+   "ua": null
   }
  },
- "last_run": 1796553604,
+ "last_run": 1796557012,
  "last_loud": "2026-12-06"
 }
