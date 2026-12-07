@@ -37,7 +37,7 @@
     "btn_text": "🛒 <b>Vans Old Skool Stackform</b> — 4 499 грн"
    },
    "link_id": "ae22cd854c75",
-   "checked": 1796595804
+   "checked": 1796619359
   },
   "shop:www.reebok.com:10066831114544": {
    "t": 1796482288,
@@ -56,7 +56,7 @@
     "btn_text": "🛒 <b>Reebok Crewneck Sweatshirt</b> — 2 279 грн"
    },
    "link_id": "abada540df14",
-   "checked": 1796595804
+   "checked": 1796619359
   },
   "shop:www.reebok.com:10053384438064": {
    "t": 1796482288,
@@ -75,7 +75,7 @@
     "btn_text": "🛒 <b>Reebok Women&#x27;s Wardrobe Essentials Retro Zip Top</b> — 2 279 грн"
    },
    "link_id": "4654bb11da19",
-   "checked": 1796595804
+   "checked": 1796619359
   },
   "shop:www.stevemadden.com:7103262818437": {
    "t": 1796482288,
@@ -94,7 +94,7 @@
     "btn_text": "🛒 <b>Steve Madden KIT DRESS BLACK/WHITE</b> — 2 689 грн"
    },
    "link_id": "345b92ec5a8f",
-   "checked": 1796595804
+   "checked": 1796619359
   },
   "6pm:10014570": {
    "t": 1796487799,
@@ -362,7 +362,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Signature Vector Colorblocked Polo Shirt</b> — 2 319 грн"
    },
    "link_id": "8409992b2aef",
-   "checked": 1796595804
+   "checked": 1796619359
   },
   "shop:www.reebok.com:9941985231152": {
    "t": 1796498380,
@@ -381,7 +381,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Long Sleeve Golf Sweatshirt</b> — 2 459 грн"
    },
    "link_id": "ce44e3369df5",
-   "checked": 1796595804
+   "checked": 1796619359
   },
   "6pm:9945616": {
    "t": 1796501583,
@@ -400,7 +400,7 @@
     "btn_text": "🛒 <b>Seychelles Paloma</b> — 3 289 грн"
    },
    "link_id": "c391e8c8d318",
-   "checked": 1796595804
+   "checked": 1796619359
   },
   "6pm:9991703": {
    "t": 1796504766,
@@ -419,7 +419,7 @@
     "btn_text": "🛒 <b>Dolce Vita Wriley</b> — 3 299 грн"
    },
    "link_id": "b1698bd15098",
-   "checked": 1796595804
+   "checked": 1796619359
   },
   "6pm:10013406": {
    "t": 1796509906,
@@ -495,7 +495,7 @@
     "btn_text": "🛒 <b>Johnston &amp; Murphy Ali Woven Loafer</b> — 3 349 грн"
    },
    "link_id": "acb5752c293b",
-   "checked": 1796595804
+   "checked": 1796619359
   },
   "6pm:9993711": {
    "t": 1796526813,
@@ -514,7 +514,7 @@
     "btn_text": "🛒 <b>Tommy Bahama Ikat Stripe Midi Dress</b> — 2 719 грн"
    },
    "link_id": "45e198abc5e2",
-   "checked": 1796595804
+   "checked": 1796619359
   },
   "6pm:10018021": {
    "t": 1796530819,
@@ -609,7 +609,7 @@
     "btn_text": "🛒 <b>Naturalizer Joy</b> — 3 299 грн"
    },
    "link_id": "22affe4c46f5",
-   "checked": 1796595804
+   "checked": 1796619359
   },
   "6pm:10059964": {
    "t": 1796553607,
@@ -780,7 +780,7 @@
     "btn_text": "🛒 <b>Marc Fisher LTD Zakki</b> — 3 419 грн"
    },
    "link_id": "d4cc9f7ee240",
-   "checked": 1796595804
+   "checked": 1796619359
   },
   "6pm:9460509": {
    "t": 1796576821,
@@ -932,7 +932,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Marc Fisher LTD Valena</b> — 3 529 грн"
    },
-   "link_id": "dda00dc40a23"
+   "link_id": "dda00dc40a23",
+   "checked": 1796619359
   },
   "6pm:10032890": {
    "t": 1796599182,
@@ -951,6 +952,24 @@
     "btn_text": "🛒 <b>Tommy Bahama Canyon Beach Orcas Ombre</b> — 2 899 грн"
    },
    "link_id": "9d902d1fc488"
+  },
+  "6pm:9984296": {
+   "t": 1796619377,
+   "slot": "sized",
+   "offer": 4219,
+   "key": "hoka bondi 9 charcoal grey grey skies",
+   "name": "HOKA Bondi 9",
+   "url": "https://www.6pm.com/p/hoka-bondi-9-charcoal-grey-grey-skies/product/9984296/color/1108565",
+   "source": "6pm",
+   "color": "Charcoal Grey/Grey Skies",
+   "cap": "<b>HOKA — Bondi 9</b>\nКолір: Charcoal Grey/Grey Skies\nРозміри: 8\n\n💰 <b>4 219 грн</b> — з доставкою в Україну, все включено\nВ офіційних магазинах України: 7 800 грн (економія 3 581 грн)\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #HOKA",
+   "msgs": {
+    "cap": 1385,
+    "btn": 1390,
+    "kind": "album",
+    "btn_text": "🛒 <b>HOKA Bondi 9</b> — 4 219 грн"
+   },
+   "link_id": "a3e60d391852"
   }
  },
  "ua_cache": {
@@ -2322,7 +2341,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic lined glitter clogs": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 warmwair grizzly leather boots": {
@@ -2638,7 +2657,7 @@
    "ua": null
   },
   "kasta|6pm|new balance wl574v2": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|timberland allington heights 6\" boots": {
@@ -2776,7 +2795,7 @@
    "ua": null
   },
   "kasta|zappos|crocs zootopia classic clogs": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|steve madden blitzen": {
@@ -2944,7 +2963,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic mary jane clogs": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|steve madden laguna": {
@@ -3122,11 +3141,11 @@
    "ua": null
   },
   "kasta|6pm|michael kors laila extra small crossbody": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden calissi": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|michael kors bryant small convertible crossbody pouchette": {
@@ -3134,7 +3153,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden mayven": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|michael kors quinn small east west tote crossbody": {
@@ -3142,23 +3161,23 @@
    "ua": null
   },
   "kasta|zappos|steve madden brutus": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|michael kors hamilton moderne exta small convertible xbody": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden tilly": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|michael kors laila small satchel": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden ravine": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden lawrence loafer": {
@@ -3166,7 +3185,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden elegant": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|michael kors the michael bag large tote": {
@@ -3180,7 +3199,7 @@
    }
   },
   "kasta|zappos|steve madden peyton": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|michael kors nolita medium top zip convertible shoulder": {
@@ -3188,23 +3207,23 @@
    "ua": null
   },
   "kasta|zappos|steve madden noir": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|michael kors nolita medium chain pouchette": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden sag": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|michael kors quinn large striped east west top zip tote": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden swanky": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|michael kors hamilton moderne large tote": {
@@ -3218,11 +3237,11 @@
    }
   },
   "kasta|zappos|steve madden yukon": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|kate spade new york duo wavy suede crossbody bag": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden shay": {
@@ -3230,51 +3249,51 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york deco crinkle metallic leather mini flap chain crossbody": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden arroyo": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|kate spade new york loop suede crossbody": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden seleste": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco mini crossbody bag": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden merla": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|kate spade new york duo crossbody bag": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden marble": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|kate spade new york duo pebbled leather crossbody bag": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden ritzy": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco quilted leather mini flap chain crossbody": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden trippy": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|vans knu skool elastic lace": {
@@ -3298,27 +3317,27 @@
    "ua": null
   },
   "kasta|zappos|steve madden elida": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco vibrant buds crossbody tote bag": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden faroh": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco crossbody tote bag": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden tia": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco pebbled leather large satchel": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden boardwalk": {
@@ -3326,19 +3345,19 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york bond smooth leather shoulder bag": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden levity": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|kate spade new york dakota croc embossed leather medium convertible shoulder bag": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden brienna": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|kate spade new york grace fine grain leather mini bag": {
@@ -3350,7 +3369,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york deco snake embossed leather small tulip tote": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden dandi": {
@@ -3362,11 +3381,11 @@
    "ua": null
   },
   "kasta|zappos|steve madden kessey": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|zappos|steve madden jessie": {
-   "t": 1796530819,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|kate spade new york bond smooth leather mini bag": {
@@ -4728,7 +4747,7 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman nudist poppy block 75": {
-   "t": 1796519147,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|6pm|eileen fisher peruvian cotton blend v-neck sweater": {
@@ -8788,7 +8807,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's repeat pants": {
-   "t": 1796519147,
+   "t": 1796619377,
    "ua": null
   },
   "kasta|shopify|reebok women's walk ultra 7 dmx max shoes": {
@@ -9320,8 +9339,22 @@
   "kasta|6pm|crocs classic clog - seasonal graphic": {
    "t": 1796614713,
    "ua": null
+  },
+  "kasta|zappos|ugg goldenstar glide": {
+   "t": 1796619377,
+   "ua": null
+  },
+  "kasta|6pm|hoka bondi 9": {
+   "t": 1796619377,
+   "ua": {
+    "price": 7800.0,
+    "title": "Кросівки One One Bondi 9 Wide (s/n0 1162014 CYWH), Білий, Розмір 39 1/3, (US 7.5D), 24.5 см HOKA білі",
+    "href": "https://kasta.ua/uk/product/33494169:584/",
+    "old": null,
+    "source": "Kasta"
+   }
   }
  },
- "last_run": 1796614700,
+ "last_run": 1796619359,
  "last_loud": "2026-12-06"
 }
