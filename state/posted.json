@@ -190,7 +190,7 @@
     "btn_text": "🛒 <b>AllSaints Lettie Shorts</b> — 2 639 грн"
    },
    "link_id": "8beeac06ce16",
-   "checked": 1796585414
+   "checked": 1796610595
   },
   "6pm:10062412": {
    "t": 1796491356,
@@ -209,7 +209,7 @@
     "btn_text": "🛒 <b>Eileen Fisher Petite Lightweight Organic Cotton Denim Round Neck Shell</b> — 2 639 грн"
    },
    "link_id": "1c904b125b57",
-   "checked": 1796585414
+   "checked": 1796610595
   },
   "shop:www.reebok.com:9941984543024": {
    "t": 1796491356,
@@ -228,7 +228,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Sublimation Print Shirt</b> — 2 319 грн"
    },
    "link_id": "fcae3c3b26af",
-   "checked": 1796585414
+   "checked": 1796610595
   },
   "shop:www.reebok.com:10066306498864": {
    "t": 1796491356,
@@ -247,7 +247,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Vector Sleeve Polo Shirt</b> — 2 419 грн"
    },
    "link_id": "bfa4b89125d7",
-   "checked": 1796585414
+   "checked": 1796610595
   },
   "6pm:10062425": {
    "t": 1796494749,
@@ -457,7 +457,7 @@
     "btn_text": "🛒 <b>Tommy Bahama Nova Wave Sunnyside Palms</b> — 2 669 грн"
    },
    "link_id": "f532e67ee02f",
-   "checked": 1796585414
+   "checked": 1796610595
   },
   "6pm:10023766": {
    "t": 1796519147,
@@ -571,7 +571,7 @@
     "btn_text": "🛒 <b>Cole Haan Cloudfeel Asbury Espadrille Wedge Sandals</b> — 3 369 грн"
    },
    "link_id": "411cd9fb7ea7",
-   "checked": 1796585414
+   "checked": 1796610595
   },
   "6pm:10050111": {
    "t": 1796543434,
@@ -723,7 +723,7 @@
     "btn_text": "🛒 <b>Naturalizer Dovie</b> — 3 419 грн"
    },
    "link_id": "fe3166601e98",
-   "checked": 1796585414
+   "checked": 1796610595
   },
   "6pm:9992642": {
    "t": 1796564340,
@@ -742,7 +742,7 @@
     "btn_text": "🛒 <b>Dolce Vita Witny</b> — 3 419 грн"
    },
    "link_id": "75597a849d74",
-   "checked": 1796588586
+   "checked": 1796610595
   },
   "6pm:8674289": {
    "t": 1796567448,
@@ -856,7 +856,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Dolce Vita B.Ntcd</b> — 3 529 грн"
    },
-   "link_id": "90d2f4aea209"
+   "link_id": "90d2f4aea209",
+   "checked": 1796610595
   },
   "6pm:9989304": {
    "t": 1796588588,
@@ -874,7 +875,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Cole Haan Cloudfeel Keeton Espadrille Flatforms</b> — 3 529 грн"
    },
-   "link_id": "8074a629a9dc"
+   "link_id": "8074a629a9dc",
+   "checked": 1796610595
   },
   "shop:www.reebok.com:9990989218096": {
    "t": 1796588588,
@@ -892,7 +894,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Reebok Men&#x27;s Charlton Third Jersey</b> — 2 959 грн"
    },
-   "link_id": "4f48336ef2ab"
+   "link_id": "4f48336ef2ab",
+   "checked": 1796610595
   },
   "6pm:10022833": {
    "t": 1796592315,
@@ -2482,11 +2485,11 @@
    "ua": null
   },
   "kasta|6pm|crocs classic geometric clog": {
-   "t": 1796515126,
+   "t": 1796610611,
    "ua": {
     "price": 2149.0,
-    "title": "Сабо Classic Geometric Clog 44 р 28.4-29 см Чорні 209563-M11/W13 Black Crocs (388693469)",
-    "href": "https://kasta.ua/uk/product/33293721:702/",
+    "title": "Сабо Classic Geometric Clog 43 р 27.7-28.2 см Бежевий 209563-M10/W12 Bone Crocs (388693456)",
+    "href": "https://kasta.ua/uk/product/33293713:582/",
     "old": 2500.0,
     "source": "Kasta"
    }
@@ -2576,7 +2579,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic lined clog": {
-   "t": 1796523473,
+   "t": 1796610611,
    "ua": {
     "price": 2446.0,
     "title": "Сабо крокси утеплені Crocs Classic Lined Clog Black (257737624)",
@@ -2850,7 +2853,7 @@
    "ua": null
   },
   "kasta|6pm|new balance 327 new-b": {
-   "t": 1796523473,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|the north face thermoball hooded jacket": {
@@ -3198,7 +3201,7 @@
    "ua": null
   },
   "kasta|6pm|michael kors hamilton moderne large tote": {
-   "t": 1796170353,
+   "t": 1796610611,
    "ua": {
     "price": 14500.0,
     "title": "Hamilton Moderne Large Tote Bag Жіноча шкіряна сумка шопер сумочка тоут 30F5GNXT3L Michael Kors (417670175)",
@@ -3850,7 +3853,7 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman georgie lace-up": {
-   "t": 1796504766,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|stuart weitzman dayna demi wedge": {
@@ -3866,11 +3869,11 @@
    "ua": null
   },
   "kasta|6pm|veronica beard tia lattice": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|veronica beard cashel": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|vans old skool stackform": {
@@ -3986,7 +3989,7 @@
    }
   },
   "kasta|zappos|michael kors hamilton moderne large tote": {
-   "t": 1796201736,
+   "t": 1796610611,
    "ua": {
     "price": 14500.0,
     "title": "Hamilton Moderne Large Tote Bag Жіноча шкіряна сумка шопер сумочка тоут 30F5GNXT3L Michael Kors (417670175)",
@@ -4000,19 +4003,19 @@
    "ua": null
   },
   "kasta|6pm|allsaints natasha boots": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|allsaints noor dress": {
-   "t": 1796471681,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|veronica beard valentina hiker": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|paige sofia in crisp white": {
-   "t": 1796471681,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|naturalizer fae wide calf": {
@@ -4032,7 +4035,7 @@
    "ua": null
   },
   "kasta|6pm|paige eden top": {
-   "t": 1796471681,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|paige stevie ankle in dark brown distressed coating": {
@@ -4092,11 +4095,11 @@
    "ua": null
   },
   "kasta|zappos|dolce vita gitel": {
-   "t": 1796515126,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|eileen fisher jewel neck sweater": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|zappos|paige arellia ankle in cosmic embellished": {
@@ -4116,7 +4119,7 @@
    "ua": null
   },
   "kasta|6pm|franco sarto jayton": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|zappos|dolce vita b.ntcd": {
@@ -4136,7 +4139,7 @@
    "ua": null
   },
   "kasta|6pm|splendid simone fringe sweater": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|zappos|free people morning meadows long-sleeve maxi dress": {
@@ -4156,7 +4159,7 @@
    "ua": null
   },
   "kasta|zappos|johnston & murphy space dye full zip": {
-   "t": 1796515126,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|paige claudine in lived in crisp white surfside": {
@@ -4180,7 +4183,7 @@
    "ua": null
   },
   "kasta|6pm|paige leenah 32\" seamed beltloops in stones": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|zappos|dolce vita baiden": {
@@ -4316,7 +4319,7 @@
    "ua": null
   },
   "kasta|6pm|paige sasha 32in in low key": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|zappos|herschel supply co. novel carry-on duffel": {
@@ -4416,7 +4419,7 @@
    "ua": null
   },
   "kasta|6pm|vince oversized wool cash polo": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|zappos|marc fisher ltd poppy": {
@@ -4690,7 +4693,7 @@
    "ua": null
   },
   "kasta|6pm|ag evie a line mini skirt": {
-   "t": 1796471681,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|ag anisten high-rise boot in mureau": {
@@ -4722,7 +4725,7 @@
    "ua": null
   },
   "kasta|6pm|eileen fisher peruvian cotton blend v-neck sweater": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|steve madden alluring": {
@@ -4766,7 +4769,7 @@
    "ua": null
   },
   "kasta|6pm|the north face thermoball vest": {
-   "t": 1796523473,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 solar flare": {
@@ -4834,7 +4837,7 @@
    "ua": null
   },
   "kasta|6pm|paige maliah rompers in revolution": {
-   "t": 1796504766,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|stuart weitzman carmen wedge": {
@@ -4842,7 +4845,7 @@
    "ua": null
   },
   "kasta|6pm|marc fisher ltd narysa": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|eileen fisher organic cotton pucker check scoop neck vest": {
@@ -4904,7 +4907,7 @@
    "ua": null
   },
   "kasta|6pm|eileen fisher lightweight organic cotton denim high-waisted full-length trousers": {
-   "t": 1796523473,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|zappos|marmot novus lt jacket": {
@@ -4960,7 +4963,7 @@
    "ua": null
   },
   "kasta|6pm|new balance fuelcell supercomp trainer v3": {
-   "t": 1796333568,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|zappos|cole haan go-to janece dress boots": {
@@ -4976,7 +4979,7 @@
    "ua": null
   },
   "kasta|6pm|vince margo": {
-   "t": 1796421309,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|zappos|free people raven printed mini dress": {
@@ -5858,7 +5861,7 @@
    "ua": null
   },
   "kasta|6pm|vince eris": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|vince omega": {
@@ -8662,7 +8665,7 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman felicity espadrille sandal": {
-   "t": 1796504766,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|stuart weitzman sofia 45 slide": {
@@ -8670,7 +8673,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's club c double shoes": {
-   "t": 1796504766,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|stuart weitzman cece block slide 50": {
@@ -8686,11 +8689,11 @@
    "ua": null
   },
   "kasta|6pm|veronica beard cera zip short boots": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|shopify|reebok men's club c revenge vintage shoes": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|veronica beard cassiel slide sandals": {
@@ -8698,11 +8701,11 @@
    "ua": null
   },
   "kasta|shopify|reebok women's highstreet high-rise pants": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|shopify|reebok engine a 26 basketball shoes": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|veronica beard margaux slides": {
@@ -8710,11 +8713,11 @@
    "ua": null
   },
   "kasta|shopify|reebok nano x5 edge training shoes": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|shopify|reebok engine lt shoes": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|kate spade new york loop espadrille wedge sandals": {
@@ -8722,11 +8725,11 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york loop block heel sandals": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|shopify|reebok women's phase advantage tennis shoes": {
-   "t": 1796509906,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|zappos|paige mason ankle in vail": {
@@ -8734,11 +8737,11 @@
    "ua": null
   },
   "kasta|shopify|reebok women's crewneck sweatshirt": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|shopify|reebok women's mid-rise wide-leg pants": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|naturalizer reese boots": {
@@ -8746,7 +8749,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's club c revenge vintage shoes": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|eileen fisher organic cotton lofty gauze ankle pants": {
@@ -8754,11 +8757,11 @@
    "ua": null
   },
   "kasta|6pm|eileen fisher nava sandal": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|naturalizer emily extra wide calf knee high boots": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|6pm|stuart weitzman poppy slide": {
@@ -8774,7 +8777,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's oversized full-zip hoodie": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|shopify|reebok men's repeat pants": {
@@ -8810,7 +8813,7 @@
    "ua": null
   },
   "kasta|6pm|naturalizer rena2 wide calf boots": {
-   "t": 1796519147,
+   "t": 1796610611,
    "ua": null
   },
   "kasta|shopify|reebok campio xt kilty shoes": {
@@ -9294,8 +9297,20 @@
   "kasta|zappos|crocs classic work clogs": {
    "t": 1796605932,
    "ua": null
+  },
+  "kasta|6pm|the north face warm antora rain jacket": {
+   "t": 1796610611,
+   "ua": null
+  },
+  "kasta|6pm|stuart weitzman vinnie 50 slingback": {
+   "t": 1796610611,
+   "ua": null
+  },
+  "kasta|zappos|sam edelman penny": {
+   "t": 1796610611,
+   "ua": null
   }
  },
- "last_run": 1796605918,
+ "last_run": 1796610595,
  "last_loud": "2026-12-06"
 }
