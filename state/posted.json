@@ -37,7 +37,7 @@
     "btn_text": "🛒 <b>Vans Old Skool Stackform</b> — 4 499 грн"
    },
    "link_id": "ae22cd854c75",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "shop:www.reebok.com:10066831114544": {
    "t": 1796482288,
@@ -56,7 +56,7 @@
     "btn_text": "🛒 <b>Reebok Crewneck Sweatshirt</b> — 2 279 грн"
    },
    "link_id": "abada540df14",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "shop:www.reebok.com:10053384438064": {
    "t": 1796482288,
@@ -75,7 +75,7 @@
     "btn_text": "🛒 <b>Reebok Women&#x27;s Wardrobe Essentials Retro Zip Top</b> — 2 279 грн"
    },
    "link_id": "4654bb11da19",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "shop:www.stevemadden.com:7103262818437": {
    "t": 1796482288,
@@ -94,7 +94,7 @@
     "btn_text": "🛒 <b>Steve Madden KIT DRESS BLACK/WHITE</b> — 2 689 грн"
    },
    "link_id": "345b92ec5a8f",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "6pm:10014570": {
    "t": 1796487799,
@@ -362,7 +362,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Signature Vector Colorblocked Polo Shirt</b> — 2 319 грн"
    },
    "link_id": "8409992b2aef",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "shop:www.reebok.com:9941985231152": {
    "t": 1796498380,
@@ -381,7 +381,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Long Sleeve Golf Sweatshirt</b> — 2 459 грн"
    },
    "link_id": "ce44e3369df5",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "6pm:9945616": {
    "t": 1796501583,
@@ -400,7 +400,7 @@
     "btn_text": "🛒 <b>Seychelles Paloma</b> — 3 289 грн"
    },
    "link_id": "c391e8c8d318",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "6pm:9991703": {
    "t": 1796504766,
@@ -419,7 +419,7 @@
     "btn_text": "🛒 <b>Dolce Vita Wriley</b> — 3 299 грн"
    },
    "link_id": "b1698bd15098",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "6pm:10013406": {
    "t": 1796509906,
@@ -495,7 +495,7 @@
     "btn_text": "🛒 <b>Johnston &amp; Murphy Ali Woven Loafer</b> — 3 349 грн"
    },
    "link_id": "acb5752c293b",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "6pm:9993711": {
    "t": 1796526813,
@@ -514,7 +514,7 @@
     "btn_text": "🛒 <b>Tommy Bahama Ikat Stripe Midi Dress</b> — 2 719 грн"
    },
    "link_id": "45e198abc5e2",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "6pm:10018021": {
    "t": 1796530819,
@@ -609,7 +609,7 @@
     "btn_text": "🛒 <b>Naturalizer Joy</b> — 3 299 грн"
    },
    "link_id": "22affe4c46f5",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "6pm:10059964": {
    "t": 1796553607,
@@ -780,7 +780,7 @@
     "btn_text": "🛒 <b>Marc Fisher LTD Zakki</b> — 3 419 грн"
    },
    "link_id": "d4cc9f7ee240",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "6pm:9460509": {
    "t": 1796576821,
@@ -934,7 +934,7 @@
     "btn_text": "🛒 <b>Marc Fisher LTD Valena</b> — 3 529 грн"
    },
    "link_id": "dda00dc40a23",
-   "checked": 1796619359
+   "checked": 1796643773
   },
   "6pm:10032890": {
    "t": 1796599182,
@@ -971,7 +971,27 @@
     "kind": "album",
     "btn_text": "🛒 <b>HOKA Bondi 9</b> — 4 219 грн"
    },
-   "link_id": "a3e60d391852"
+   "link_id": "a3e60d391852",
+   "checked": 1796643773,
+   "sold": 1796643773
+  },
+  "6pm:9906795": {
+   "t": 1796643792,
+   "slot": "sized",
+   "offer": 3189,
+   "key": "sam edelman kimberly black 1",
+   "name": "Sam Edelman Kimberly",
+   "url": "https://www.6pm.com/p/circus-ny-by-sam-edelman-kimberly-black-1/product/9906795/color/125647",
+   "source": "6pm",
+   "color": "Black 1",
+   "cap": "<b>Sam Edelman — Kimberly</b>\nКолір: Black 1\nРозміри: 8\n\n💰 <b>3 189 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Sam_Edelman",
+   "msgs": {
+    "cap": 1391,
+    "btn": 1396,
+    "kind": "album",
+    "btn_text": "🛒 <b>Sam Edelman Kimberly</b> — 3 189 грн"
+   },
+   "link_id": "f27eb521330f"
   }
  },
  "ua_cache": {
@@ -2655,7 +2675,7 @@
    "ua": null
   },
   "kasta|6pm|ugg tazz sun stitch": {
-   "t": 1796538387,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|new balance wl574v2": {
@@ -4319,7 +4339,7 @@
    "ua": null
   },
   "kasta|zappos|johnston & murphy connelly plain toe boots": {
-   "t": 1796553607,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|ag mari mid-rise slim straight crop jeans in marina blue": {
@@ -4371,7 +4391,7 @@
    "ua": null
   },
   "kasta|zappos|allsaints chia dress": {
-   "t": 1796553607,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|allsaints filippa top": {
@@ -4435,7 +4455,7 @@
    "ua": null
   },
   "kasta|6pm|eileen fisher lee 2": {
-   "t": 1796553607,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|steve madden dollie": {
@@ -4471,7 +4491,7 @@
    "ua": null
   },
   "kasta|6pm|lauren ralph lauren charmeuse halter cocktail dress": {
-   "t": 1796553607,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|sanctuary effortless lace slip skirt": {
@@ -4487,7 +4507,7 @@
    "ua": null
   },
   "kasta|6pm|eileen fisher lace": {
-   "t": 1796553607,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|dolce vita notice stitch": {
@@ -4939,11 +4959,11 @@
    "ua": null
   },
   "kasta|zappos|marmot novus lt jacket": {
-   "t": 1796538387,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|allsaints darma dress": {
-   "t": 1796553607,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|franco sarto timmy wide calf": {
@@ -5027,7 +5047,7 @@
    "ua": null
   },
   "kasta|zappos|madewell longline straight in rinse": {
-   "t": 1796333568,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|madewell debs pull-on w track stripe": {
@@ -5175,7 +5195,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden truthful": {
-   "t": 1796534757,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|steve madden sebi": {
@@ -5223,7 +5243,7 @@
    "ua": null
   },
   "kasta|6pm|vince parma strappy": {
-   "t": 1796519147,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|sam edelman laguna": {
@@ -5357,7 +5377,7 @@
    "ua": null
   },
   "kasta|6pm|allsaints sapphire suede loafer": {
-   "t": 1796549915,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|kate spade new york colby tall heeled boots": {
@@ -5473,7 +5493,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden melody": {
-   "t": 1796557020,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|michael kors laila medium satchel": {
@@ -5525,11 +5545,11 @@
    "ua": null
   },
   "kasta|zappos|ag brinley mid-rise straight in carpinteria": {
-   "t": 1796553607,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|allsaints luna micro paper bag": {
-   "t": 1796553607,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|madewell the perfect vintage wide-leg crop jean": {
@@ -5553,11 +5573,11 @@
    "ua": null
   },
   "kasta|zappos|free people all you need denim covera": {
-   "t": 1796377152,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|free people oracle low rise slim stra": {
-   "t": 1796543434,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|michael kors alina flex sling pump": {
@@ -5613,7 +5633,7 @@
    "ua": null
   },
   "kasta|zappos|free people farrah western boots": {
-   "t": 1796543434,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|dolce vita kanika": {
@@ -5861,7 +5881,7 @@
    "ua": null
   },
   "kasta|zappos|lauren ralph lauren twill flare ankle pants": {
-   "t": 1796534757,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|nydj plus wide leg cropped cargo": {
@@ -6095,7 +6115,7 @@
    "ua": null
   },
   "kasta|zappos|guess funzy": {
-   "t": 1796543434,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|cole haan originalgrand cityspectre": {
@@ -6395,7 +6415,7 @@
    "ua": null
   },
   "kasta|6pm|sanctuary reissue peace pants": {
-   "t": 1796409934,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|eileen fisher wide ankle trouser": {
@@ -6415,7 +6435,7 @@
    "ua": null
   },
   "kasta|6pm|naturalizer galaxy": {
-   "t": 1796538387,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|dolce vita notice": {
@@ -6713,7 +6733,7 @@
    "ua": null
   },
   "kasta|zappos|naturalizer tiffi": {
-   "t": 1796424993,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|free people we the free scout wide-leg jeans": {
@@ -6733,7 +6753,7 @@
    "ua": null
   },
   "kasta|zappos|clarks kidiki sun": {
-   "t": 1796424993,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|eileen fisher purl": {
@@ -6741,7 +6761,7 @@
    "ua": null
   },
   "kasta|zappos|naturalizer haven": {
-   "t": 1796424993,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|rockport rhett": {
@@ -6749,7 +6769,7 @@
    "ua": null
   },
   "kasta|zappos|franco sarto kate slingback": {
-   "t": 1796424993,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|nydj mia palazzo ankle jeans in trail lands": {
@@ -6989,11 +7009,11 @@
    "ua": null
   },
   "kasta|zappos|marc fisher ltd lenore": {
-   "t": 1796433908,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|columbia boulder falls jacket": {
-   "t": 1796433908,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|nydj sheri ankle in oasis sand": {
@@ -7001,7 +7021,7 @@
    "ua": null
   },
   "kasta|zappos|lauren ralph lauren floral voile off-the-shoulder dress": {
-   "t": 1796433908,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|steve madden daney": {
@@ -7013,7 +7033,7 @@
    "ua": null
   },
   "kasta|zappos|lauren ralph lauren striped cotton-blend ribbed tee dress": {
-   "t": 1796433908,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|cole haan grand crosscourt hallet runners": {
@@ -8853,7 +8873,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's club c extra shoes": {
-   "t": 1796519147,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|stuart weitzman dayna wedge slide": {
@@ -8861,7 +8881,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's logo relaxed fleece pants": {
-   "t": 1796519147,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|vince ali thong sandals": {
@@ -8877,7 +8897,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's patent pant": {
-   "t": 1796523473,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|kate spade new york spade flower thong sandal": {
@@ -8885,7 +8905,7 @@
    "ua": null
   },
   "kasta|shopify|reebok club c revenge shoes": {
-   "t": 1796523473,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|6pm|adidas zg23 golf shoes": {
@@ -8897,15 +8917,15 @@
    "ua": null
   },
   "kasta|shopify|reebok women's club c golf shoes": {
-   "t": 1796523473,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|madewell pieced barrel in mckinney wash": {
-   "t": 1796523473,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|madewell balloon jeans with military pockets in raebrook wash": {
-   "t": 1796523473,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|tory burch multi strap heel sandals 90mm": {
@@ -8929,7 +8949,7 @@
    "ua": null
   },
   "kasta|6pm|joe's jeans the harlowe trouser shorts": {
-   "t": 1796523473,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|lauren ralph lauren rib-knit sleeveless sweater": {
@@ -9081,11 +9101,11 @@
    "ua": null
   },
   "kasta|zappos|cole haan go-to ensley slide": {
-   "t": 1796538387,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|tory burch studded mule": {
-   "t": 1796538387,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|splendid carissa twill pants": {
@@ -9205,7 +9225,7 @@
    "ua": null
   },
   "kasta|zappos|stuart weitzman dayna platform sandal": {
-   "t": 1796557020,
+   "t": 1796643792,
    "ua": null
   },
   "kasta|zappos|madewell balloon jean in greendale wash": {
@@ -9415,8 +9435,44 @@
   "kasta|zappos|calvin klein chiffon a-line with lurex": {
    "t": 1796635853,
    "ua": null
+  },
+  "kasta|6pm|sam edelman kimberly": {
+   "t": 1796643792,
+   "ua": null
+  },
+  "kasta|6pm|steve madden bramble": {
+   "t": 1796643792,
+   "ua": null
+  },
+  "kasta|6pm|new balance wx857v2": {
+   "t": 1796643792,
+   "ua": null
+  },
+  "kasta|zappos|lauren ralph lauren metallic off-the-shoulder cocktail dress": {
+   "t": 1796643792,
+   "ua": null
+  },
+  "kasta|zappos|lauren ralph lauren ribbed sleeveless mockneck sweater dress": {
+   "t": 1796643792,
+   "ua": null
+  },
+  "kasta|zappos|sam edelman jace": {
+   "t": 1796643792,
+   "ua": null
+  },
+  "kasta|zappos|madewell the amee wedge platform sandal": {
+   "t": 1796643792,
+   "ua": null
+  },
+  "kasta|zappos|eileen fisher striped organic cotton slub crew neck short sleeve top": {
+   "t": 1796643792,
+   "ua": null
+  },
+  "kasta|zappos|splendid stella linen trim pants": {
+   "t": 1796643792,
+   "ua": null
   }
  },
- "last_run": 1796640405,
- "last_loud": "2026-12-06"
+ "last_run": 1796643773,
+ "last_loud": "2026-12-07"
 }
