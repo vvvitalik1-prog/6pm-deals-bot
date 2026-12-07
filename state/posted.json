@@ -37,7 +37,7 @@
     "btn_text": "🛒 <b>Vans Old Skool Stackform</b> — 4 499 грн"
    },
    "link_id": "ae22cd854c75",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "shop:www.reebok.com:10066831114544": {
    "t": 1796482288,
@@ -56,7 +56,7 @@
     "btn_text": "🛒 <b>Reebok Crewneck Sweatshirt</b> — 2 279 грн"
    },
    "link_id": "abada540df14",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "shop:www.reebok.com:10053384438064": {
    "t": 1796482288,
@@ -75,7 +75,7 @@
     "btn_text": "🛒 <b>Reebok Women&#x27;s Wardrobe Essentials Retro Zip Top</b> — 2 279 грн"
    },
    "link_id": "4654bb11da19",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "shop:www.stevemadden.com:7103262818437": {
    "t": 1796482288,
@@ -94,7 +94,7 @@
     "btn_text": "🛒 <b>Steve Madden KIT DRESS BLACK/WHITE</b> — 2 689 грн"
    },
    "link_id": "345b92ec5a8f",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "6pm:10014570": {
    "t": 1796487799,
@@ -362,7 +362,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Signature Vector Colorblocked Polo Shirt</b> — 2 319 грн"
    },
    "link_id": "8409992b2aef",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "shop:www.reebok.com:9941985231152": {
    "t": 1796498380,
@@ -381,7 +381,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Long Sleeve Golf Sweatshirt</b> — 2 459 грн"
    },
    "link_id": "ce44e3369df5",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "6pm:9945616": {
    "t": 1796501583,
@@ -400,7 +400,7 @@
     "btn_text": "🛒 <b>Seychelles Paloma</b> — 3 289 грн"
    },
    "link_id": "c391e8c8d318",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "6pm:9991703": {
    "t": 1796504766,
@@ -419,7 +419,7 @@
     "btn_text": "🛒 <b>Dolce Vita Wriley</b> — 3 299 грн"
    },
    "link_id": "b1698bd15098",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "6pm:10013406": {
    "t": 1796509906,
@@ -495,7 +495,7 @@
     "btn_text": "🛒 <b>Johnston &amp; Murphy Ali Woven Loafer</b> — 3 349 грн"
    },
    "link_id": "acb5752c293b",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "6pm:9993711": {
    "t": 1796526813,
@@ -514,7 +514,7 @@
     "btn_text": "🛒 <b>Tommy Bahama Ikat Stripe Midi Dress</b> — 2 719 грн"
    },
    "link_id": "45e198abc5e2",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "6pm:10018021": {
    "t": 1796530819,
@@ -609,7 +609,7 @@
     "btn_text": "🛒 <b>Naturalizer Joy</b> — 3 299 грн"
    },
    "link_id": "22affe4c46f5",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "6pm:10059964": {
    "t": 1796553607,
@@ -781,7 +781,7 @@
     "btn_text": "🛒 <b>Marc Fisher LTD Zakki</b> — 3 419 грн"
    },
    "link_id": "d4cc9f7ee240",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "6pm:9460509": {
    "t": 1796576821,
@@ -935,7 +935,7 @@
     "btn_text": "🛒 <b>Marc Fisher LTD Valena</b> — 3 529 грн"
    },
    "link_id": "dda00dc40a23",
-   "checked": 1796643773
+   "checked": 1796668431
   },
   "6pm:10032890": {
    "t": 1796599182,
@@ -992,7 +992,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Sam Edelman Kimberly</b> — 3 189 грн"
    },
-   "link_id": "f27eb521330f"
+   "link_id": "f27eb521330f",
+   "checked": 1796668431
   },
   "6pm:10014189": {
    "t": 1796664954,
@@ -1011,6 +1012,24 @@
     "btn_text": "🛒 <b>Naturalizer Katalina</b> — 3 359 грн"
    },
    "link_id": "45d51538967d"
+  },
+  "6pm:10012725": {
+   "t": 1796668452,
+   "slot": "sized",
+   "offer": 3399,
+   "key": "dolce vita notice mesh light leopard",
+   "name": "Dolce Vita Notice Mesh",
+   "url": "https://www.6pm.com/p/dolce-vita-notice-mesh-light-leopard/product/10012725/color/100963",
+   "source": "6pm",
+   "color": "Light Leopard",
+   "cap": "<b>Dolce Vita — Notice Mesh</b>\nКолір: Light Leopard\nРозміри: 6, 6.5, 7.5\n\n💰 <b>3 399 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Dolce_Vita",
+   "msgs": {
+    "cap": 1403,
+    "btn": 1408,
+    "kind": "album",
+    "btn_text": "🛒 <b>Dolce Vita Notice Mesh</b> — 3 399 грн"
+   },
+   "link_id": "51bd1a0a0dc9"
   }
  },
  "ua_cache": {
@@ -1840,7 +1859,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden reyes": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|ugg lo lowmel": {
@@ -1978,27 +1997,27 @@
    "ua": null
   },
   "kasta|zappos|new balance 574 core hook & loop": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|skechers arch fit laguna - adore her": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|new balance 574 vulc": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|skechers reggae fest - fantasy": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|skechers keepsakes cozy - cozy mid hands free slip-ins": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|new balance 574 lace": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|crocs disney snow white classic clogs": {
@@ -2006,7 +2025,7 @@
    "ua": null
   },
   "kasta|6pm|skechers million air-elivaed air": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|new balance 574 greens v2": {
@@ -2018,7 +2037,7 @@
    "ua": null
   },
   "kasta|6pm|vans old skool": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": {
     "price": 2880.0,
     "title": "Чорні кеди old skool Vans Sk-8 HI",
@@ -2028,19 +2047,19 @@
    }
   },
   "kasta|zappos|new balance 530 bungee": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|vans old skool 36 cup": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|new balance 530": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|new balance 327": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": {
     "price": 4339.0,
     "title": "Темно-сірі кросівки 327 45,5 (11,5) 29,5 см (U327346) New Balance U327 зелені",
@@ -2050,11 +2069,11 @@
    }
   },
   "kasta|6pm|vans old skool v": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|hoka clifton 10": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": {
     "price": 6100.0,
     "title": "Кросівки One One W Clifton 10 (s/n 1162031 WTLC), Білий, Розмір 40 (US 8.5B), 25 см HOKA білі повсякденні",
@@ -2064,7 +2083,7 @@
    }
   },
   "kasta|6pm|vans mte ultrarange 2.0 se": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|hoka clifton 9 gtx": {
@@ -2072,7 +2091,7 @@
    "ua": null
   },
   "kasta|6pm|vans knu skool": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": {
     "price": 3790.0,
     "title": "Бежеві кеди Vans Knu Skool VN000D750CK1",
@@ -2092,7 +2111,7 @@
    }
   },
   "kasta|6pm|vans knu skool stacklite": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|moon boot moon247 xlace": {
@@ -2100,7 +2119,7 @@
    "ua": null
   },
   "kasta|zappos|hoka speedgoat 6": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 y": {
@@ -2112,7 +2131,7 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 pascal max": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|on cloud x 4": {
@@ -2120,15 +2139,15 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 bex ltt": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|on cloud sky": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 quad harness": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|on cloud play": {
@@ -2136,15 +2155,15 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 pascal flower": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|on cloud x 3": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|vans old skool v": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 frill": {
@@ -2168,11 +2187,11 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 pascal virginia": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|vans old skool 36 cup": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|vans old skool v heart": {
@@ -2180,7 +2199,7 @@
    "ua": null
   },
   "kasta|zappos|vans mte ultrarange 2.0 se": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|vans knu skool": {
@@ -2192,11 +2211,11 @@
    "ua": null
   },
   "kasta|zappos|vans knu skool stacklite": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|crocs classic bae clogs": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|moon boot icon nylon": {
@@ -2204,7 +2223,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic graphic clogs": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|moon boot icon unicorn": {
@@ -2224,11 +2243,11 @@
    "ua": null
   },
   "kasta|6pm|crocs classic lined clog": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": {
-    "price": 2730.0,
-    "title": "Дитячі крокси утеплені Classic Clog k Bright Cobalt Kids Crocs Lined (349864910)",
-    "href": "https://kasta.ua/uk/product/25182149:699/",
+    "price": 2990.0,
+    "title": "Дитячі крокси утеплені Classic Clog k Bright Cobalt Kids Crocs Lined (349864908)",
+    "href": "https://kasta.ua/uk/product/25182149:624/",
     "old": null,
     "source": "Kasta"
    }
@@ -2238,11 +2257,11 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal bex": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 bex smooth leather lace up boots": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|crocs classic clogs with floral cut out design": {
@@ -2250,7 +2269,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal flower": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|crocs classic bae clog": {
@@ -2304,7 +2323,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal floral": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|crocs classic marimekko clog": {
@@ -2340,7 +2359,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic crafted vegan suede clogs": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal warm lined": {
@@ -3652,7 +3671,7 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york deco colorblocked pebbled leather medium crossbody tote": {
-   "t": 1796549915,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|kate spade new york halo glazed leather crossbody": {
@@ -4814,7 +4833,7 @@
    "ua": null
   },
   "kasta|6pm|new balance 574 lace": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|the north face thermoball vest": {
@@ -4822,7 +4841,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 solar flare": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|michael kors jet set small camera xbody": {
@@ -6336,7 +6355,7 @@
    "ua": null
   },
   "kasta|zappos|new balance 327 bungee lace": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|crocs hello kitty iam classic clog": {
@@ -8132,11 +8151,11 @@
    "ua": null
   },
   "kasta|shopify|steve madden daciana black leather": {
-   "t": 1796573324,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|shopify|steve madden santino teal suede": {
-   "t": 1796573324,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|shopify|steve madden super bloom multi bikini bottom": {
@@ -8224,7 +8243,7 @@
    "ua": null
   },
   "kasta|6pm|ugg classic ultra mini dazzle": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|zappos|ugg classic ultra mini dazzle": {
@@ -8240,7 +8259,7 @@
    "ua": null
   },
   "kasta|6pm|birkenstock arizona": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": {
     "price": 7285.0,
     "title": "Шльопанці 1027164 Birkenstock Arizona (317286264)",
@@ -9214,7 +9233,7 @@
    "ua": null
   },
   "kasta|zappos|ugg lo lowmel plains": {
-   "t": 1796557020,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|adidas truestrength seamless yoga leggings": {
@@ -9312,11 +9331,11 @@
    "ua": null
   },
   "kasta|zappos|timberland quilted berber modern lifestyle clog slipper": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|crocs super mario character classic clog": {
-   "t": 1796581765,
+   "t": 1796668452,
    "ua": null
   },
   "kasta|6pm|ugg classic micro": {
@@ -9516,8 +9535,12 @@
   "kasta|6pm|steve madden improv": {
    "t": 1796664954,
    "ua": null
+  },
+  "kasta|zappos|kate spade new york duo snake embossed leather crossbody bag": {
+   "t": 1796668452,
+   "ua": null
   }
  },
- "last_run": 1796664937,
+ "last_run": 1796668431,
  "last_loud": "2026-12-07"
 }
