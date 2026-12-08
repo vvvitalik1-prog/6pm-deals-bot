@@ -266,7 +266,7 @@
     "btn_text": "🛒 <b>Eileen Fisher Lightweight Organic Cotton Denim Round Neck Shell</b> — 2 639 грн"
    },
    "link_id": "7439159da67a",
-   "checked": 1796664937
+   "checked": 1796687851
   },
   "6pm:10001026": {
    "t": 1796494749,
@@ -285,7 +285,7 @@
     "btn_text": "🛒 <b>Tommy Bahama St. Lucia Wrap Pull On Skirt</b> — 2 639 грн"
    },
    "link_id": "2697e9647425",
-   "checked": 1796664937
+   "checked": 1796687851
   },
   "shop:www.reebok.com:10066306433328": {
    "t": 1796494749,
@@ -304,7 +304,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Scuba Knit Crew Sweatshirt</b> — 2 459 грн"
    },
    "link_id": "e12f946602c0",
-   "checked": 1796664937
+   "checked": 1796687851
   },
   "shop:www.reebok.com:10007873487152": {
    "t": 1796494749,
@@ -323,7 +323,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Favorite 5-Pocket Relaxed Fit Golf Pants</b> — 2 459 грн"
    },
    "link_id": "caaa7a200686",
-   "checked": 1796664937
+   "checked": 1796687851
   },
   "6pm:10048150": {
    "t": 1796498380,
@@ -476,7 +476,7 @@
     "btn_text": "🛒 <b>Johnston &amp; Murphy XC4 Long-Sleeve Dress Knit Shirt</b> — 2 659 грн"
    },
    "link_id": "210b1307eca3",
-   "checked": 1796664937
+   "checked": 1796687851
   },
   "6pm:10018312": {
    "t": 1796523473,
@@ -590,7 +590,7 @@
     "btn_text": "🛒 <b>Splendid Livie Stripe Pullover</b> — 2 759 грн"
    },
    "link_id": "fb3449139500",
-   "checked": 1796664937
+   "checked": 1796687851
   },
   "6pm:9161967": {
    "t": 1796549915,
@@ -916,7 +916,7 @@
     "btn_text": "🛒 <b>Johnston &amp; Murphy Brushed Button-Front Knit</b> — 2 889 грн"
    },
    "link_id": "ad60dd617882",
-   "checked": 1796664937
+   "checked": 1796687851
   },
   "6pm:10009808": {
    "t": 1796595825,
@@ -1011,7 +1011,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Naturalizer Katalina</b> — 3 359 грн"
    },
-   "link_id": "45d51538967d"
+   "link_id": "45d51538967d",
+   "checked": 1796687851
   },
   "6pm:10012725": {
    "t": 1796668452,
@@ -2563,23 +2564,23 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 serena mono j": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|crocs disney winnie the pooh classic clog": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|zappos|dr. martens zebzag laceless": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|crocs classic marbled tie-dye clogs": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 rain": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|crocs classic geometric clog": {
@@ -2597,7 +2598,7 @@
    "ua": null
   },
   "kasta|6pm|saucony shadow 5000": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|saucony originals shadow 6000": {
@@ -2605,31 +2606,31 @@
    "ua": null
   },
   "kasta|zappos|dr. martens jadon max": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|zappos|dr. martens jadon arc": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|saucony excursion tr17": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|zappos|dr. martens jadon faux-fur lined": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|zappos|dr. martens jadon emboss floral": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|saucony kinvara 15": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|zappos|dr. martens jadon hi hardware": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|sorel rein cb clog": {
@@ -2637,7 +2638,7 @@
    "ua": null
   },
   "kasta|6pm|sorel slabtown 62' six waterproof": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|sorel out n about iv strap waterproof": {
@@ -2649,27 +2650,27 @@
    "ua": null
   },
   "kasta|6pm|the north face freedom insulated jacket": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|the north face daybreak mid rain parka": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|the north face graphic mudder trucker": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|zappos|birkenstock boston clog rivets tonal - suede": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|the north face metropolis parka": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|zappos|birkenstock tokio - nubuck": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|the north face jester backpack": {
@@ -2687,7 +2688,7 @@
    }
   },
   "kasta|6pm|the north face class v brimmer": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|zappos|crocs ghostbusters classic clogs": {
@@ -2703,7 +2704,7 @@
    "ua": null
   },
   "kasta|6pm|the north face osito full zip hoodie": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|zappos|crocs classic bae clog": {
@@ -3941,7 +3942,7 @@
    "ua": null
   },
   "kasta|6pm|eileen fisher harlow": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|stuart weitzman georgie lace-up": {
@@ -3949,11 +3950,11 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman dayna demi wedge": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|stuart weitzman nudist wrap 50": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|paige leenah ankle mini patch pockets in chicory coffee": {
@@ -4091,7 +4092,7 @@
    }
   },
   "kasta|6pm|eileen fisher aloft": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|allsaints natasha boots": {
@@ -4111,11 +4112,11 @@
    "ua": null
   },
   "kasta|6pm|naturalizer fae wide calf": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|paige arellia ankle in cosmic embellished": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|allsaints tribex matte jacket": {
@@ -4135,11 +4136,11 @@
    "ua": null
   },
   "kasta|6pm|veronica beard ashby": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|dolce vita gitel": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|allsaints paloma tee": {
@@ -4635,7 +4636,7 @@
    "ua": null
   },
   "kasta|zappos|crocs lego creativity clog": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": {
     "price": 4030.0,
     "title": "Крокси x LEGO® Creativity Clogs Crocs Clog (402403871)",
@@ -4801,7 +4802,7 @@
    "ua": null
   },
   "kasta|6pm|splendid meadow": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|joe's jeans the mia": {
@@ -4921,11 +4922,11 @@
    "ua": null
   },
   "kasta|6pm|paige raye dress": {
-   "t": 1796595825,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|paige mason ankle in vail": {
-   "t": 1796504766,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|paige maliah rompers in revolution": {
@@ -4933,7 +4934,7 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman carmen wedge": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|marc fisher ltd narysa": {
@@ -5051,7 +5052,7 @@
    "ua": null
   },
   "kasta|zappos|crocs friends classic clogs": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|new balance fuelcell supercomp trainer v3": {
@@ -5067,7 +5068,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden bayley": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|vince margo": {
@@ -6069,7 +6070,7 @@
    "ua": null
   },
   "kasta|6pm|paige hr laurel canyon 32\" w fwd pnl in desolate": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|zappos|sanctuary keepsake volume blouse": {
@@ -6687,7 +6688,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic all-terrain clog": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": {
     "price": 2295.0,
     "title": "Сабо крокси Crocs Classic All-Terrain Clog (256550001)",
@@ -7639,12 +7640,12 @@
    "ua": null
   },
   "kasta|6pm|ugg goldenstar": {
-   "t": 1796560163,
+   "t": 1796687862,
    "ua": {
-    "price": 5195.0,
-    "title": "Босоніжки жіночі Goldenstar Ankle Strap Platform Sandal white UGG (387808549)",
-    "href": "https://kasta.ua/uk/product/33080437:584/",
-    "old": 6399.0,
+    "price": 3950.0,
+    "title": "Дитячі клоги kids goldenstar clog (s/n 1159770k), бежевий, розмір 36 (us 4), 22.5 см UGG бежеві для дівчинки",
+    "href": "https://kasta.ua/uk/product/32745665:582/",
+    "old": null,
     "source": "Kasta"
    }
   },
@@ -8701,7 +8702,7 @@
    "ua": null
   },
   "kasta|6pm|veronica beard tullia thong sandals": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|shopify|reebok men's classic nylon 89 shoes": {
@@ -8709,7 +8710,7 @@
    "ua": null
   },
   "kasta|6pm|veronica beard clea piping thong sandals": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|shopify|reebok women's viva speed shoes": {
@@ -8737,19 +8738,19 @@
    "ua": null
   },
   "kasta|6pm|veronica beard phylina slide sandals": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|shopify|reebok men's starcrest relaxed hoodie": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|shopify|reebok women's wide-leg sweatpants": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|shopify|reebok men's train woven unlined pants": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|cole haan cloudfeel asbury espadrille wedge sandals": {
@@ -8761,7 +8762,7 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman sofia 45 slide": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|shopify|reebok women's club c double shoes": {
@@ -8769,11 +8770,11 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman cece block slide 50": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|shopify|reebok men's french terry logo joggers": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|6pm|johnston & murphy ali woven loafer": {
@@ -8789,7 +8790,7 @@
    "ua": null
   },
   "kasta|6pm|veronica beard cassiel slide sandals": {
-   "t": 1796599182,
+   "t": 1796687862,
    "ua": null
   },
   "kasta|shopify|reebok women's highstreet high-rise pants": {
@@ -9633,6 +9634,6 @@
    "ua": null
   }
  },
- "last_run": 1796684548,
+ "last_run": 1796687851,
  "last_loud": "2026-12-07"
 }
