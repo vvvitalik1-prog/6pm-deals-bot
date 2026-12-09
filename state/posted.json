@@ -113,7 +113,7 @@
     "btn_text": "🛒 <b>Marc Fisher LTD Vickee</b> — 3 189 грн"
    },
    "link_id": "78cfd60d580d",
-   "checked": 1796798545
+   "checked": 1796825125
   },
   "6pm:9921558": {
    "t": 1796487799,
@@ -152,7 +152,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Athlete Speed Running Tights</b> — 2 279 грн"
    },
    "link_id": "3f03ce99992e",
-   "checked": 1796798545
+   "checked": 1796825125
   },
   "shop:www.reebok.com:10028980732208": {
    "t": 1796487799,
@@ -171,7 +171,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Lawn Club French Terry Hoodie</b> — 2 319 грн"
    },
    "link_id": "d044bd3afbf1",
-   "checked": 1796798545
+   "checked": 1796825125
   },
   "6pm:10062622": {
    "t": 1796491356,
@@ -438,7 +438,7 @@
     "btn_text": "🛒 <b>Marc Fisher LTD Hallyn</b> — 3 299 грн"
    },
    "link_id": "660d25d6c2e9",
-   "checked": 1796798545
+   "checked": 1796825125
   },
   "6pm:10051112": {
    "t": 1796515126,
@@ -552,7 +552,7 @@
     "btn_text": "🛒 <b>Native Shoes Apollo 10</b> — 3 359 грн"
    },
    "link_id": "8187da7b4eb3",
-   "checked": 1796798545
+   "checked": 1796825125
   },
   "6pm:10046128": {
    "t": 1796538387,
@@ -685,7 +685,7 @@
     "btn_text": "🛒 <b>adidas TrueStrength Seamless Yoga Leggings</b> — 2 619 грн"
    },
    "link_id": "e210dad3d061",
-   "checked": 1796798545
+   "checked": 1796825125
   },
   "shop:www.reebok.com:9990986596656": {
    "t": 1796557020,
@@ -704,7 +704,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s MK Dons Away Jersey</b> — 2 959 грн"
    },
    "link_id": "a2f59c050f24",
-   "checked": 1796798545
+   "checked": 1796825125
   },
   "6pm:10056232": {
    "t": 1796560163,
@@ -840,7 +840,7 @@
     "btn_text": "🛒 <b>Johnston &amp; Murphy Printed Cotton Shirt</b> — 2 659 грн"
    },
    "link_id": "51dda9ed8dac",
-   "checked": 1796798545
+   "checked": 1796825125
   },
   "6pm:9988516": {
    "t": 1796585426,
@@ -1090,7 +1090,7 @@
     "btn_text": "🛒 <b>Joe&#x27;s Jeans The Boxer Shorts</b> — 2 759 грн"
    },
    "link_id": "c0b6be16d69d",
-   "checked": 1796798545
+   "checked": 1796825125
   },
   "6pm:9945627": {
    "t": 1796753311,
@@ -1109,7 +1109,7 @@
     "btn_text": "🛒 <b>Seychelles Applause</b> — 3 399 грн"
    },
    "link_id": "05be7fcca7d9",
-   "checked": 1796798545
+   "checked": 1796825125
   },
   "6pm:9990546": {
    "t": 1796757903,
@@ -1165,7 +1165,9 @@
     "kind": "album",
     "btn_text": "🛒 <b>HOKA Arahi 7</b> — 3 469 грн"
    },
-   "link_id": "d0597194fa3d"
+   "link_id": "d0597194fa3d",
+   "checked": 1796825125,
+   "sold": 1796825125
   }
  },
  "ua_cache": {
@@ -1907,7 +1909,7 @@
    "ua": null
   },
   "kasta|6pm|ugg classic ultra mini sun stitched": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|ugg classic ultra mini sun stitched": {
@@ -1961,7 +1963,7 @@
    "ua": null
   },
   "kasta|6pm|ugg lo lowmel": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": {
     "price": 5471.0,
     "title": "UGG Lo Lowmel Sneaker, рожеві, жіночі уггі-кросівки з хутром Vakko (419894962)",
@@ -2257,7 +2259,7 @@
    "ua": null
   },
   "kasta|6pm|moon boot moon247 xlace": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|hoka speedgoat 6": {
@@ -2283,7 +2285,7 @@
    "ua": null
   },
   "kasta|zappos|on cloud x 4": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 bex ltt": {
@@ -2315,7 +2317,7 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 frill": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|vans old skool wide": {
@@ -2323,7 +2325,7 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 croco": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|vans skate old skool": {
@@ -2331,7 +2333,7 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 pascal bex front zip": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 pascal virginia": {
@@ -2383,11 +2385,11 @@
    "ua": null
   },
   "kasta|6pm|crocs nascar classic clogs": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|crocs ghostbusters classic clogs": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|crocs classic lined clog": {
@@ -2467,7 +2469,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic clogs - glitter": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal floral": {
@@ -2475,7 +2477,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic marimekko clog": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 hardware": {
@@ -2491,7 +2493,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 frill": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|crocs classic superman clogs": {
@@ -2529,7 +2531,7 @@
    }
   },
   "kasta|6pm|crocs hello kitty classic clogs": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 vegan 8-eye boot": {
@@ -2559,7 +2561,7 @@
    }
   },
   "kasta|6pm|crocs zootopia classic clogs": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 crazy horse leather boots": {
@@ -2567,7 +2569,7 @@
    "ua": null
   },
   "kasta|6pm|crocs bluey classic clogs": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal deboss floral": {
@@ -2629,7 +2631,7 @@
    }
   },
   "kasta|6pm|dr. martens 1460 lace to toe fur lined boots": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 pascal": {
@@ -3799,7 +3801,7 @@
    "ua": null
   },
   "kasta|zappos|michael kors bryant small turnlock convertible chain shoulder": {
-   "t": 1796722371,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|michael kors nolita small bucket messenger w/ chain": {
@@ -4125,15 +4127,15 @@
    }
   },
   "kasta|6pm|dr. martens 1460 bex buckle": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 pascal bex fl": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|moon boot moon247 xlace": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|crocs classic clog": {
@@ -4147,7 +4149,7 @@
    }
   },
   "kasta|zappos|dr. martens 1460 bex buckle": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal bex front zip": {
@@ -4155,11 +4157,11 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal bex fl": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 croco": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|sorel callsign horizon low": {
@@ -4171,7 +4173,7 @@
    "ua": null
   },
   "kasta|6pm|sorel explorer strt chelsea boot": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|sorel slabtown 62' explorer": {
@@ -4425,7 +4427,7 @@
    "ua": null
   },
   "kasta|zappos|calvin klein daveiro": {
-   "t": 1796712483,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|johnston & murphy xc flex stretch shirt": {
@@ -4577,7 +4579,7 @@
    "ua": null
   },
   "kasta|zappos|allsaints chia dress": {
-   "t": 1796733536,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|allsaints filippa top": {
@@ -4891,7 +4893,7 @@
    }
   },
   "kasta|zappos|crocs batman batmobile classic clog": {
-   "t": 1796564340,
+   "t": 1796825145,
    "ua": {
     "price": 3970.0,
     "title": "Крокси Batman Batmobile Crocs Classic Clog (403302160)",
@@ -5121,7 +5123,7 @@
    "ua": null
   },
   "kasta|zappos|madewell new boatneck side cinch shell - estero l": {
-   "t": 1796712483,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|stuart weitzman dayna wedge": {
@@ -5183,7 +5185,7 @@
    "ua": null
   },
   "kasta|zappos|sanctuary party shift dress": {
-   "t": 1796726060,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|seychelles milan boots": {
@@ -5243,7 +5245,7 @@
    "ua": null
   },
   "kasta|zappos|madewell debs pull-on w track stripe": {
-   "t": 1796722371,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|lauren ralph lauren striped pleated broadcloth shirtdress": {
@@ -5435,7 +5437,7 @@
    "ua": null
   },
   "kasta|6pm|vince parma strappy": {
-   "t": 1796733536,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|sam edelman laguna": {
@@ -5553,7 +5555,7 @@
    "ua": null
   },
   "kasta|zappos|dolce vita notice": {
-   "t": 1796729619,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|sanctuary better days blouse": {
@@ -5569,7 +5571,7 @@
    "ua": null
   },
   "kasta|6pm|allsaints sapphire suede loafer": {
-   "t": 1796733536,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|kate spade new york colby tall heeled boots": {
@@ -7789,7 +7791,7 @@
    "ua": null
   },
   "kasta|6pm|ugg devyn short sleeve shirt": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|ugg goldenstar": {
@@ -7807,23 +7809,23 @@
    "ua": null
   },
   "kasta|zappos|ugg lowmel mules": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|ugg lowmel mule": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|ugg goldenstar crackle glide": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|ugg goldenstar villa": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|ugg goldenstar artistitch": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|ugg goldenstar": {
@@ -7837,15 +7839,15 @@
    }
   },
   "kasta|zappos|ugg goldenstar hi cutout slides": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|ugg goldenstar mary jane": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|ugg goldenstar hi artistitch": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|ugg goldenstar crackle clogs": {
@@ -7857,19 +7859,19 @@
    "ua": null
   },
   "kasta|6pm|birkenstock arizona - suede": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|birkenstock arizona soft footbed - suede": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|birkenstock arizona eva - stealth buckle": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|birkenstock arizona big buckle teddy": {
-   "t": 1796738401,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|birkenstock arizona big buckle high shine": {
@@ -9115,7 +9117,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's club c golf shoes": {
-   "t": 1796733536,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|madewell pieced barrel in mckinney wash": {
@@ -9123,7 +9125,7 @@
    "ua": null
   },
   "kasta|zappos|madewell balloon jeans with military pockets in raebrook wash": {
-   "t": 1796733536,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|zappos|tory burch multi strap heel sandals 90mm": {
@@ -9895,7 +9897,7 @@
    "ua": null
   },
   "kasta|zappos|naturalizer deesha - wide calf boot": {
-   "t": 1796704792,
+   "t": 1796825145,
    "ua": null
   },
   "kasta|6pm|ugg tasman mules": {
@@ -10259,8 +10261,12 @@
   "kasta|zappos|steve madden luca": {
    "t": 1796818189,
    "ua": null
+  },
+  "kasta|zappos|madewell the dari tall boot in suede": {
+   "t": 1796825145,
+   "ua": null
   }
  },
- "last_run": 1796818154,
+ "last_run": 1796825125,
  "last_loud": "2026-12-08"
 }
