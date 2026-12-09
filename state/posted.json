@@ -190,7 +190,7 @@
     "btn_text": "🛒 <b>AllSaints Lettie Shorts</b> — 2 639 грн"
    },
    "link_id": "8beeac06ce16",
-   "checked": 1796757888
+   "checked": 1796781383
   },
   "6pm:10062412": {
    "t": 1796491356,
@@ -209,7 +209,7 @@
     "btn_text": "🛒 <b>Eileen Fisher Petite Lightweight Organic Cotton Denim Round Neck Shell</b> — 2 639 грн"
    },
    "link_id": "1c904b125b57",
-   "checked": 1796757888
+   "checked": 1796781383
   },
   "shop:www.reebok.com:9941984543024": {
    "t": 1796491356,
@@ -228,7 +228,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Sublimation Print Shirt</b> — 2 319 грн"
    },
    "link_id": "fcae3c3b26af",
-   "checked": 1796757888
+   "checked": 1796781383
   },
   "shop:www.reebok.com:10066306498864": {
    "t": 1796491356,
@@ -247,7 +247,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Vector Sleeve Polo Shirt</b> — 2 419 грн"
    },
    "link_id": "bfa4b89125d7",
-   "checked": 1796757888
+   "checked": 1796781383
   },
   "6pm:10062425": {
    "t": 1796494749,
@@ -457,7 +457,7 @@
     "btn_text": "🛒 <b>Tommy Bahama Nova Wave Sunnyside Palms</b> — 2 669 грн"
    },
    "link_id": "f532e67ee02f",
-   "checked": 1796757888
+   "checked": 1796781383
   },
   "6pm:10023766": {
    "t": 1796519147,
@@ -571,7 +571,7 @@
     "btn_text": "🛒 <b>Cole Haan Cloudfeel Asbury Espadrille Wedge Sandals</b> — 3 369 грн"
    },
    "link_id": "411cd9fb7ea7",
-   "checked": 1796757888
+   "checked": 1796781383
   },
   "6pm:10050111": {
    "t": 1796543434,
@@ -723,7 +723,7 @@
     "btn_text": "🛒 <b>Naturalizer Dovie</b> — 3 419 грн"
    },
    "link_id": "fe3166601e98",
-   "checked": 1796757888
+   "checked": 1796781383
   },
   "6pm:9992642": {
    "t": 1796564340,
@@ -742,7 +742,7 @@
     "btn_text": "🛒 <b>Dolce Vita Witny</b> — 3 419 грн"
    },
    "link_id": "75597a849d74",
-   "checked": 1796757888
+   "checked": 1796781383
   },
   "6pm:8674289": {
    "t": 1796567448,
@@ -859,7 +859,7 @@
     "btn_text": "🛒 <b>Dolce Vita B.Ntcd</b> — 3 529 грн"
    },
    "link_id": "90d2f4aea209",
-   "checked": 1796757888
+   "checked": 1796781383
   },
   "6pm:9989304": {
    "t": 1796588588,
@@ -878,7 +878,7 @@
     "btn_text": "🛒 <b>Cole Haan Cloudfeel Keeton Espadrille Flatforms</b> — 3 529 грн"
    },
    "link_id": "8074a629a9dc",
-   "checked": 1796757888
+   "checked": 1796781383
   },
   "shop:www.reebok.com:9990989218096": {
    "t": 1796588588,
@@ -897,7 +897,7 @@
     "btn_text": "🛒 <b>Reebok Men&#x27;s Charlton Third Jersey</b> — 2 959 грн"
    },
    "link_id": "4f48336ef2ab",
-   "checked": 1796757888
+   "checked": 1796781383
   },
   "6pm:10022833": {
    "t": 1796592315,
@@ -1126,7 +1126,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Dolce Vita Hellen Pearl</b> — 3 409 грн"
    },
-   "link_id": "84ff8c311a9c"
+   "link_id": "84ff8c311a9c",
+   "checked": 1796781383
   },
   "6pm:9981484": {
    "t": 1796765170,
@@ -2862,11 +2863,11 @@
    "ua": null
   },
   "kasta|6pm|the north face antora rain hat": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|the north face terra peak vest": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|columbia bugaboo iii fleece interchange jacket": {
@@ -2874,7 +2875,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic buckle clogs": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|columbia bugaboo iv fleece interchange jacket": {
@@ -2882,7 +2883,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic clogs with floral cut out design": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|columbia bugaboo ii 1986 interchange jacket": {
@@ -2890,33 +2891,33 @@
    "ua": null
   },
   "kasta|zappos|crocs classic unfurgettable clogs": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs barbie classic clog": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs mega crush clog": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": {
-    "price": 3399.0,
-    "title": "Жіночі крокси Clog Black 207988 Crocs Mega Crush (321971239)",
-    "href": "https://kasta.ua/uk/product/21603972:702/",
-    "old": 4300.0,
+    "price": 3239.0,
+    "title": "Сабо Mega Crush Clog Жіночі Оригінал (арт. 209287-108) Crocs (339784400)",
+    "href": "https://kasta.ua/uk/product/24311239:584/",
+    "old": 4275.0,
     "source": "Kasta"
    }
   },
   "kasta|6pm|michael kors jet set small zip around card case": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs bluey classic clogs": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|michael kors jet set medium signature logo convertible pouchette crossbody": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs work on the clock literide slip-on": {
@@ -2934,7 +2935,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic marbled tie-dye clogs": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs stitch classic clog": {
@@ -2942,7 +2943,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden hadyn": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs classic mary jane clogs, mary janes for women": {
@@ -2954,15 +2955,15 @@
    "ua": null
   },
   "kasta|zappos|crocs spongebob squarepants classic clog": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|steve madden mona": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs toy story lined classic clog": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|steve madden lucee": {
@@ -2974,15 +2975,15 @@
    "ua": null
   },
   "kasta|6pm|steve madden blitzen": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs disney mickey mouse clogs": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|steve madden rafe": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs animal crossing platform clog": {
@@ -2990,27 +2991,27 @@
    "ua": null
   },
   "kasta|6pm|steve madden jypsey": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs classic crafted canvas vegan suede stitch clogs": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|steve madden mira": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs classic coca-cola clogs": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|steve madden radley": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs crocband clogs": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": {
     "price": 2541.0,
     "title": "Сабо крокси Crocs Crocband 3D Shapes Clogs (253919552)",
@@ -3020,7 +3021,7 @@
    }
   },
   "kasta|6pm|steve madden rodrigo": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|steve madden alyse": {
@@ -3038,7 +3039,7 @@
    }
   },
   "kasta|6pm|steve madden locke": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs classic crafted vegan suede clogs": {
@@ -3046,11 +3047,11 @@
    "ua": null
   },
   "kasta|6pm|steve madden alba": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs disney & pixar monsters, inc. mike classic clog": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|new balance 327 new-b": {
@@ -3066,7 +3067,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic i am clogs": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|steve madden millo": {
@@ -3074,7 +3075,7 @@
    "ua": null
   },
   "kasta|zappos|crocs dylan platform lined clogs, fuzzy slippers": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|steve madden emille": {
@@ -3082,7 +3083,7 @@
    "ua": null
   },
   "kasta|zappos|crocs dylan platform boho buckle clogs": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|steve madden seleste": {
@@ -3090,7 +3091,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic barbie clogs": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|steve madden jotter": {
@@ -4738,8 +4739,14 @@
    "ua": null
   },
   "kasta|zappos|hoka speedgoat 6 gtx": {
-   "t": 1796673749,
-   "ua": null
+   "t": 1796781402,
+   "ua": {
+    "price": 7435.0,
+    "title": "Кросівки для бігу ( 1155151 ) W SPEEDGOAT 6 GTX 2024 HOKA коричневі",
+    "href": "https://kasta.ua/uk/product/39186926:623/",
+    "old": null,
+    "source": "Kasta"
+   }
   },
   "kasta|6pm|crocs classic lined glitter clog": {
    "t": 1796244011,
@@ -5182,7 +5189,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden bayley": {
-   "t": 1796687862,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|vince margo": {
@@ -5756,7 +5763,7 @@
    "ua": null
   },
   "kasta|6pm|johnston & murphy five-pocket pants": {
-   "t": 1796464596,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|sanctuary snow bunny statement sweater": {
@@ -6592,7 +6599,7 @@
    "ua": null
   },
   "kasta|6pm|marc fisher ltd calyn": {
-   "t": 1796519147,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|naturalizer fae": {
@@ -6882,15 +6889,15 @@
    "ua": null
   },
   "kasta|zappos|birkenstock boston clog rivets - suede": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|birkenstock boston braid clog- suede": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|crocs classic gingerbread clogs": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|veronica beard riviera": {
@@ -8340,7 +8347,7 @@
    "ua": null
   },
   "kasta|shopify|steve madden crochet bikini top pearl": {
-   "t": 1796673749,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|shopify|steve madden chevron shine bikini bottom purple": {
@@ -8774,7 +8781,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's club c grounds uk shoes": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|shopify|reebok men's gl1600 shoes": {
@@ -8794,7 +8801,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's nano gym 2.0 training shoes": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|shopify|reebok bucket hat": {
@@ -8810,15 +8817,15 @@
    "ua": null
   },
   "kasta|shopify|reebok men's floatzig 2 running shoes": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|shopify|reebok men's classic leather ripple shoes": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|shopify|reebok reebok x c.f. stead camargue shoes": {
-   "t": 1796692337,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|6pm|veronica beard tullia thong sandals": {
@@ -9262,7 +9269,7 @@
    "ua": null
   },
   "kasta|6pm|naturalizer stella4 strappy sandals": {
-   "t": 1796538387,
+   "t": 1796781402,
    "ua": null
   },
   "kasta|zappos|cole haan go-to ensley slide": {
@@ -10182,8 +10189,24 @@
   "kasta|6pm|paige 31 anessa with braided pocket edge in encino": {
    "t": 1796772729,
    "ua": null
+  },
+  "kasta|6pm|columbia bugaboot celsius": {
+   "t": 1796781402,
+   "ua": null
+  },
+  "kasta|6pm|nydj teresa hollywood wb in fantasy": {
+   "t": 1796781402,
+   "ua": null
+  },
+  "kasta|6pm|naturalizer kateri loafers": {
+   "t": 1796781402,
+   "ua": null
+  },
+  "kasta|6pm|ag protege classic straight pants": {
+   "t": 1796781402,
+   "ua": null
   }
  },
- "last_run": 1796776241,
+ "last_run": 1796781383,
  "last_loud": "2026-12-08"
 }
