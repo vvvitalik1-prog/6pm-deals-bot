@@ -1205,7 +1205,7 @@
     "btn_text": "🛒 <b>Rockport Juliet</b> — 3 299 грн"
    },
    "link_id": "9062bb0a6894",
-   "checked": 1796898467
+   "checked": 1796924013
   },
   "6pm:9990736": {
    "t": 1796849643,
@@ -1280,7 +1280,9 @@
     "kind": "album",
     "btn_text": "🛒 <b>Sam Edelman Ollie</b> — 3 309 грн"
    },
-   "link_id": "09ace26d29fc"
+   "link_id": "09ace26d29fc",
+   "checked": 1796924013,
+   "sold": 1796924013
   },
   "6pm:9819217": {
    "t": 1796904535,
@@ -1299,6 +1301,24 @@
     "btn_text": "🛒 <b>adidas Zoysia Golf Shoes</b> — 3 189 грн"
    },
    "link_id": "bced86c2bf92"
+  },
+  "6pm:9967337": {
+   "t": 1796924019,
+   "slot": "sized",
+   "offer": 3199,
+   "key": "marc fisher ltd casara ivory leather1",
+   "name": "Marc Fisher LTD Casara",
+   "url": "https://www.6pm.com/p/marc-fisher-ltd-casara-ivory-leather1/product/9967337/color/1089116",
+   "source": "6pm",
+   "color": "Ivory Leather1",
+   "cap": "<b>Marc Fisher LTD — Casara</b>\nКолір: Ivory Leather1\nРозміри: 6, 6.5\n\n💰 <b>3 199 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Marc_Fisher_LTD",
+   "msgs": {
+    "cap": 1490,
+    "btn": 1495,
+    "kind": "album",
+    "btn_text": "🛒 <b>Marc Fisher LTD Casara</b> — 3 199 грн"
+   },
+   "link_id": "e06551ee211d"
   }
  },
  "ua_cache": {
@@ -2552,7 +2572,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic clogs with floral cut out design": {
-   "t": 1796588588,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal flower": {
@@ -2714,7 +2734,7 @@
    "ua": null
   },
   "kasta|6pm|crocs squishmallows classic clogs": {
-   "t": 1796647517,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal": {
@@ -2958,7 +2978,7 @@
    "ua": null
   },
   "kasta|6pm|the north face evolution box nse regular hoodie": {
-   "t": 1796244011,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|crocs super mario character classic clog": {
@@ -3006,7 +3026,7 @@
    "ua": null
   },
   "kasta|6pm|hoka clifton 9 gtx": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": {
     "price": 6992.0,
     "title": "Кросівки для бігу ( 1141490F ) W CLIFTON 9 GTX 2026 HOKA синій",
@@ -3272,7 +3292,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden fern": {
-   "t": 1796792009,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|crocs toy story classic clog": {
@@ -3280,7 +3300,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden verdict": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|crocs classic camo clogs": {
@@ -3304,7 +3324,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic mary jane clogs": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|6pm|steve madden laguna": {
@@ -3378,7 +3398,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden gizmo": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|the north face metropolis parka": {
@@ -3638,7 +3658,7 @@
    "ua": null
   },
   "kasta|zappos|vans knu skool elastic lace": {
-   "t": 1796812249,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 i": {
@@ -3778,7 +3798,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden andromeda": {
-   "t": 1796818189,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|6pm|herschel supply co. little america mid backpack": {
@@ -3786,7 +3806,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden toryn": {
-   "t": 1796806321,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|6pm|herschel supply co. tech kaslo daypack": {
@@ -3930,7 +3950,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. settlement backpack diaper bag": {
-   "t": 1796818189,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|6pm|the north face jester luxe": {
@@ -4276,7 +4296,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic clog": {
-   "t": 1796806321,
+   "t": 1796924019,
    "ua": {
     "price": 1999.0,
     "title": "Сабо крокси White Crocs Classic Geometric Clog (303899386)",
@@ -4784,7 +4804,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden dollie": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|naturalizer 27 edit carla": {
@@ -4952,7 +4972,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden albany": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|michael kors jet set travel medium east west top zip tote": {
@@ -5152,7 +5172,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 solar flare": {
-   "t": 1796668452,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|6pm|michael kors jet set small camera xbody": {
@@ -5434,7 +5454,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden maki": {
-   "t": 1796806321,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden actton": {
@@ -5454,11 +5474,11 @@
    "ua": null
   },
   "kasta|zappos|steve madden anaya": {
-   "t": 1796806321,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden aziel": {
-   "t": 1796806321,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden sorynn": {
@@ -5466,7 +5486,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden mino-r": {
-   "t": 1796806321,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden sia": {
@@ -5474,23 +5494,23 @@
    "ua": null
   },
   "kasta|zappos|steve madden erba": {
-   "t": 1796818189,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden lacer": {
-   "t": 1796818189,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden mino": {
-   "t": 1796806321,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden mjayke": {
-   "t": 1796806321,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden fenta": {
-   "t": 1796806321,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden millo": {
@@ -5498,7 +5518,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden stage": {
-   "t": 1796806321,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden vickee": {
@@ -5510,11 +5530,11 @@
    "ua": null
   },
   "kasta|zappos|steve madden graya": {
-   "t": 1796818189,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden langsten": {
-   "t": 1796806321,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden noby": {
@@ -6188,7 +6208,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden pearson": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|6pm|johnston & murphy upton knit wingtip": {
@@ -6652,7 +6672,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden mammoth": {
-   "t": 1796402613,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|free people tinsel kiss plaid mini": {
@@ -7826,11 +7846,11 @@
    "ua": null
   },
   "kasta|zappos|steve madden clog": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden xavier": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|madewell the balloon jean in rinse wash": {
@@ -8064,7 +8084,7 @@
    "ua": null
   },
   "kasta|6pm|the north face freedom insulated jacket print": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|crocs classic lined shorty": {
@@ -8610,7 +8630,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden leni": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|shopify|steve madden scarlet black": {
@@ -9842,11 +9862,11 @@
    "ua": null
   },
   "kasta|zappos|the north face hydrenalite down hoodie": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden grove": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|shopify|steve madden berwin coat dark toffee": {
@@ -10062,7 +10082,7 @@
    "ua": null
   },
   "kasta|6pm|crocs lol surprise bff classic clogs": {
-   "t": 1796708671,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|6pm|crocs hello kitty iam classic clogs": {
@@ -10258,7 +10278,7 @@
    "ua": null
   },
   "kasta|6pm|veronica beard penrose": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|6pm|hoka clifton 9": {
@@ -10272,7 +10292,7 @@
    }
   },
   "kasta|6pm|dr. martens jadon heart": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|6pm|birkenstock arizona eva essentials": {
@@ -10280,7 +10300,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden duncan": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|6pm|steve madden blare": {
@@ -10288,7 +10308,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden merla": {
-   "t": 1796836614,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden alden": {
@@ -10296,11 +10316,11 @@
    "ua": null
   },
   "kasta|zappos|timberland genuine suede clogs with padded cuff slipper": {
-   "t": 1796753311,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|timberland genuine soft brushed leather core scuff slipper": {
-   "t": 1796753311,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|steve madden valentin": {
@@ -10312,7 +10332,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york bleecker pineapple printed pvc medium crossbody tote": {
-   "t": 1796757903,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|kate spade new york bleecker pineapple printed pvc medium crossbody tote": {
@@ -10396,7 +10416,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden luca": {
-   "t": 1796818189,
+   "t": 1796924019,
    "ua": null
   },
   "kasta|zappos|madewell the dari tall boot in suede": {
@@ -10588,8 +10608,40 @@
   "kasta|zappos|on cloudmonster lumos": {
    "t": 1796911963,
    "ua": null
+  },
+  "kasta|zappos|ugg tasman x": {
+   "t": 1796924019,
+   "ua": {
+    "price": 3950.0,
+    "title": "Сліпери гумові Tasman X Slipper (s/n 1125730) + Текстильна підкладка, М’ятно, Розмір 39 (US 8E), 25 см UGG (380796029)",
+    "href": "https://kasta.ua/uk/product/31151014:615/",
+    "old": null,
+    "source": "Kasta"
+   }
+  },
+  "kasta|zappos|timberland quilted nylon modern lifestyle camp clog slipper": {
+   "t": 1796924019,
+   "ua": null
+  },
+  "kasta|6pm|dr. martens 1460 warmwair grizzly leather boots": {
+   "t": 1796924019,
+   "ua": null
+  },
+  "kasta|zappos|vans old skool": {
+   "t": 1796924019,
+   "ua": {
+    "price": 3200.0,
+    "title": "Чорні кеди Vans Old Skool VN000D6WYY61",
+    "href": "https://kasta.ua/uk/product/32618118:702/",
+    "old": 4200.0,
+    "source": "Kasta"
+   }
+  },
+  "kasta|zappos|sorel caribou waterproof": {
+   "t": 1796924019,
+   "ua": null
   }
  },
- "last_run": 1796918410,
+ "last_run": 1796924013,
  "last_loud": "2026-12-10"
 }
