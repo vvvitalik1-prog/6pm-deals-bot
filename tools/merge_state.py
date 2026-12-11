@@ -14,10 +14,12 @@ def load(p):
 
 a, b = load(sys.argv[1]), load(sys.argv[2])
 out = {}
-for key in ("posted", "ua_cache"):
+for key in ("posted", "ua_cache", "failed"):
     merged = dict(a.get(key) or {})
     for k, v in (b.get(key) or {}).items():
-        if k not in merged or v.get("t", 0) >= merged[k].get("t", 0):
+        tv = v.get("t", 0) if isinstance(v, dict) else v
+        tm = (merged[k].get("t", 0) if isinstance(merged[k], dict) else merged[k]) if k in merged else -1
+        if k not in merged or tv >= tm:
             merged[k] = v
     out[key] = merged
 out["last_run"] = max(a.get("last_run", 0), b.get("last_run", 0))

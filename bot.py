@@ -702,7 +702,11 @@ def tg(method, **params):
                 time.sleep(min(int(wait) + 1, 60))
                 continue
             if e.code < 500:
-                raise
+                try:
+                    desc = json.loads(e.read().decode()).get("description", "")
+                except Exception:
+                    desc = ""
+                raise RuntimeError(f"Telegram {method} {e.code}: {desc}")
         except (urllib.error.URLError, ConnectionError, TimeoutError):
             pass
         time.sleep(3 * (attempt + 1))
@@ -935,6 +939,8 @@ def main():
     for item in order:
         if re.sub(r"[^a-z0-9]+", " ", f"{item['brand']} {item['name']}".lower()).strip() in recent:
             continue
+        if now - state.get("failed", {}).get(item["id"], 0) < 3 * 86400:
+            continue  # failed to post recently: do not let it block the queue
         if item["source"] not in CONFIG["service_sources"]:
             continue
         if item.get("domestic"):  # Ukrainian store: honest store price, no service price, no UA lookup
@@ -1021,6 +1027,8 @@ def main():
                 state["last_loud"] = today
         except Exception as e:
             print(f"post failed for {item['brand']} {item['name']}: {e}", file=sys.stderr)
+            state.setdefault("failed", {})[item["id"]] = now
+            save_state(state)
             continue
         state["posted"][item["id"]] = {"t": now, "slot": slot, "offer": pr["price"], "key": dedupe_key(item),
                                        "name": f"{item['brand']} {item['name']}", "url": item["url"],
@@ -1039,19 +1047,33 @@ def post_item(item, pr, cap, note, link, silent=True):
         {"text": f"🛍 Купити на {item.get('store') or item['source']}", "url": store_link(item)}]]})}
     photos = (item.get("images") or [])[:CONFIG["photos_per_post"]]
     msgs = {"cap": None, "btn": None, "kind": None, "btn_text": None}
+    if len(cap) > 1000:  # Telegram media captions are limited to 1024 characters
+        cap = cap[:990].rsplit("\n", 1)[0] + "\n…"
+    res = None
     if len(photos) >= 2:
         media = [{"type": "photo", "media": u} for u in photos]
         media[0].update(caption=cap, parse_mode="HTML")
-        res = tg("sendMediaGroup", chat_id=ch, media=json.dumps(media), **quiet).get("result") or []
+        try:
+            res = tg("sendMediaGroup", chat_id=ch, media=json.dumps(media), **quiet).get("result") or []
+        except RuntimeError as e:  # e.g. one photo URL Telegram cannot fetch -> single photo / text below
+            print(f"album failed ({e}); falling back", file=sys.stderr)
+            photos = photos[:1]
+    if res:
         msgs.update(cap=res[0]["message_id"] if res else None, kind="album")
         if True:  # albums cannot carry buttons: a short message with the buttons follows
             bt = f"🛒 <b>{html.escape(item['brand'])} {html.escape(model_name(item))}</b> — {fmt(pr['price'])} грн"
             r = tg("sendMessage", chat_id=ch, text=bt, parse_mode="HTML", disable_notification="true",
                    **extra).get("result") or {}
             msgs.update(btn=r.get("message_id"), btn_text=bt)
-    elif item["image"]:
-        r = tg("sendPhoto", chat_id=ch, photo=item["image"], caption=cap, parse_mode="HTML", **quiet, **extra).get("result") or {}
-        msgs.update(cap=r.get("message_id"), btn=r.get("message_id"), kind="photo")
+    elif (photos or [item["image"]])[0]:
+        try:
+            r = tg("sendPhoto", chat_id=ch, photo=(photos or [item["image"]])[0], caption=cap, parse_mode="HTML",
+                   **quiet, **extra).get("result") or {}
+            msgs.update(cap=r.get("message_id"), btn=r.get("message_id"), kind="photo")
+        except RuntimeError as e:
+            print(f"photo failed ({e}); posting text only", file=sys.stderr)
+            r = tg("sendMessage", chat_id=ch, text=cap, parse_mode="HTML", **quiet, **extra).get("result") or {}
+            msgs.update(cap=r.get("message_id"), btn=r.get("message_id"), kind="text")
     else:
         r = tg("sendMessage", chat_id=ch, text=cap, parse_mode="HTML", **quiet, **extra).get("result") or {}
         msgs.update(cap=r.get("message_id"), btn=r.get("message_id"), kind="text")
@@ -1099,7 +1121,7 @@ def mark_sold(entry):
     empty = json.dumps({"inline_keyboard": []})
     tg("editMessageCaption" if msgs.get("kind") in ("album", "photo") else "editMessageText", chat_id=ch,
        message_id=msgs["cap"], parse_mode="HTML",
-       **({"caption": SOLD_BANNER + entry.get("cap", "")} if msgs.get("kind") in ("album", "photo")
+       **({"caption": SOLD_BANNER + entry.get("cap", "")[:900]} if msgs.get("kind") in ("album", "photo")
           else {"text": SOLD_BANNER + entry.get("cap", "")}),
        **({"reply_markup": empty} if msgs.get("btn") == msgs.get("cap") else {}))
     if msgs.get("btn") and msgs.get("btn") != msgs.get("cap"):
