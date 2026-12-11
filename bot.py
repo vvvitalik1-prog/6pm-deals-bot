@@ -1053,11 +1053,19 @@ def post_item(item, pr, cap, note, link, silent=True):
     if len(photos) >= 2:
         media = [{"type": "photo", "media": u} for u in photos]
         media[0].update(caption=cap, parse_mode="HTML")
-        try:
-            res = tg("sendMediaGroup", chat_id=ch, media=json.dumps(media), **quiet).get("result") or []
-        except RuntimeError as e:  # e.g. one photo URL Telegram cannot fetch -> single photo / text below
-            print(f"album failed ({e}); falling back", file=sys.stderr)
-            photos = photos[:1]
+        for attempt in range(3):  # a photo Telegram cannot fetch (WEBPAGE_CURL_FAILED) -> drop just that photo
+            try:
+                res = tg("sendMediaGroup", chat_id=ch, media=json.dumps(media), **quiet).get("result") or []
+                break
+            except RuntimeError as e:
+                bad = re.search(r"message #(\d+)", str(e))
+                if not bad or len(media) <= 2:
+                    print(f"album failed ({e}); falling back to one photo", file=sys.stderr)
+                    photos = [m["media"] for m in media if m["media"]][:1]
+                    break
+                del media[int(bad.group(1)) - 1]
+                if "caption" not in media[0]:
+                    media[0].update(caption=cap, parse_mode="HTML")
     if res:
         msgs.update(cap=res[0]["message_id"] if res else None, kind="album")
         if True:  # albums cannot carry buttons: a short message with the buttons follows
