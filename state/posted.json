@@ -1724,7 +1724,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Joe&#x27;s Jeans The Harlowe Trouser Shorts</b> — 3 109 грн"
    },
-   "link_id": "ae4cea64fc0c"
+   "link_id": "ae4cea64fc0c",
+   "checked": 1797060647
   },
   "6pm:10031806": {
    "t": 1797032893,
@@ -1742,7 +1743,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Nike Golf Air Max 270 G</b> — 3 769 грн"
    },
-   "link_id": "230db8e0b80c"
+   "link_id": "230db8e0b80c",
+   "checked": 1797060647
   },
   "6pm:9969545": {
    "t": 1797036430,
@@ -1760,7 +1762,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Marc Fisher LTD Zala</b> — 3 809 грн"
    },
-   "link_id": "21c865b84532"
+   "link_id": "21c865b84532",
+   "checked": 1797060647
   },
   "6pm:9961271": {
    "t": 1797036430,
@@ -1778,7 +1781,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>AllSaints Bryony Dress</b> — 3 199 грн"
    },
-   "link_id": "1a0f1dc5986a"
+   "link_id": "1a0f1dc5986a",
+   "checked": 1797060647
   },
   "6pm:9978220": {
    "t": 1797043073,
@@ -1887,6 +1891,42 @@
     "btn_text": "🛒 <b>Eileen Fisher Washable Stretch Crepe Round Neck Long Vest</b> — 3 459 грн"
    },
    "link_id": "197421230af5"
+  },
+  "6pm:10044670": {
+   "t": 1797060655,
+   "slot": "sized",
+   "offer": 3459,
+   "key": "splendid maria bobble cardigan pale oak heather light cedar heather",
+   "name": "Splendid Maria Bobble Cardigan",
+   "url": "https://www.6pm.com/p/splendid-maria-bobble-cardigan-pale-oak-heather-light-cedar-heather/product/10044670/color/1128884",
+   "source": "6pm",
+   "color": "Pale Oak Heather/Light Cedar Heather",
+   "cap": "<b>Splendid — Maria Bobble Cardigan</b>\nКолір: Pale Oak Heather/Light Cedar Heather\nРозміри: LG (Women&#x27;s 10-12), XL (Women&#x27;s 14-16)\n\n💰 <b>3 459 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#одяг #жіночий_одяг #Splendid",
+   "msgs": {
+    "cap": 1659,
+    "btn": 1664,
+    "kind": "album",
+    "btn_text": "🛒 <b>Splendid Maria Bobble Cardigan</b> — 3 459 грн"
+   },
+   "link_id": "7b4f79cbbf5d"
+  },
+  "6pm:10008178": {
+   "t": 1797060655,
+   "slot": "sized",
+   "offer": 3459,
+   "key": "eileen fisher wide ankle trouser chalk",
+   "name": "Eileen Fisher Wide Ankle Trouser",
+   "url": "https://www.6pm.com/p/eileen-fisher-wide-ankle-trouser-chalk/product/10008178/color/1682",
+   "source": "6pm",
+   "color": "Chalk",
+   "cap": "<b>Eileen Fisher — Wide Ankle Trouser</b>\nКолір: Chalk\nРозміри: LG (27.5)\n\n💰 <b>3 459 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#одяг #жіночий_одяг #Eileen_Fisher",
+   "msgs": {
+    "cap": 1665,
+    "btn": 1669,
+    "kind": "album",
+    "btn_text": "🛒 <b>Eileen Fisher Wide Ankle Trouser</b> — 3 459 грн"
+   },
+   "link_id": "101a58b39fce"
   }
  },
  "ua_cache": {
@@ -3732,7 +3772,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden seleste": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|crocs classic barbie clogs": {
@@ -3768,19 +3808,19 @@
    "ua": null
   },
   "kasta|6pm|steve madden roree": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|crocs animal crossing classic clogs": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|6pm|steve madden hestonn": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|6pm|steve madden pecos": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|crocs classic mary jane clogs": {
@@ -3788,18 +3828,12 @@
    "ua": null
   },
   "kasta|6pm|steve madden laguna": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|asics gel-kayano 32": {
-   "t": 1796973555,
-   "ua": {
-    "price": 8586.0,
-    "title": "Кросівки для бігу ( 1012B838 ) GEL-KAYANO 32 2026 Asics бежеві",
-    "href": "https://kasta.ua/uk/product/39187498:582/",
-    "old": null,
-    "source": "Kasta"
-   }
+   "t": 1797060655,
+   "ua": null
   },
   "kasta|6pm|steve madden delmarei": {
    "t": 1797010071,
@@ -3810,7 +3844,7 @@
    "ua": null
   },
   "kasta|zappos|saucony ride 19": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|6pm|steve madden morgan": {
@@ -3826,7 +3860,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden montgomery": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|6pm|steve madden beki": {
@@ -3842,7 +3876,7 @@
    "ua": null
   },
   "kasta|zappos|sorel ona drift lx": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|6pm|steve madden tigerlily": {
@@ -3870,7 +3904,7 @@
    "ua": null
   },
   "kasta|zappos|the north face daybreak mid rain parka": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|6pm|steve madden ebner": {
@@ -3922,19 +3956,19 @@
    "ua": null
   },
   "kasta|zappos|michael kors lex boots": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|michael kors melanie moc": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|michael kors piper flex sling pumps": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|michael kors piper flex mid pumps": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|michael kors zuma slip-on trainer": {
@@ -3942,19 +3976,19 @@
    "ua": null
   },
   "kasta|zappos|michael kors jaida pump": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|michael kors kinlee bootie": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|michael kors bowie trainer": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|6pm|michael kors athena small dome chain clutch crossbody": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|ray-ban 0rb4125": {
@@ -5842,7 +5876,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden tracie": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|steve madden mpeter": {
@@ -6152,7 +6186,7 @@
    "ua": null
   },
   "kasta|6pm|allsaints sapphire suede loafer": {
-   "t": 1796825145,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|kate spade new york colby tall heeled boots": {
@@ -6224,7 +6258,7 @@
    "ua": null
   },
   "kasta|6pm|ag angel low rise boot in 15 years prague": {
-   "t": 1796372314,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|6pm|ag madi super high rise flare jeans in 15 years prague": {
@@ -8186,7 +8220,7 @@
    "ua": null
   },
   "kasta|6pm|veronica beard moritz": {
-   "t": 1796812249,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|6pm|johnston & murphy addison buckle strap wedge": {
@@ -9174,7 +9208,7 @@
    "ua": null
   },
   "kasta|shopify|reebok nano x5 training shoes": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|ugg tazz caspian": {
@@ -9194,7 +9228,7 @@
    "ua": null
   },
   "kasta|shopify|reebok brutus low shoes": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|new balance 327 new-b hook & loop": {
@@ -9202,15 +9236,15 @@
    "ua": null
   },
   "kasta|shopify|reebok men's nfx trainer 2 training shoes": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok classic nylon shoes": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok women's cityride 2 running shoes": {
-   "t": 1796967482,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok men's court lxs shoes": {
@@ -9230,7 +9264,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's cityride 2 running shoes": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok men's classic leather shoes": {
@@ -9274,7 +9308,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's heritage flared pants": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok men's open hem pants": {
@@ -9302,7 +9336,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's relaxed logo joggers": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok women's zignition running shoes": {
@@ -9310,7 +9344,7 @@
    "ua": null
   },
   "kasta|shopify|reebok vector baseball cap": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok women's club c double revenge shoes": {
@@ -9394,7 +9428,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's walk ultra 7 dmx max shoes": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok women's nano gym 2.0 training shoes": {
@@ -9406,7 +9440,7 @@
    "ua": null
   },
   "kasta|shopify|reebok engine a basketball shoes": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok women's club c 85 shoes": {
@@ -9470,7 +9504,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's wide-leg sweatpants": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok men's train woven unlined pants": {
@@ -9522,7 +9556,7 @@
    "ua": null
   },
   "kasta|shopify|reebok engine a 26 basketball shoes": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|6pm|veronica beard margaux slides": {
@@ -9546,7 +9580,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's phase advantage tennis shoes": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|paige mason ankle in vail": {
@@ -9554,7 +9588,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's crewneck sweatshirt": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok women's mid-rise wide-leg pants": {
@@ -9594,7 +9628,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's oversized full-zip hoodie": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok men's repeat pants": {
@@ -9686,7 +9720,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's club c golf shoes": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|madewell pieced barrel in mckinney wash": {
@@ -9702,7 +9736,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's fleece crew sweatshirt": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|tory burch capri wrap up sandals": {
@@ -10010,7 +10044,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's logo high-rise leggings": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok bb 1000 retro basketball shoes": {
@@ -10022,7 +10056,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's oversized crewneck sweatshirt": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|madewell embroidered pull-on shorts in poplin": {
@@ -10308,15 +10342,15 @@
    "ua": null
   },
   "kasta|shopify|reebok dmx recovery walking slides": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok women's motion core full-zip": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok question golf shoes": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|shopify|reebok men's mk dons travel pants": {
@@ -10392,15 +10426,15 @@
    "ua": null
   },
   "kasta|zappos|ugg tasman mules": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|crocs stitch classic clogs": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|zappos|crocs the grinch classic lined clogs": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|6pm|allsaints kali maxi skirt": {
@@ -10576,7 +10610,7 @@
    "ua": null
   },
   "kasta|6pm|birkenstock arizona shearling - suede": {
-   "t": 1796973555,
+   "t": 1797060655,
    "ua": null
   },
   "kasta|6pm|splendid olivia stripe sweater": {
@@ -11177,6 +11211,6 @@
   }
  },
  "failed": {},
- "last_run": 1797054826,
+ "last_run": 1797060647,
  "last_loud": "2026-12-11"
 }
