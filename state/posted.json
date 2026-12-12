@@ -1734,6 +1734,42 @@
     "btn_text": "🛒 <b>Nike Golf Air Max 270 G</b> — 3 769 грн"
    },
    "link_id": "230db8e0b80c"
+  },
+  "6pm:9969545": {
+   "t": 1797036430,
+   "slot": "sized",
+   "offer": 3809,
+   "key": "marc fisher ltd zala black velvet",
+   "name": "Marc Fisher LTD Zala",
+   "url": "https://www.6pm.com/p/marc-fisher-ltd-zala-black-velvet/product/9969545/color/113",
+   "source": "6pm",
+   "color": "Black Velvet",
+   "cap": "<b>Marc Fisher LTD — Zala</b>\nКолір: Black Velvet\nРозміри: 5\n\n💰 <b>3 809 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Marc_Fisher_LTD",
+   "msgs": {
+    "cap": 1615,
+    "btn": 1620,
+    "kind": "album",
+    "btn_text": "🛒 <b>Marc Fisher LTD Zala</b> — 3 809 грн"
+   },
+   "link_id": "21c865b84532"
+  },
+  "6pm:9961271": {
+   "t": 1797036430,
+   "slot": "sized",
+   "offer": 3199,
+   "key": "allsaints bryony dress haze blush pink",
+   "name": "AllSaints Bryony Dress",
+   "url": "https://www.6pm.com/p/allsaints-bryony-dress-haze-blush-pink/product/9961271/color/1137111",
+   "source": "6pm",
+   "color": "Haze Blush Pink",
+   "cap": "<b>AllSaints — Bryony Dress</b>\nКолір: Haze Blush Pink\nРозміри: UK 16 / US 12\n\n💰 <b>3 199 грн</b> — з доставкою в Україну, все включено\nУ США зараз −80% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#одяг #жіночий_одяг #AllSaints",
+   "msgs": {
+    "cap": 1621,
+    "btn": 1626,
+    "kind": "album",
+    "btn_text": "🛒 <b>AllSaints Bryony Dress</b> — 3 199 грн"
+   },
+   "link_id": "1a0f1dc5986a"
   }
  },
  "ua_cache": {
@@ -3297,14 +3333,8 @@
    "ua": null
   },
   "kasta|zappos|crocs classic lined clog": {
-   "t": 1796948910,
-   "ua": {
-    "price": 2446.0,
-    "title": "Сабо крокси утеплені Crocs Classic Lined Clog Black (257737624)",
-    "href": "https://kasta.ua/uk/product/14904472:702/",
-    "old": 2899.0,
-    "source": "Kasta"
-   }
+   "t": 1797036430,
+   "ua": null
   },
   "kasta|6pm|the north face class v brimmer": {
    "t": 1796863240,
@@ -4331,7 +4361,7 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york deco snake embossed leather small tulip tote": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|kate spade new york deco vibrant buds crossbody tote bag": {
@@ -4339,7 +4369,7 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york deco crossbody tote bag": {
-   "t": 1796944822,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|kate spade new york duo crinkle metallic leather crossbody bag": {
@@ -4375,11 +4405,11 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york hudson colorblocked pebbled leather flap shoulder bag": {
-   "t": 1796944822,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|kate spade new york dakota croc embossed leather medium convertible shoulder bag": {
-   "t": 1796944822,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|crocs classic lined clogs": {
@@ -4397,7 +4427,7 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york grace quilted top handle": {
-   "t": 1796944822,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|kate spade new york sam icon ksnyl tote bag": {
@@ -4421,7 +4451,7 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york halo suede crossbody": {
-   "t": 1796944822,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|kate spade new york dash small nylon tote bag": {
@@ -4429,7 +4459,7 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york deco crinkle metallic leather chain shoulder": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|kate spade new york grace fine grain leather mini bag": {
@@ -4437,7 +4467,7 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york grace glazed leather mini bag": {
-   "t": 1796944822,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|kate spade new york natasha downtown leopard fabric card case crossbody with scrunch strap": {
@@ -4445,15 +4475,15 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york bond smooth leather shoulder bag": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|kate spade new york deco quilted leather mini flap chain crossbody": {
-   "t": 1796944822,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|kate spade new york halo glazed leather mini bucket": {
-   "t": 1796944822,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|kate spade new york deco colorblocked pebbled leather large satchel": {
@@ -4465,11 +4495,11 @@
    "ua": null
   },
   "kasta|zappos|herschel supply co. lego classic xl backpack": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. lego retreat small backpack": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. classic backpack": {
@@ -4477,23 +4507,23 @@
    "ua": null
   },
   "kasta|zappos|herschel supply co. minecraft classic xl backpack": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. kingston backpack": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. classic xl backpack": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. nova backpack": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. retreat mini backpack": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. herschel nova small backpack": {
@@ -4501,35 +4531,35 @@
    "ua": null
   },
   "kasta|zappos|herschel supply co. herschel heritage kids backpack": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. seymour backpack": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. kaine backpack": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. settlement backpack": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. classic xl backpack twill": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. peanuts classic xl backpack twill": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. survey backpack": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. orion mid-volume": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|herschel supply co. peanuts heritage kids backpack": {
@@ -4541,7 +4571,7 @@
    "ua": null
   },
   "kasta|zappos|the north face tnf essential simple dome boxy oversize hoodie": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|the north face class v women's brimmer": {
@@ -4557,7 +4587,7 @@
    "ua": null
   },
   "kasta|zappos|fossil vintage casual braided bracelet": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|6pm|eileen fisher harlow": {
@@ -8483,11 +8513,11 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york the basket woven bag": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|the north face tnf double knit shorts": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden notta brown": {
@@ -8495,7 +8525,7 @@
    "ua": null
   },
   "kasta|shopify|steve madden rona dark cherry leather": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden lanti red leather": {
@@ -8507,15 +8537,15 @@
    "ua": null
   },
   "kasta|shopify|steve madden cutout wrap one piece light orchid": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden bloss black leather": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden valentin black leather": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden lei beaded trim western hat chocolate": {
@@ -8527,51 +8557,51 @@
    "ua": null
   },
   "kasta|shopify|steve madden novak bag black crocodile": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden sasha natural leather mesh": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden colored stone chain belt gold": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden boho oval studded disc belt brown": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden divy cognac leather": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden studded wide waist belt brown": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden josie clear": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden gleam black": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden marano black leather": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden pippa black leather": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden pippa blue patent": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden madrid sequin pewter": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|shopify|steve madden roan pant dusty blue": {
@@ -10619,7 +10649,7 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york bleecker pineapple printed pvc medium crossbody tote": {
-   "t": 1796944822,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|on cloudnova x": {
@@ -10745,7 +10775,7 @@
    "ua": null
   },
   "kasta|zappos|ugg uggisle scarf": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|6pm|birkenstock arizona chunky - birko-flor": {
@@ -10933,7 +10963,7 @@
    "ua": null
   },
   "kasta|zappos|oakley fuel cell polarized": {
-   "t": 1796948910,
+   "t": 1797036430,
    "ua": null
   },
   "kasta|zappos|vans k sk8-mid reissue vulcanized": {
@@ -11050,6 +11080,6 @@
   }
  },
  "failed": {},
- "last_run": 1797032876,
+ "last_run": 1797036429,
  "last_loud": "2026-12-11"
 }
