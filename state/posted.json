@@ -1208,7 +1208,7 @@
     "btn_text": "🛒 <b>Rockport Juliet</b> — 3 299 грн"
    },
    "link_id": "9062bb0a6894",
-   "checked": 1797049071
+   "checked": 1797070880
   },
   "6pm:9990736": {
    "t": 1796849643,
@@ -1324,7 +1324,7 @@
     "btn_text": "🛒 <b>Marc Fisher LTD Casara</b> — 3 199 грн"
    },
    "link_id": "e06551ee211d",
-   "checked": 1797049071
+   "checked": 1797070880
   },
   "6pm:10073163": {
    "t": 1796981949,
@@ -1459,7 +1459,7 @@
     "btn_text": "🛒 <b>Eileen Fisher Aloft</b> — 3 609 грн"
    },
    "link_id": "796e8f482e19",
-   "checked": 1797049071
+   "checked": 1797070880
   },
   "6pm:10056635": {
    "t": 1796998752,
@@ -1478,7 +1478,7 @@
     "btn_text": "🛒 <b>Veronica Beard Clea Piping Thong Sandals</b> — 3 609 грн"
    },
    "link_id": "0719c335bd5c",
-   "checked": 1797049071
+   "checked": 1797070880
   },
   "6pm:10032172": {
    "t": 1797004442,
@@ -1649,7 +1649,7 @@
     "btn_text": "🛒 <b>Columbia Escape Thrive Endure</b> — 3 659 грн"
    },
    "link_id": "a868bf0af5e2",
-   "checked": 1797049071
+   "checked": 1797070880
   },
   "6pm:10042124": {
    "t": 1797024525,
@@ -1668,7 +1668,7 @@
     "btn_text": "🛒 <b>Free People Milena Mini</b> — 3 109 грн"
    },
    "link_id": "d38aad31ac69",
-   "checked": 1797049071
+   "checked": 1797070880
   },
   "6pm:10044667": {
    "t": 1797028842,
@@ -1838,7 +1838,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Eileen Fisher Harlow</b> — 3 979 грн"
    },
-   "link_id": "994ac8323686"
+   "link_id": "994ac8323686",
+   "checked": 1797070880
   },
   "6pm:10062417": {
    "t": 1797049079,
@@ -1856,7 +1857,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Eileen Fisher Lightweight Organic Cotton Denim High-Waisted Full Length Trousers</b> — 3 339 грн"
    },
-   "link_id": "6ee515b6e8a9"
+   "link_id": "6ee515b6e8a9",
+   "checked": 1797070880
   },
   "6pm:8646515": {
    "t": 1797054884,
@@ -1965,6 +1967,42 @@
     "btn_text": "🛒 <b>Paige Raye Dress</b> — 3 469 грн"
    },
    "link_id": "2acc430fe1c3"
+  },
+  "6pm:10033223": {
+   "t": 1797070892,
+   "slot": "sized",
+   "offer": 3469,
+   "key": "paige hr laurel canyon petite in bespoke bespoke",
+   "name": "Paige Hr Laurel Canyon Petite In Bespoke",
+   "url": "https://www.6pm.com/p/paige-hr-laurel-canyon-petite-in-bespoke-bespoke/product/10033223/color/139321",
+   "source": "6pm",
+   "color": "Bespoke",
+   "cap": "<b>Paige — Hr Laurel Canyon Petite In Bespoke</b>\nКолір: Bespoke\nРозміри: 32 (30)\n\n💰 <b>3 469 грн</b> — з доставкою в Україну, все включено\nУ США зараз −80% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#одяг #жіночий_одяг #Paige",
+   "msgs": {
+    "cap": 1681,
+    "btn": 1686,
+    "kind": "album",
+    "btn_text": "🛒 <b>Paige Hr Laurel Canyon Petite In Bespoke</b> — 3 469 грн"
+   },
+   "link_id": "cb6e24a2cc99"
+  },
+  "6pm:9247633": {
+   "t": 1797070892,
+   "slot": "sized",
+   "offer": 4119,
+   "key": "naturalizer fae wide calf saddle tan oil suede",
+   "name": "Naturalizer Fae Wide Calf",
+   "url": "https://www.6pm.com/p/naturalizer-fae-wide-calf-saddle-tan-oil-suede/product/9247633/color/821115",
+   "source": "6pm",
+   "color": "Saddle Tan Oil Suede",
+   "cap": "<b>Naturalizer — Fae Wide Calf</b>\nКолір: Saddle Tan Oil Suede\nРозміри: 5.5 (M (B)), 6 (M (B)), 6.5 (M (B))\n\n💰 <b>4 119 грн</b> — з доставкою в Україну, все включено\nУ США зараз −80% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Naturalizer",
+   "msgs": {
+    "cap": 1687,
+    "btn": 1692,
+    "kind": "album",
+    "btn_text": "🛒 <b>Naturalizer Fae Wide Calf</b> — 4 119 грн"
+   },
+   "link_id": "a85428d3ce78"
   }
  },
  "ua_cache": {
@@ -3270,7 +3308,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic lined glitter clogs": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 warmwair grizzly leather boots": {
@@ -3694,7 +3732,7 @@
    "ua": null
   },
   "kasta|zappos|crocs zootopia classic clogs": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|steve madden blitzen": {
@@ -4034,11 +4072,11 @@
    "ua": null
   },
   "kasta|6pm|michael kors laila extra small crossbody": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden calissi": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|michael kors bryant small convertible crossbody pouchette": {
@@ -4046,7 +4084,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden mayven": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|michael kors quinn small east west tote crossbody": {
@@ -4058,7 +4096,7 @@
    "ua": null
   },
   "kasta|6pm|michael kors hamilton moderne exta small convertible xbody": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden tilly": {
@@ -4066,7 +4104,7 @@
    "ua": null
   },
   "kasta|6pm|michael kors laila small satchel": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden ravine": {
@@ -4094,23 +4132,23 @@
    "ua": null
   },
   "kasta|zappos|steve madden noir": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|michael kors nolita medium chain pouchette": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden sag": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|michael kors quinn large striped east west top zip tote": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden swanky": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|michael kors hamilton moderne large tote": {
@@ -4124,11 +4162,11 @@
    }
   },
   "kasta|zappos|steve madden yukon": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|kate spade new york duo wavy suede crossbody bag": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden shay": {
@@ -4136,7 +4174,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york deco crinkle metallic leather mini flap chain crossbody": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden arroyo": {
@@ -4144,31 +4182,31 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york loop suede crossbody": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden seleste": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco mini crossbody bag": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden merla": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|kate spade new york duo crossbody bag": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden marble": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|kate spade new york duo pebbled leather crossbody bag": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden ritzy": {
@@ -4176,11 +4214,11 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york deco quilted leather mini flap chain crossbody": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden trippy": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|vans knu skool elastic lace": {
@@ -4208,7 +4246,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york deco vibrant buds crossbody tote bag": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden faroh": {
@@ -4216,15 +4254,15 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york deco crossbody tote bag": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden tia": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco pebbled leather large satchel": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden boardwalk": {
@@ -4244,7 +4282,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden brienna": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|kate spade new york grace fine grain leather mini bag": {
@@ -4268,11 +4306,11 @@
    "ua": null
   },
   "kasta|zappos|steve madden kessey": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|zappos|steve madden jessie": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|kate spade new york bond smooth leather mini bag": {
@@ -9286,7 +9324,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's court lxs shoes": {
-   "t": 1796981949,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|shopify|reebok women's nano x4 training shoes": {
@@ -9318,7 +9356,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's zig futaura 1.0 shoes": {
-   "t": 1796981949,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|shopify|reebok women's charge shoes": {
@@ -9394,7 +9432,7 @@
    "ua": null
   },
   "kasta|shopify|reebok technical running cap with drawcord": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|shopify|reebok men's zignition running shoes": {
@@ -9458,7 +9496,7 @@
    "ua": null
   },
   "kasta|shopify|reebok elite cap": {
-   "t": 1796981949,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|shopify|reebok women's high-rise leggings": {
@@ -9538,7 +9576,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's starcrest relaxed hoodie": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|shopify|reebok women's wide-leg sweatpants": {
@@ -9570,7 +9608,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's french terry logo joggers": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|johnston & murphy ali woven loafer": {
@@ -9606,7 +9644,7 @@
    "ua": null
   },
   "kasta|shopify|reebok engine lt shoes": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|kate spade new york loop espadrille wedge sandals": {
@@ -10376,7 +10414,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden elainie": {
-   "t": 1796676984,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|shopify|reebok dmx recovery walking slides": {
@@ -10392,11 +10430,11 @@
    "ua": null
   },
   "kasta|shopify|reebok men's mk dons travel pants": {
-   "t": 1796981949,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|shopify|reebok men's mk dons travel hoodie": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|shopify|reebok men's woven training pants": {
@@ -10536,7 +10574,7 @@
    "ua": null
   },
   "kasta|6pm|ugg tasman mules": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|crocs classic lined clogs": {
@@ -10544,19 +10582,19 @@
    "ua": null
   },
   "kasta|6pm|crocs classic star wars grogu clogs": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|crocs disney winnie the pooh classic clogs": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|crocs shrek classic clogs": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|crocs cocomelon classic clogs": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|crocs lol surprise bff classic clogs": {
@@ -10960,7 +10998,7 @@
    "ua": null
   },
   "kasta|6pm|birkenstock arizona rivets - suede": {
-   "t": 1796980599,
+   "t": 1797070892,
    "ua": null
   },
   "kasta|6pm|steve madden tucker": {
@@ -11290,9 +11328,21 @@
   "kasta|zappos|vince clarita raffia slide": {
    "t": 1797066094,
    "ua": null
+  },
+  "kasta|6pm|birkenstock boston clog soft footbed - suede": {
+   "t": 1797070892,
+   "ua": null
+  },
+  "kasta|zappos|steve madden buckley": {
+   "t": 1797070892,
+   "ua": null
+  },
+  "kasta|6pm|teva hurricane ampsole gaila": {
+   "t": 1797070892,
+   "ua": null
   }
  },
  "failed": {},
- "last_run": 1797066056,
- "last_loud": "2026-12-11"
+ "last_run": 1797070880,
+ "last_loud": "2026-12-12"
 }
