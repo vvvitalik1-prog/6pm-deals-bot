@@ -1726,7 +1726,7 @@
     "btn_text": "🛒 <b>Joe&#x27;s Jeans The Harlowe Trouser Shorts</b> — 3 109 грн"
    },
    "link_id": "ae4cea64fc0c",
-   "checked": 1797083714
+   "checked": 1797108137
   },
   "6pm:10031806": {
    "t": 1797032893,
@@ -1745,7 +1745,7 @@
     "btn_text": "🛒 <b>Nike Golf Air Max 270 G</b> — 3 769 грн"
    },
    "link_id": "230db8e0b80c",
-   "checked": 1797083714
+   "checked": 1797108137
   },
   "6pm:9969545": {
    "t": 1797036430,
@@ -1784,7 +1784,7 @@
     "btn_text": "🛒 <b>AllSaints Bryony Dress</b> — 3 199 грн"
    },
    "link_id": "1a0f1dc5986a",
-   "checked": 1797083714
+   "checked": 1797108137
   },
   "6pm:9978220": {
    "t": 1797043073,
@@ -1898,7 +1898,7 @@
     "btn_text": "🛒 <b>Eileen Fisher Washable Stretch Crepe Round Neck Long Vest</b> — 3 459 грн"
    },
    "link_id": "197421230af5",
-   "checked": 1797083714
+   "checked": 1797108137
   },
   "6pm:10044670": {
    "t": 1797060655,
@@ -1917,7 +1917,7 @@
     "btn_text": "🛒 <b>Splendid Maria Bobble Cardigan</b> — 3 459 грн"
    },
    "link_id": "7b4f79cbbf5d",
-   "checked": 1797083714
+   "checked": 1797108137
   },
   "6pm:10008178": {
    "t": 1797060655,
@@ -1936,7 +1936,7 @@
     "btn_text": "🛒 <b>Eileen Fisher Wide Ankle Trouser</b> — 3 459 грн"
    },
    "link_id": "101a58b39fce",
-   "checked": 1797083714
+   "checked": 1797108137
   },
   "6pm:9976253": {
    "t": 1797066094,
@@ -2069,7 +2069,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Dolce Vita Caddie Plush</b> — 4 119 грн"
    },
-   "link_id": "bdddebb5fe9e"
+   "link_id": "bdddebb5fe9e",
+   "checked": 1797108137
   },
   "6pm:10037498": {
    "t": 1797078776,
@@ -2087,7 +2088,9 @@
     "kind": "album",
     "btn_text": "🛒 <b>Naturalizer Emily Knee High Boots</b> — 4 199 грн"
    },
-   "link_id": "fec4bbd44b67"
+   "link_id": "fec4bbd44b67",
+   "checked": 1797108137,
+   "sold": 1797108137
   },
   "6pm:10010526": {
    "t": 1797087862,
@@ -2268,6 +2271,42 @@
     "btn_text": "🛒 <b>Splendid Brennan Sweater</b> — 2 819 грн"
    },
    "link_id": "49f3601c1d66"
+  },
+  "6pm:9944400": {
+   "t": 1797108152,
+   "slot": "sized",
+   "offer": 3639,
+   "key": "madewell the dimes kitten heel boot in crystal embellished suede true black multi",
+   "name": "Madewell The Dimes Kitten-Heel Boot in Crystal-Embellished Suede",
+   "url": "https://www.6pm.com/p/madewell-the-dimes-kitten-heel-boot-in-crystal-embellished-suede-true-black-multi/product/9944400/color/652036",
+   "source": "6pm",
+   "color": "True Black Multi",
+   "cap": "<b>Madewell — The Dimes Kitten-Heel Boot in Crystal-Embellished Suede</b>\nКолір: True Black Multi\nРозміри: 5 (N)\n\n💰 <b>3 639 грн</b> — з доставкою в Україну, все включено\nУ США зараз −80% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Madewell",
+   "msgs": {
+    "cap": 1770,
+    "btn": 1775,
+    "kind": "album",
+    "btn_text": "🛒 <b>Madewell The Dimes Kitten-Heel Boot in Crystal-Embellished Suede</b> — 3 639 грн"
+   },
+   "link_id": "ec4ff4950788"
+  },
+  "6pm:10054476": {
+   "t": 1797108152,
+   "slot": "sized",
+   "offer": 3279,
+   "key": "joe s jeans the harlowe milk",
+   "name": "Joe's Jeans The Harlowe",
+   "url": "https://www.6pm.com/p/joes-jeans-the-harlowe-milk/product/10054476/color/21550",
+   "source": "6pm",
+   "color": "Milk",
+   "cap": "<b>Joe&#x27;s Jeans — The Harlowe</b>\nКолір: Milk\nРозміри: 25 (32), 30 (32), 31 (32), 32 (32)\n\n💰 <b>3 279 грн</b> — з доставкою в Україну, все включено\nУ США зараз −80% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#одяг #жіночий_одяг #Joe_s_Jeans",
+   "msgs": {
+    "cap": 1776,
+    "btn": 1781,
+    "kind": "album",
+    "btn_text": "🛒 <b>Joe&#x27;s Jeans The Harlowe</b> — 3 279 грн"
+   },
+   "link_id": "80fa2b74d7fd"
   }
  },
  "ua_cache": {
@@ -2997,7 +3036,7 @@
    }
   },
   "kasta|6pm|ugg classic ultra mini": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|ugg classic ultra mini spotted": {
@@ -3005,7 +3044,7 @@
    "ua": null
   },
   "kasta|zappos|ugg classic ultra mini plains": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|ugg classic ultra mini sun stitched": {
@@ -3017,11 +3056,11 @@
    "ua": null
   },
   "kasta|6pm|ugg botanic embroidered skirt": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|ugg botanic embroidered skirt": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|ugg classic ultra mini new heights": {
@@ -3029,11 +3068,11 @@
    "ua": null
   },
   "kasta|zappos|ugg classic micro": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|ugg tasman maxi curly": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|ugg classic ultra stretch cuff": {
@@ -3045,11 +3084,11 @@
    "ua": null
   },
   "kasta|zappos|ugg tasman maxi curly": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|ugg tazz molded": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|ugg tasman spotted": {
@@ -3071,7 +3110,7 @@
    "ua": null
   },
   "kasta|zappos|ugg tazz sun stitch": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|naturalizer gem": {
@@ -3079,11 +3118,11 @@
    "ua": null
   },
   "kasta|zappos|ugg tazz molded": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|naturalizer harmony": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|ugg lowmel spotted": {
@@ -3095,15 +3134,15 @@
    "ua": null
   },
   "kasta|zappos|ugg lo lowmel": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|new balance 574": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|new balance u574v2": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|new balance 574 greens v2": {
@@ -3115,11 +3154,11 @@
    "ua": null
   },
   "kasta|6pm|new balance 574 bungee lace": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|new balance 574v1": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|new balance 574 newb hook & loop": {
@@ -3127,27 +3166,27 @@
    "ua": null
   },
   "kasta|6pm|new balance 574 vulc": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|new balance 530": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|timberland genuine suede two-tone venetian moccasin slipper": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|new balance 530 bungee": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|timberland genuine suede moccasin with tie slipper": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|new balance 997r": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|steve madden reyes": {
@@ -3155,15 +3194,15 @@
    "ua": null
   },
   "kasta|6pm|new balance 327": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|new balance u574v2": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|new balance 574 core": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|new balance 327 spikeless golf shoes": {
@@ -3175,11 +3214,11 @@
    "ua": null
   },
   "kasta|6pm|hoka clifton 10": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|new balance 574 new-b hook-and-loop": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|hoka bondi 7": {
@@ -3193,15 +3232,15 @@
    }
   },
   "kasta|zappos|new balance 574": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|hoka speedgoat 6": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|skechers go walk arch fit 2.0 - paityn": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|new balance 574 core hook & loop": {
@@ -4469,7 +4508,7 @@
    "ua": null
   },
   "kasta|zappos|vans knu skool elastic lace": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 i": {
@@ -4609,7 +4648,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden andromeda": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|herschel supply co. little america mid backpack": {
@@ -4617,7 +4656,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden toryn": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|herschel supply co. tech kaslo daypack": {
@@ -4761,7 +4800,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. settlement backpack diaper bag": {
-   "t": 1797014915,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|the north face jester luxe": {
@@ -5741,7 +5780,7 @@
    "ua": null
   },
   "kasta|zappos|crocs lego creativity clog": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|steve madden snipe": {
@@ -6259,7 +6298,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden aziel": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|steve madden sorynn": {
@@ -6275,7 +6314,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden erba": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|steve madden lacer": {
@@ -7481,7 +7520,7 @@
    "ua": null
   },
   "kasta|6pm|the north face tnf performance fleece full zip hoodie": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|steve madden santi": {
@@ -8627,7 +8666,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden clog": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|steve madden xavier": {
@@ -9805,7 +9844,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's club c revenge shoes": {
-   "t": 1796785820,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|shopify|reebok reebok x c.f. stead classic leather shoes": {
@@ -9917,7 +9956,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's club c revenge vintage shoes": {
-   "t": 1796701010,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|eileen fisher organic cotton lofty gauze ankle pants": {
@@ -10101,7 +10140,7 @@
    "ua": null
   },
   "kasta|zappos|tory burch eyelet toe ring sandals": {
-   "t": 1796712483,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|calvin klein short sleeve scuba crepe zipper neck sheath": {
@@ -10421,7 +10460,7 @@
    }
   },
   "kasta|6pm|asics gel-nimbus 27": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|the north face glacier fleece jacket": {
@@ -10429,7 +10468,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden haze": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|steve madden kiko": {
@@ -10461,7 +10500,7 @@
    "ua": null
   },
   "kasta|zappos|michael kors jacie kitten sandals": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|ugg goldenstar clogs": {
@@ -10623,7 +10662,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden grove": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|shopify|steve madden berwin coat dark toffee": {
@@ -10635,7 +10674,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden amboy": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|6pm|steve madden improv": {
@@ -11193,7 +11232,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic glitter clogs": {
-   "t": 1797019853,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|steve madden illia": {
@@ -11215,7 +11254,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden fenta": {
-   "t": 1796849643,
+   "t": 1797108152,
    "ua": null
   },
   "kasta|zappos|ugg uggisle scarf": {
@@ -11641,9 +11680,13 @@
   "kasta|6pm|eileen fisher cotton blend ponte blazer": {
    "t": 1797104182,
    "ua": null
+  },
+  "kasta|6pm|birkenstock arizona flower print - suede": {
+   "t": 1797108152,
+   "ua": null
   }
  },
  "failed": {},
- "last_run": 1797104126,
+ "last_run": 1797108137,
  "last_loud": "2026-12-12"
 }
