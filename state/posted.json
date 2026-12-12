@@ -2003,6 +2003,42 @@
     "btn_text": "🛒 <b>Naturalizer Fae Wide Calf</b> — 4 119 грн"
    },
    "link_id": "a85428d3ce78"
+  },
+  "6pm:9814547": {
+   "t": 1797074953,
+   "slot": "sized",
+   "offer": 3309,
+   "key": "adidas terrex soulstride flow black crystal white coral fusion",
+   "name": "adidas Terrex Soulstride Flow",
+   "url": "https://www.6pm.com/p/adidas-outdoor-terrex-soulstride-flow-black-crystal-white-coral-fusion/product/9814547/color/1024086",
+   "source": "6pm",
+   "color": "Black/Crystal White/Coral Fusion",
+   "cap": "<b>adidas — Terrex Soulstride Flow</b>\nКолір: Black/Crystal White/Coral Fusion\nРозміри: 8.5\n\n💰 <b>3 309 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #adidas",
+   "msgs": {
+    "cap": 1693,
+    "btn": 1698,
+    "kind": "album",
+    "btn_text": "🛒 <b>adidas Terrex Soulstride Flow</b> — 3 309 грн"
+   },
+   "link_id": "7e14ee208bdb"
+  },
+  "6pm:9986915": {
+   "t": 1797074953,
+   "slot": "sized",
+   "offer": 4119,
+   "key": "dolce vita nedi brown",
+   "name": "Dolce Vita Nedi",
+   "url": "https://www.6pm.com/p/dolce-vita-nedi-brown/product/9986915/color/6",
+   "source": "6pm",
+   "color": "Brown",
+   "cap": "<b>Dolce Vita — Nedi</b>\nКолір: Brown\nРозміри: 6, 7.5, 10\n\n💰 <b>4 119 грн</b> — з доставкою в Україну, все включено\nУ США зараз −80% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Dolce_Vita",
+   "msgs": {
+    "cap": 1699,
+    "btn": 1703,
+    "kind": "album",
+    "btn_text": "🛒 <b>Dolce Vita Nedi</b> — 4 119 грн"
+   },
+   "link_id": "2425ef15cfe0"
   }
  },
  "ua_cache": {
@@ -3046,14 +3082,8 @@
    "ua": null
   },
   "kasta|zappos|on cloudmonster 2": {
-   "t": 1796986671,
-   "ua": {
-    "price": 7935.0,
-    "title": "Кросівки Cloudmonster 2 White Orange ON комбіновані",
-    "href": "https://kasta.ua/uk/product/34331260:621/",
-    "old": null,
-    "source": "Kasta"
-   }
+   "t": 1797074953,
+   "ua": null
   },
   "kasta|6pm|dr. martens 1460 pascal max": {
    "t": 1797024525,
@@ -3578,14 +3608,8 @@
    "ua": null
   },
   "kasta|zappos|crocs classic bae clog": {
-   "t": 1796986671,
-   "ua": {
-    "price": 2663.0,
-    "title": "Сабо Крокс Crocs Classic Bae Clog (227750745)",
-    "href": "https://kasta.ua/uk/product/11930975:636/",
-    "old": 2899.0,
-    "source": "Kasta"
-   }
+   "t": 1797074953,
+   "ua": null
   },
   "kasta|6pm|the north face class v women's brimmer": {
    "t": 1796549915,
@@ -3816,7 +3840,7 @@
    "ua": null
   },
   "kasta|6pm|new balance 327 new-b": {
-   "t": 1796973555,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|6pm|the north face thermoball hooded jacket": {
@@ -4270,7 +4294,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york bond smooth leather shoulder bag": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden levity": {
@@ -4278,7 +4302,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york dakota croc embossed leather medium convertible shoulder bag": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden brienna": {
@@ -4294,11 +4318,11 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york deco snake embossed leather small tulip tote": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden dandi": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco crinkle metallic leather chain shoulder": {
@@ -4314,7 +4338,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york bond smooth leather mini bag": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden karlson": {
@@ -4322,7 +4346,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. heritage backpack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden alyse": {
@@ -4330,7 +4354,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. classic xl backpack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden robyn": {
@@ -4338,19 +4362,19 @@
    "ua": null
   },
   "kasta|zappos|steve madden sally": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|6pm|herschel supply co. pop quiz backpack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden hunny": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|6pm|herschel supply co. survey backpack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden lizah boot": {
@@ -4358,7 +4382,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. little america backpack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden andromeda": {
@@ -4366,7 +4390,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. little america mid backpack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden toryn": {
@@ -4374,7 +4398,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. tech kaslo daypack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden bri": {
@@ -4382,7 +4406,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. wesbrook backpack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden cyra": {
@@ -4390,7 +4414,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. classic backpack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden teller": {
@@ -4398,7 +4422,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. lego classic xl backpack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden sunshine": {
@@ -4406,7 +4430,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. lego retreat small backpack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden zaloma": {
@@ -4414,11 +4438,11 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. minecraft classic xl backpack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|6pm|herschel supply co. kingston backpack": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden morrie": {
@@ -5956,7 +5980,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden mpeter": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden trella": {
@@ -5972,7 +5996,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden larina": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 lace up boot": {
@@ -5992,11 +6016,11 @@
    "ua": null
   },
   "kasta|zappos|steve madden actton": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden improv": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden hestonn": {
@@ -6004,7 +6028,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden nehemiah": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden anaya": {
@@ -6048,7 +6072,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden millo": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden stage": {
@@ -6076,7 +6100,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden casper": {
-   "t": 1796538387,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|steve madden truthful": {
@@ -6084,7 +6108,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden sebi": {
-   "t": 1796818189,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|6pm|franco sarto noah": {
@@ -7206,7 +7230,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden mammoth": {
-   "t": 1796924019,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|free people tinsel kiss plaid mini": {
@@ -7982,7 +8006,7 @@
    "ua": null
   },
   "kasta|6pm|ugg baby classic ultra mini dazzle": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|on cloud 5": {
@@ -9464,7 +9488,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's straight leg pants": {
-   "t": 1796981949,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|shopify|reebok bb 1000 shoes": {
@@ -9512,7 +9536,7 @@
    "ua": null
   },
   "kasta|shopify|reebok bucket hat": {
-   "t": 1796981949,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|shopify|reebok engine a basketball shoes": {
@@ -10298,7 +10322,7 @@
    "ua": null
   },
   "kasta|6pm|tory burch parker convertible shoulder bag": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|6pm|timberland allington 6\\\\\\\" lace-up": {
@@ -10438,7 +10462,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's woven training pants": {
-   "t": 1796981949,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|shopify|reebok men's quarter zip sweatshirt": {
@@ -10446,7 +10470,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's club c revenge golf shoes": {
-   "t": 1796981949,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|shopify|reebok dmx recovery mules": {
@@ -11006,23 +11030,23 @@
    "ua": null
   },
   "kasta|zappos|vans sk8-mid reissue v": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|crocs classic superman clog": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|the north face nuptse short jacket": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|the north face arctic parka": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|the north face hydrenalite city down hooded jacket": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|the north face thermoball jacket": {
@@ -11030,39 +11054,27 @@
    "ua": null
   },
   "kasta|zappos|the north face hydrenalite down jacket": {
-   "t": 1796986671,
-   "ua": {
-    "price": 12980.0,
-    "title": "Куртка для туризму ( NF0A88XU ) Hydrenalite Down Jacket 2025 The North Face чорна",
-    "href": "https://kasta.ua/uk/product/39152033:702/",
-    "old": null,
-    "source": "Kasta"
-   }
+   "t": 1797074953,
+   "ua": null
   },
   "kasta|zappos|the north face aconcagua jacket": {
-   "t": 1796986671,
-   "ua": {
-    "price": 11864.0,
-    "title": "The North Face зимова куртка для туризму ( nf0a84iv ) aconcagua 3 hoodie jacket 2025 бежева виробництво —",
-    "href": "https://kasta.ua/uk/product/39152034:582/",
-    "old": null,
-    "source": "Kasta"
-   }
+   "t": 1797074953,
+   "ua": null
   },
   "kasta|zappos|the north face junction insulated jacket": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|the north face thermoball hooded jacket": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|the north face aconcagua hooded jacket": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|the north face mcmurdo parka": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|the north face thermoball snow triclimate jacket": {
@@ -11070,7 +11082,7 @@
    "ua": null
   },
   "kasta|zappos|the north face freedom insulated jacket": {
-   "t": 1796986671,
+   "t": 1797074953,
    "ua": null
   },
   "kasta|zappos|the north face borealis": {
@@ -11343,6 +11355,6 @@
   }
  },
  "failed": {},
- "last_run": 1797070880,
+ "last_run": 1797074952,
  "last_loud": "2026-12-12"
 }
