@@ -1559,7 +1559,7 @@
     "btn_text": "🛒 <b>Splendid Veronica Tunic Cardigan</b> — 2 879 грн"
    },
    "link_id": "9097402bc614",
-   "checked": 1797179787
+   "checked": 1797203204
   },
   "6pm:10013602": {
    "t": 1797014915,
@@ -1693,7 +1693,7 @@
     "btn_text": "🛒 <b>Splendid Simone Fringe Sweater</b> — 3 109 грн"
    },
    "link_id": "8f93046acc12",
-   "checked": 1797179787
+   "checked": 1797203204
   },
   "6pm:10006931": {
    "t": 1797028842,
@@ -1712,7 +1712,7 @@
     "btn_text": "🛒 <b>AG Wells Drawstring Shorts</b> — 3 109 грн"
    },
    "link_id": "d8c356cfd1c0",
-   "checked": 1797179787
+   "checked": 1797203204
   },
   "6pm:10070415": {
    "t": 1797032893,
@@ -1885,7 +1885,7 @@
     "btn_text": "🛒 <b>Eileen Fisher Sport</b> — 4 059 грн"
    },
    "link_id": "7d79b5321c19",
-   "checked": 1797179787
+   "checked": 1797203204
   },
   "6pm:10026508": {
    "t": 1797054884,
@@ -2497,7 +2497,7 @@
     "btn_text": "🛒 <b>Eileen Fisher Willow Wedge</b> — 4 519 грн"
    },
    "link_id": "523ef8438e33",
-   "checked": 1797179787
+   "checked": 1797203204
   },
   "6pm:10009276": {
    "t": 1797130086,
@@ -2516,7 +2516,7 @@
     "btn_text": "🛒 <b>AG Isa Cropped Trucker Jacket</b> — 3 889 грн"
    },
    "link_id": "6c20dc9bfddd",
-   "checked": 1797179787
+   "checked": 1797203204
   },
   "6pm:10005053": {
    "t": 1797136392,
@@ -2630,7 +2630,7 @@
     "btn_text": "🛒 <b>Paige Stella Straight 31\\&quot; Seamed Beltloops in Fascinate Destructed</b> — 4 049 грн"
    },
    "link_id": "f6444a074577",
-   "checked": 1797179787
+   "checked": 1797203204
   },
   "6pm:10033211": {
    "t": 1797156639,
@@ -2649,7 +2649,7 @@
     "btn_text": "🛒 <b>Paige Anessa Petite In Black Shadow</b> — 4 049 грн"
    },
    "link_id": "9167623e875d",
-   "checked": 1797179787
+   "checked": 1797203204
   },
   "6pm:10010519": {
    "t": 1797156639,
@@ -2668,7 +2668,7 @@
     "btn_text": "🛒 <b>Paige Alexis in Low Key</b> — 4 049 грн"
    },
    "link_id": "8bbd141b7c6b",
-   "checked": 1797179787
+   "checked": 1797203204
   },
   "6pm:9043224": {
    "t": 1797162057,
@@ -2802,7 +2802,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Naturalizer Emily Extra Wide Calf Knee High Boots</b> — 4 809 грн"
    },
-   "link_id": "2a9819f566a6"
+   "link_id": "2a9819f566a6",
+   "checked": 1797203204
   },
   "6pm:9966749": {
    "t": 1797179801,
@@ -2820,7 +2821,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>AllSaints Marina Iona Dress</b> — 4 209 грн"
    },
-   "link_id": "1e2fdf01cb9e"
+   "link_id": "1e2fdf01cb9e",
+   "checked": 1797203204
   },
   "6pm:10002851": {
    "t": 1797183489,
@@ -4572,7 +4574,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic unfurgettable clogs": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|crocs barbie classic clog": {
@@ -4906,7 +4908,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden mona jelly": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|steve madden mino": {
@@ -5148,11 +5150,11 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york duo crinkle metallic leather crossbody bag": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|kate spade new york duo snake embossed leather crossbody bag": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|steve madden elida": {
@@ -5216,7 +5218,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york deco crinkle metallic leather chain shoulder": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|steve madden kessey": {
@@ -5424,7 +5426,7 @@
    "ua": null
   },
   "kasta|zappos|michael kors nolita medium chain pouchette": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|herschel supply co. settlement backpack diaper bag": {
@@ -5448,11 +5450,11 @@
    "ua": null
   },
   "kasta|zappos|michael kors hamilton moderne small east west shoulder tote": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|michael kors quinn large striped east west top zip tote": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|kate spade new york serena chain wallet": {
@@ -5460,7 +5462,7 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york liv crossbody bag": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|kate spade new york devin saffiano leather flap chain wallet": {
@@ -5504,7 +5506,7 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york deco crinkle metallic leather mini flap chain crossbody": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|kate spade new york deco mini crossbody bag": {
@@ -5540,7 +5542,7 @@
    "ua": null
   },
   "kasta|zappos|crocs classic bae clogs": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|kate spade new york grace quilted top handle": {
@@ -5838,7 +5840,7 @@
    "ua": null
   },
   "kasta|zappos|michael kors the michael bag large tote": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|michael kors hamilton moderne large tote": {
@@ -6442,7 +6444,7 @@
    "ua": null
   },
   "kasta|zappos|michael kors tonya high pumps": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|michael kors quinn small signature logo east west tote crossbody": {
@@ -6622,11 +6624,11 @@
    "ua": null
   },
   "kasta|zappos|the north face antora rain parka": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|michael kors jet set small camera xbody": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|steve madden teon": {
@@ -6638,7 +6640,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york duo pebbled leather large crossbody bag": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|kate spade new york charmed embellished pu hot sauce bag charm": {
@@ -7020,7 +7022,7 @@
    "ua": null
   },
   "kasta|6pm|allsaints nettle cardigan": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|marc fisher ltd vickee": {
@@ -7178,7 +7180,7 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman emilia mary jane flat": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|dolce vita ginay": {
@@ -7186,11 +7188,11 @@
    "ua": null
   },
   "kasta|6pm|steve madden edna": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|johnston & murphy gracie side-zip": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|joe's jeans the bowie jean": {
@@ -7710,7 +7712,7 @@
    "ua": null
   },
   "kasta|6pm|vince melina": {
-   "t": 1796388885,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|dolce vita rexa pearl": {
@@ -7810,7 +7812,7 @@
    "ua": null
   },
   "kasta|6pm|vince marin": {
-   "t": 1796388885,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|sanctuary for keeps bubble shirtdress": {
@@ -8150,11 +8152,11 @@
    "ua": null
   },
   "kasta|6pm|steve madden peyton": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|crocs classic fleece lined metallic snowflakes clogs": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|steve madden eckley": {
@@ -9212,7 +9214,7 @@
    "ua": null
   },
   "kasta|6pm|eileen fisher spell": {
-   "t": 1796464596,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|seychelles kipper": {
@@ -9350,11 +9352,11 @@
    "ua": null
   },
   "kasta|6pm|nydj palazzo jeans in blue paradise": {
-   "t": 1796471681,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|nydj straight tall jeans in sunset villa": {
-   "t": 1796471681,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|nydj whitney cargo pants in toasted coconut": {
@@ -9594,11 +9596,11 @@
    "ua": null
   },
   "kasta|zappos|teva hurricane daybreaker rp": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|teva hurricane xlt2 ampsole": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|teva hurricane xlt2": {
@@ -10030,7 +10032,7 @@
    "ua": null
   },
   "kasta|6pm|the north face north down fleece-lined short parka": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|steve madden elise": {
@@ -10050,7 +10052,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york do it all fine grain leather zip tote bag": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|steve madden leni": {
@@ -10502,7 +10504,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's club c double shoes": {
-   "t": 1797066094,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|stuart weitzman cece block slide 50": {
@@ -10522,7 +10524,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's club c revenge vintage shoes": {
-   "t": 1797066094,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|veronica beard cassiel slide sandals": {
@@ -10530,7 +10532,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's highstreet high-rise pants": {
-   "t": 1797066094,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|shopify|reebok engine a 26 basketball shoes": {
@@ -10542,7 +10544,7 @@
    "ua": null
   },
   "kasta|shopify|reebok nano x5 edge training shoes": {
-   "t": 1797066094,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|shopify|reebok engine lt shoes": {
@@ -10666,7 +10668,7 @@
    "ua": null
   },
   "kasta|6pm|vince ali thong sandals": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|tommy bahama canyon beach orcas ombre": {
@@ -11102,7 +11104,7 @@
    "ua": null
   },
   "kasta|6pm|the north face aphrodite arise skort": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|the north face ruby jacket": {
@@ -11376,7 +11378,7 @@
    "ua": null
   },
   "kasta|6pm|veronica beard carmina woven cord strappy sandals": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|joe's jeans the billie barrel": {
@@ -11846,7 +11848,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden illia": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|ugg bailey bow ii": {
@@ -12040,7 +12042,7 @@
    "ua": null
   },
   "kasta|zappos|michael kors tanner large reversible packble tote": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|zappos|oakley fuel cell polarized": {
@@ -12300,7 +12302,7 @@
    "ua": null
   },
   "kasta|6pm|sperry ao 2 eye": {
-   "t": 1797115541,
+   "t": 1797203222,
    "ua": null
   },
   "kasta|6pm|cole haan clarice tall boots": {
@@ -12510,9 +12512,45 @@
   "kasta|6pm|naturalizer mavis": {
    "t": 1797199503,
    "ua": null
+  },
+  "kasta|6pm|free people jade gladiator": {
+   "t": 1797203222,
+   "ua": null
+  },
+  "kasta|6pm|cole haan maggie 75mm booties": {
+   "t": 1797203222,
+   "ua": null
+  },
+  "kasta|6pm|cole haan willa boot 75 mm": {
+   "t": 1797203222,
+   "ua": null
+  },
+  "kasta|6pm|cole haan zerogrand rexanna lace-to-toe sneakers": {
+   "t": 1797203222,
+   "ua": null
+  },
+  "kasta|6pm|nydj 4\" hem wide leg jeans in breezy palms": {
+   "t": 1797203222,
+   "ua": null
+  },
+  "kasta|6pm|nydj wide leg side godets jeans in sunset villa": {
+   "t": 1797203222,
+   "ua": null
+  },
+  "kasta|6pm|mizuno sweep 6": {
+   "t": 1797203222,
+   "ua": null
+  },
+  "kasta|6pm|moon boot mezzaluna quilted mid wp": {
+   "t": 1797203222,
+   "ua": null
+  },
+  "kasta|6pm|allsaints underground sneakers": {
+   "t": 1797203222,
+   "ua": null
   }
  },
  "failed": {},
- "last_run": 1797199443,
+ "last_run": 1797203204,
  "last_loud": "2026-12-13"
 }
