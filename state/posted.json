@@ -3949,7 +3949,7 @@
     "btn_text": "🛒 <b>adidas Crossknit DPR</b> — 3 309 грн"
    },
    "link_id": "4f600f9f521c",
-   "checked": 1797760411
+   "checked": 1797785707
   },
   "6pm:9957157": {
    "t": 1797590695,
@@ -4008,7 +4008,7 @@
     "btn_text": "🛒 <b>Johnston &amp; Murphy Addison Buckle Strap Wedge</b> — 3 329 грн"
    },
    "link_id": "ac3dc86ab29c",
-   "checked": 1797760411
+   "checked": 1797785707
   },
   "6pm:9967735": {
    "t": 1797614070,
@@ -4027,7 +4027,7 @@
     "btn_text": "🛒 <b>Marc Fisher LTD Valinda</b> — 3 419 грн"
    },
    "link_id": "f58aabc6cb30",
-   "checked": 1797760411
+   "checked": 1797785707
   },
   "6pm:10009768": {
    "t": 1797618013,
@@ -4200,7 +4200,7 @@
     "btn_text": "🛒 <b>Naturalizer Rena2 Wide Calf Boots</b> — 4 709 грн"
    },
    "link_id": "c1d91a0ce20a",
-   "checked": 1797760411
+   "checked": 1797785707
   },
   "6pm:10019501": {
    "t": 1797756225,
@@ -4218,7 +4218,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Paige Mason Ankle</b> — 4 389 грн"
    },
-   "link_id": "11e215d84476"
+   "link_id": "11e215d84476",
+   "checked": 1797785707
   },
   "6pm:9916078": {
    "t": 1797756225,
@@ -4236,7 +4237,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Naturalizer Deesha - Wide Calf Boot</b> — 5 159 грн"
    },
-   "link_id": "05f3d863f6fe"
+   "link_id": "05f3d863f6fe",
+   "checked": 1797785707
   },
   "6pm:9733897": {
    "t": 1797760418,
@@ -4254,7 +4256,9 @@
     "kind": "album",
     "btn_text": "🛒 <b>Brooks Ghost 15</b> — 3 429 грн"
    },
-   "link_id": "f1f8cea90457"
+   "link_id": "f1f8cea90457",
+   "checked": 1797785707,
+   "sold": 1797785707
   },
   "6pm:9518363": {
    "t": 1797760418,
@@ -4272,7 +4276,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Merrell Encore 4 Bluff Polar Waterproof</b> — 3 479 грн"
    },
-   "link_id": "08948cc4ae75"
+   "link_id": "08948cc4ae75",
+   "checked": 1797785707
   },
   "6pm:9863320": {
    "t": 1797768072,
@@ -5110,7 +5115,7 @@
    "ua": null
   },
   "kasta|zappos|ugg lowmel spotted": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|steve madden reyes": {
@@ -5240,7 +5245,7 @@
    "ua": null
   },
   "kasta|6pm|skechers reggae fest - fantasy": {
-   "t": 1797643255,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|skechers keepsakes cozy - cozy mid hands free slip-ins": {
@@ -5372,7 +5377,7 @@
    "ua": null
   },
   "kasta|zappos|vans old skool wide": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 croco": {
@@ -5404,7 +5409,7 @@
    "ua": null
   },
   "kasta|zappos|vans knu skool": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|vans knu skool elastic lace bolt": {
@@ -5578,7 +5583,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic lined glitter clogs": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 warmwair grizzly leather boots": {
@@ -5614,7 +5619,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|crocs classic platform clog": {
@@ -5650,7 +5655,7 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 pascal": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|crocs classic i am clogs": {
@@ -6204,7 +6209,7 @@
    "ua": null
   },
   "kasta|zappos|the north face 1996 retro nuptse jacket": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|steve madden gizmo": {
@@ -6486,7 +6491,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york deco vibrant buds crossbody tote bag": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden faroh": {
@@ -6498,11 +6503,11 @@
    "ua": null
   },
   "kasta|zappos|steve madden tia": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco pebbled leather large satchel": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden boardwalk": {
@@ -6510,7 +6515,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york bond smooth leather shoulder bag": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden levity": {
@@ -6518,7 +6523,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york dakota croc embossed leather medium convertible shoulder bag": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden brienna": {
@@ -6534,11 +6539,11 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york deco snake embossed leather small tulip tote": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden dandi": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco crinkle metallic leather chain shoulder": {
@@ -6550,11 +6555,11 @@
    "ua": null
   },
   "kasta|zappos|steve madden jessie": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|kate spade new york bond smooth leather mini bag": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden karlson": {
@@ -6562,7 +6567,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. heritage backpack": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden alyse": {
@@ -6570,7 +6575,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. classic xl backpack": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden robyn": {
@@ -6582,7 +6587,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. pop quiz backpack": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden hunny": {
@@ -6590,7 +6595,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. survey backpack": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden lizah boot": {
@@ -6598,7 +6603,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. little america backpack": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden andromeda": {
@@ -6606,7 +6611,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. little america mid backpack": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden toryn": {
@@ -6638,7 +6643,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. lego classic xl backpack": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden sunshine": {
@@ -6646,7 +6651,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. lego retreat small backpack": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden zaloma": {
@@ -6654,7 +6659,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. minecraft classic xl backpack": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|herschel supply co. kingston backpack": {
@@ -6678,7 +6683,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. herschel heritage kids backpack": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|herschel supply co. peanuts classic xl backpack twill": {
@@ -6694,7 +6699,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. retreat backpack": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|michael kors dakota small convertible pocket crossbody": {
@@ -6794,7 +6799,7 @@
    "ua": null
   },
   "kasta|zappos|kate spade new york deco colorblocked pebbled leather medium crossbody tote": {
-   "t": 1796944822,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|kate spade new york halo glazed leather crossbody": {
@@ -7062,11 +7067,11 @@
    "ua": null
   },
   "kasta|6pm|vans old skool stackform": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|vans old skool stackform": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 bex buckle": {
@@ -7716,7 +7721,7 @@
    "ua": null
   },
   "kasta|zappos|crocs lego creativity clog": {
-   "t": 1797637638,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|steve madden snipe": {
@@ -7856,7 +7861,7 @@
    "ua": null
   },
   "kasta|zappos|ugg tazz spotted": {
-   "t": 1796911963,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|steve madden krista": {
@@ -8270,7 +8275,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden millo": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden stage": {
@@ -8282,7 +8287,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden decatur": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden graya": {
@@ -11172,11 +11177,11 @@
    "ua": null
   },
   "kasta|shopify|steve madden carli bag black": {
-   "t": 1797690883,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|shopify|steve madden delphy lace-up black leather": {
-   "t": 1797694462,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|shopify|steve madden delphy lace-up tan suede": {
@@ -12490,7 +12495,7 @@
    "ua": null
   },
   "kasta|6pm|tory burch parker convertible shoulder bag": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|6pm|timberland allington 6\\\\\\\" lace-up": {
@@ -12606,7 +12611,7 @@
    "ua": null
   },
   "kasta|zappos|steve madden elainie": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|shopify|reebok dmx recovery walking slides": {
@@ -13330,7 +13335,7 @@
    "ua": null
   },
   "kasta|6pm|birkenstock arizona big buckle - oiled leather": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|steve madden chivan": {
@@ -14546,7 +14551,7 @@
    "ua": null
   },
   "kasta|zappos|crocs disney© maui classic clogs": {
-   "t": 1797443651,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|zappos|sorel ambler fireside chukka waterproof": {
@@ -14758,39 +14763,39 @@
    "ua": null
   },
   "kasta|shopify|steve madden arla bag natural": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|shopify|steve madden signify gift set black": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|shopify|steve madden mel gift set brown distressed": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|shopify|steve madden signify gift set gold": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|shopify|steve madden signify gift set silver": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|shopify|steve madden mel gift set black": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|shopify|steve madden signify gift set dark cherry": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|shopify|steve madden rosie red satin": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|shopify|steve madden juliana bag bronze": {
-   "t": 1797698224,
+   "t": 1797785721,
    "ua": null
   },
   "kasta|shopify|steve madden woodside chestnut suede": {
@@ -15787,6 +15792,6 @@
   }
  },
  "failed": {},
- "last_run": 1797781996,
+ "last_run": 1797785707,
  "last_loud": "2026-12-20"
 }
