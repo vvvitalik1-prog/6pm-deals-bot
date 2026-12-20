@@ -4296,6 +4296,42 @@
     "btn_text": "🛒 <b>Dolce Vita Maze</b> — 3 309 грн"
    },
    "link_id": "db1111fe5755"
+  },
+  "6pm:9849991": {
+   "t": 1797788982,
+   "slot": "sized",
+   "offer": 3529,
+   "key": "splendid maisie chocolate",
+   "name": "Splendid Maisie",
+   "url": "https://www.6pm.com/p/splendid-maisie-chocolate/product/9849991/color/18",
+   "source": "6pm",
+   "color": "Chocolate",
+   "cap": "<b>Splendid — Maisie</b>\nКолір: Chocolate\nРозміри: 6.5, 10\n\n💰 <b>3 529 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Splendid",
+   "msgs": {
+    "cap": 2370,
+    "btn": 2375,
+    "kind": "album",
+    "btn_text": "🛒 <b>Splendid Maisie</b> — 3 529 грн"
+   },
+   "link_id": "93ec0a3384a3"
+  },
+  "6pm:9981081": {
+   "t": 1797788982,
+   "slot": "sized",
+   "offer": 3889,
+   "key": "franco sarto jaxon warm camel brown suede",
+   "name": "Franco Sarto Jaxon",
+   "url": "https://www.6pm.com/p/franco-sarto-jaxon-warm-camel-brown-suede/product/9981081/color/1093821",
+   "source": "6pm",
+   "color": "Warm Camel Brown Suede",
+   "cap": "<b>Franco Sarto — Jaxon</b>\nКолір: Warm Camel Brown Suede\nРозміри: 9.5, 11\n\n💰 <b>3 889 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Franco_Sarto",
+   "msgs": {
+    "cap": 2376,
+    "btn": 2381,
+    "kind": "album",
+    "btn_text": "🛒 <b>Franco Sarto Jaxon</b> — 3 889 грн"
+   },
+   "link_id": "cebcea04c3ee"
   }
  },
  "ua_cache": {
@@ -5199,7 +5235,7 @@
    "ua": null
   },
   "kasta|6pm|new balance 327 new-b hook & loop": {
-   "t": 1797698224,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|hoka clifton 10": {
@@ -5329,7 +5365,7 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 y": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|zappos|on cloudmonster 2": {
@@ -5559,7 +5595,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic crafted vegan suede clogs": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal warm lined": {
@@ -6213,7 +6249,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden gizmo": {
-   "t": 1797192158,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|zappos|the north face metropolis parka": {
@@ -6241,7 +6277,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden mino": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|zappos|michael kors jet set small east west phone crossbody": {
@@ -7047,7 +7083,7 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman dayna demi wedge": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|stuart weitzman nudist wrap 50": {
@@ -7877,11 +7913,11 @@
    "ua": null
   },
   "kasta|6pm|vince eyelash crew neck sweater": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|stuart weitzman nudist poppy block 75": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|eileen fisher peruvian cotton blend v-neck sweater": {
@@ -9021,7 +9057,7 @@
    "ua": null
   },
   "kasta|6pm|vince eris": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|vince omega": {
@@ -9471,7 +9507,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden eckley": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|steve madden khelan": {
@@ -10431,7 +10467,7 @@
    "ua": null
   },
   "kasta|6pm|paige sasha 32\" in laurena embellished": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|franco sarto misty": {
@@ -11185,11 +11221,11 @@
    "ua": null
   },
   "kasta|shopify|steve madden delphy lace-up tan suede": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|steve madden delphy spotted leopard": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|steve madden delphy black leather": {
@@ -11197,19 +11233,19 @@
    "ua": null
   },
   "kasta|shopify|steve madden elide bag olive": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|steve madden elide bag mustard": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|steve madden elide bag distressed brown": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|steve madden cierra bag mustard": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|steve madden scoop bag champagne": {
@@ -11397,55 +11433,55 @@
    "ua": null
   },
   "kasta|shopify|reebok men's nano 2.0 training shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok women's club c 85 vintage shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok men's zigwild trail 6 shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok men's zig futaura 1.0 shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok women's nano x5 training shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok nano pro training shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok nano x4 training shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok women's princess shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok women's freestyle lo shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok men's club c 85 shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok men's club c golf shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok women's nfx trainer 2 training shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok instapump sliver": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok club c revenge vintage shoes": {
@@ -11693,7 +11729,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's bb 1000 shoes": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok women's club c grounds uk shoes": {
@@ -11965,7 +12001,7 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman dayna wedge slide": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|reebok men's logo relaxed fleece pants": {
@@ -12433,7 +12469,7 @@
    "ua": null
   },
   "kasta|6pm|stuart weitzman vinnie 50 slingback": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|zappos|sam edelman penny": {
@@ -12683,7 +12719,7 @@
    "ua": null
   },
   "kasta|6pm|veronica beard carmina woven cord strappy sandals": {
-   "t": 1797694462,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|joe's jeans the billie barrel": {
@@ -12775,7 +12811,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic lined clogs": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|crocs classic star wars grogu clogs": {
@@ -13907,7 +13943,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden naxos": {
-   "t": 1797614070,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|steve madden colette mini bag black denim": {
@@ -14799,19 +14835,19 @@
    "ua": null
   },
   "kasta|shopify|steve madden woodside chestnut suede": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|steve madden theia suede bag chocolate": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|steve madden wystan chestnut": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|shopify|steve madden helga bag tan multi": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|steve madden cinthia": {
@@ -15119,15 +15155,15 @@
    "ua": null
   },
   "kasta|6pm|steve madden sia": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|steve madden bella": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|zappos|sorel 1964 pac nylon waterproof": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|marc fisher ltd valinda": {
@@ -15439,7 +15475,7 @@
    "ua": null
   },
   "kasta|6pm|the north face apex bionic 3 jacket": {
-   "t": 1797702375,
+   "t": 1797788982,
    "ua": null
   },
   "kasta|6pm|paige cindy in elevated": {
@@ -15789,9 +15825,33 @@
   "kasta|zappos|nydj faux leather baseball jacket": {
    "t": 1797776803,
    "ua": null
+  },
+  "kasta|6pm|hoka bondi 8": {
+   "t": 1797788982,
+   "ua": null
+  },
+  "kasta|6pm|the north face class v 5\" shorts": {
+   "t": 1797788982,
+   "ua": null
+  },
+  "kasta|6pm|steve madden chevoit": {
+   "t": 1797788982,
+   "ua": null
+  },
+  "kasta|6pm|steve madden speedstr": {
+   "t": 1797788982,
+   "ua": null
+  },
+  "kasta|6pm|steve madden ajay": {
+   "t": 1797788982,
+   "ua": null
+  },
+  "kasta|6pm|franco sarto jaxon": {
+   "t": 1797788982,
+   "ua": null
   }
  },
  "failed": {},
- "last_run": 1797785707,
+ "last_run": 1797788982,
  "last_loud": "2026-12-20"
 }
