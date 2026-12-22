@@ -3723,7 +3723,7 @@
     "btn_text": "🛒 <b>Sam Edelman Linnie</b> — 3 429 грн"
    },
    "link_id": "2c6b92e548ec",
-   "checked": 1797938122
+   "checked": 1797965281
   },
   "6pm:10056629": {
    "t": 1797513887,
@@ -3742,7 +3742,7 @@
     "btn_text": "🛒 <b>Veronica Beard Asha 95 Piping Strappy Sandals</b> — 5 049 грн"
    },
    "link_id": "d951f71a40e6",
-   "checked": 1797938122
+   "checked": 1797965281
   },
   "6pm:9995857": {
    "t": 1797522152,
@@ -3875,7 +3875,7 @@
     "btn_text": "🛒 <b>Eileen Fisher Cozy Brushed Terry Hug Funnel Neck Top</b> — 3 109 грн"
    },
    "link_id": "ef3665e97b00",
-   "checked": 1797938122
+   "checked": 1797965281
   },
   "6pm:9829304": {
    "t": 1797537200,
@@ -3914,7 +3914,7 @@
     "btn_text": "🛒 <b>Naturalizer Rena</b> — 4 699 грн"
    },
    "link_id": "317c4e4c990a",
-   "checked": 1797938122
+   "checked": 1797965281
   },
   "6pm:10009891": {
    "t": 1797546993,
@@ -4340,7 +4340,7 @@
     "btn_text": "🛒 <b>Franco Sarto Jaxon</b> — 3 889 грн"
    },
    "link_id": "cebcea04c3ee",
-   "checked": 1797938122
+   "checked": 1797965281
   },
   "6pm:10033220": {
    "t": 1797808557,
@@ -4530,7 +4530,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Free People Benji Relaxed Wide Legs</b> — 2 649 грн"
    },
-   "link_id": "f4fbfda0c928"
+   "link_id": "f4fbfda0c928",
+   "checked": 1797965281
   },
   "shop:www.stevemadden.com:7167773507717": {
    "t": 1797944079,
@@ -4585,6 +4586,24 @@
     "btn_text": "🛒 <b>Johnston &amp; Murphy Lindsey Ring Slingback</b> — 3 509 грн"
    },
    "link_id": "6ff47941feff"
+  },
+  "6pm:9889945": {
+   "t": 1797965293,
+   "slot": "sized",
+   "offer": 4109,
+   "key": "cole haan hampshire buckle bootie british tan leather",
+   "name": "Cole Haan Hampshire Buckle Bootie",
+   "url": "https://www.6pm.com/p/cole-haan-hampshire-buckle-bootie-british-tan-leather/product/9889945/color/1785",
+   "source": "6pm",
+   "color": "British Tan Leather",
+   "cap": "<b>Cole Haan — Hampshire Buckle Bootie</b>\nКолір: British Tan Leather\nРозміри: 5\n\n💰 <b>4 109 грн</b> — з доставкою в Україну, все включено\nУ США зараз −75% від звичайної ціни\n\n🇺🇸 Магазин: США\n🔗 Посилання на товар — 100 грн: замовляєте самі будь-яким зручним вам сервісом доставки з США.\n🛒 Під ключ — ціна вище: замовимо за вас.\nОплата — лише після того, як менеджер підтвердить наявність товару і вашого розміру.\nОригінал під замовлення: товар замовляється на ваше ім'я та адресу прямо з офіційного американського сайту і доставляється Новою поштою до вашого відділення за 2–3 тижні.\nПередоплата 100%. Повернення чи обмін у американський магазин ви оформлюєте самостійно, тож перевірте розмір перед оплатою.\n\n#взуття #жіноче_взуття #Cole_Haan",
+   "msgs": {
+    "cap": 2459,
+    "btn": 2464,
+    "kind": "album",
+    "btn_text": "🛒 <b>Cole Haan Hampshire Buckle Bootie</b> — 4 109 грн"
+   },
+   "link_id": "d84adc4a25ea"
   }
  },
  "ua_cache": {
@@ -5528,7 +5547,7 @@
    "ua": null
   },
   "kasta|6pm|skechers reggae fest - fantasy": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|skechers keepsakes cozy - cozy mid hands free slip-ins": {
@@ -5612,7 +5631,7 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 y": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|on cloudmonster 2": {
@@ -5660,7 +5679,7 @@
    "ua": null
   },
   "kasta|zappos|vans old skool wide": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 croco": {
@@ -5692,7 +5711,7 @@
    "ua": null
   },
   "kasta|zappos|vans knu skool": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|vans knu skool elastic lace bolt": {
@@ -5842,7 +5861,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic crafted vegan suede clogs": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal warm lined": {
@@ -5866,7 +5885,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic lined glitter clogs": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 warmwair grizzly leather boots": {
@@ -5894,7 +5913,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal deboss floral": {
-   "t": 1797747770,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|crocs squishmallows classic clogs": {
@@ -5902,7 +5921,7 @@
    "ua": null
   },
   "kasta|zappos|dr. martens 1460 pascal": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|crocs classic platform clog": {
@@ -5938,7 +5957,7 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 pascal": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|crocs classic i am clogs": {
@@ -6420,7 +6439,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden hestonn": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|steve madden pecos": {
@@ -6496,7 +6515,7 @@
    "ua": null
   },
   "kasta|6pm|steve madden gizmo": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|the north face metropolis parka": {
@@ -6774,7 +6793,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york deco vibrant buds crossbody tote bag": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden faroh": {
@@ -6786,11 +6805,11 @@
    "ua": null
   },
   "kasta|zappos|steve madden tia": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco pebbled leather large satchel": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden boardwalk": {
@@ -6798,7 +6817,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york bond smooth leather shoulder bag": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden levity": {
@@ -6806,7 +6825,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york dakota croc embossed leather medium convertible shoulder bag": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden brienna": {
@@ -6822,11 +6841,11 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york deco snake embossed leather small tulip tote": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden dandi": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|kate spade new york deco crinkle metallic leather chain shoulder": {
@@ -6842,7 +6861,7 @@
    "ua": null
   },
   "kasta|6pm|kate spade new york bond smooth leather mini bag": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden karlson": {
@@ -6850,7 +6869,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. heritage backpack": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden alyse": {
@@ -6858,7 +6877,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. classic xl backpack": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden robyn": {
@@ -6870,7 +6889,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. pop quiz backpack": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden hunny": {
@@ -6878,7 +6897,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. survey backpack": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden lizah boot": {
@@ -6886,7 +6905,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. little america backpack": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden andromeda": {
@@ -6894,7 +6913,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. little america mid backpack": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden toryn": {
@@ -6926,7 +6945,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. lego classic xl backpack": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|steve madden sunshine": {
@@ -6966,7 +6985,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. herschel heritage kids backpack": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|herschel supply co. peanuts classic xl backpack twill": {
@@ -6982,7 +7001,7 @@
    "ua": null
   },
   "kasta|6pm|herschel supply co. retreat backpack": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|michael kors dakota small convertible pocket crossbody": {
@@ -7350,11 +7369,11 @@
    "ua": null
   },
   "kasta|6pm|vans old skool stackform": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|vans old skool stackform": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 bex buckle": {
@@ -7362,7 +7381,7 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 pascal bex fl": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|moon boot moon247 xlace": {
@@ -8004,7 +8023,7 @@
    "ua": null
   },
   "kasta|zappos|crocs lego creativity clog": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|steve madden snipe": {
@@ -11136,7 +11155,7 @@
    "ua": null
   },
   "kasta|zappos|michael kors lynn espadrille sandals": {
-   "t": 1797768072,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|teva hurricane daybreaker rp": {
@@ -11456,7 +11475,7 @@
    "ua": null
   },
   "kasta|shopify|steve madden carli bag wine": {
-   "t": 1797871941,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|shopify|steve madden carli bag black": {
@@ -12778,7 +12797,7 @@
    "ua": null
   },
   "kasta|6pm|tory burch parker convertible shoulder bag": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|timberland allington 6\\\\\\\" lace-up": {
@@ -13058,7 +13077,7 @@
    "ua": null
   },
   "kasta|6pm|crocs classic lined clogs": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|crocs classic star wars grogu clogs": {
@@ -15032,7 +15051,7 @@
    "ua": null
   },
   "kasta|shopify|steve madden eleve knit pink satin": {
-   "t": 1797871941,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|shopify|steve madden marisol bag gold plisse": {
@@ -15396,15 +15415,15 @@
    "ua": null
   },
   "kasta|6pm|steve madden sia": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|steve madden bella": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|zappos|sorel 1964 pac nylon waterproof": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|marc fisher ltd valinda": {
@@ -15716,7 +15735,7 @@
    "ua": null
   },
   "kasta|6pm|the north face apex bionic 3 jacket": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|paige cindy in elevated": {
@@ -16076,11 +16095,11 @@
    "ua": null
   },
   "kasta|6pm|steve madden chevoit": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|steve madden speedstr": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|steve madden ajay": {
@@ -16348,27 +16367,27 @@
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 leather lace-up boots": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 floral deboss": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|dr. martens 1460 hearts+stars": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|sorel ambler fireside chukka waterproof": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|the north face 24/7 s/s tee reg": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|the north face glacier fleece pants": {
-   "t": 1797876745,
+   "t": 1797965293,
    "ua": null
   },
   "kasta|6pm|steve madden cassi": {
@@ -16994,9 +17013,13 @@
   "kasta|6pm|paige cindy in saint martin": {
    "t": 1797956693,
    "ua": null
+  },
+  "kasta|zappos|crocs classic unfurgettable lined clogs, fuzzy slippers": {
+   "t": 1797965293,
+   "ua": null
   }
  },
  "failed": {},
- "last_run": 1797960008,
+ "last_run": 1797965281,
  "last_loud": "2026-12-22"
 }
