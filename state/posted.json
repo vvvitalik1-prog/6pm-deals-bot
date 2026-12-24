@@ -4741,7 +4741,8 @@
     "kind": "album",
     "btn_text": "🛒 <b>Paige Tatum 32&quot; In Cambre</b> — 3 549 грн"
    },
-   "link_id": "c500ecae04f6"
+   "link_id": "c500ecae04f6",
+   "checked": 1798116807
   },
   "6pm:9979808": {
    "t": 1798110531,
@@ -7741,7 +7742,7 @@
    "ua": null
   },
   "kasta|zappos|dolce vita b.ntcd": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|splendid livie stripe pullover": {
@@ -7805,7 +7806,7 @@
    "ua": null
   },
   "kasta|zappos|dolce vita baiden": {
-   "t": 1798005707,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|calvin klein daveiro": {
@@ -7821,7 +7822,7 @@
    "ua": null
   },
   "kasta|zappos|frye connor venetian": {
-   "t": 1797989234,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|sam edelman sylvia wide calf": {
@@ -7877,7 +7878,7 @@
    "ua": null
   },
   "kasta|zappos|sanctuary haven jacket": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|naturalizer think royln x naturalizer: crosswalk boot - water repellent": {
@@ -7901,7 +7902,7 @@
    "ua": null
   },
   "kasta|zappos|free people suns out bootcut jumpsuit": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|sam edelman reese": {
@@ -7909,7 +7910,7 @@
    "ua": null
   },
   "kasta|zappos|johnston & murphy connelly plain toe boots": {
-   "t": 1796733536,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|ag mari mid-rise slim straight crop jeans in marina blue": {
@@ -7989,7 +7990,7 @@
    "ua": null
   },
   "kasta|zappos|ag melinda high-rise ultra wide palazzo jeans in catalina": {
-   "t": 1798005707,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|dolce vita elizza confetti": {
@@ -8561,7 +8562,7 @@
    "ua": null
   },
   "kasta|zappos|tory burch jessa loafers": {
-   "t": 1797989234,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|crocs friends classic clogs": {
@@ -8573,7 +8574,7 @@
    "ua": null
   },
   "kasta|zappos|cole haan go-to janece dress boots": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|cole haan originalgrand max platform sneakers": {
@@ -8835,7 +8836,7 @@
    "ua": null
   },
   "kasta|zappos|seychelles meet me halfway": {
-   "t": 1798005707,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|ag adria low rise baggy wide leg in mondrian": {
@@ -8991,7 +8992,7 @@
    "ua": null
   },
   "kasta|zappos|ag sydney mid-rise stovepipe in recoup": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|sam edelman arlo": {
@@ -9115,7 +9116,7 @@
    "ua": null
   },
   "kasta|zappos|dolce vita nedi": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|steve madden westport": {
@@ -9375,7 +9376,7 @@
    "ua": null
   },
   "kasta|zappos|dolce vita mirla": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|calvin klein smocked commuter floral dropwaist": {
@@ -10563,7 +10564,7 @@
    "ua": null
   },
   "kasta|zappos|veronica beard nima": {
-   "t": 1798005707,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|marc fisher ltd lenore": {
@@ -10757,7 +10758,7 @@
    "ua": null
   },
   "kasta|zappos|lauren ralph lauren beaded netting sleeveless cocktail dress": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|vince ikat tie-dye cowl cami dress": {
@@ -10789,7 +10790,7 @@
    "ua": null
   },
   "kasta|zappos|cole haan georgette tall boots": {
-   "t": 1798005707,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|dolce vita faye": {
@@ -10829,7 +10830,7 @@
    "ua": null
   },
   "kasta|zappos|johnston & murphy addison asymmetrical wedge": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|dolce vita wanika-045": {
@@ -12179,7 +12180,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's floatzig 2 running shoes": {
-   "t": 1797866435,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|shopify|reebok men's classic leather ripple shoes": {
@@ -12255,7 +12256,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's club c double shoes": {
-   "t": 1797866435,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|stuart weitzman cece block slide 50": {
@@ -12275,7 +12276,7 @@
    "ua": null
   },
   "kasta|shopify|reebok men's club c revenge vintage shoes": {
-   "t": 1797866435,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|veronica beard cassiel slide sandals": {
@@ -12283,11 +12284,11 @@
    "ua": null
   },
   "kasta|shopify|reebok women's highstreet high-rise pants": {
-   "t": 1797866435,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|shopify|reebok engine a 26 basketball shoes": {
-   "t": 1798013106,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|veronica beard margaux slides": {
@@ -12311,7 +12312,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's phase advantage tennis shoes": {
-   "t": 1798013106,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|paige mason ankle in vail": {
@@ -12515,7 +12516,7 @@
    "ua": null
   },
   "kasta|zappos|tory burch eyelet toe ring sandals": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|calvin klein short sleeve scuba crepe zipper neck sheath": {
@@ -12531,7 +12532,7 @@
    "ua": null
   },
   "kasta|zappos|tory burch jessa two band sandals": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|johnston & murphy christine cross band sandals": {
@@ -12639,7 +12640,7 @@
    "ua": null
   },
   "kasta|zappos|tory burch studded mule": {
-   "t": 1797989234,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|splendid carissa twill pants": {
@@ -12787,7 +12788,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's oversized crewneck sweatshirt": {
-   "t": 1798013106,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|madewell embroidered pull-on shorts in poplin": {
@@ -12977,11 +12978,11 @@
    "ua": null
   },
   "kasta|zappos|lauren ralph lauren metallic off-the-shoulder cocktail dress": {
-   "t": 1798005707,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|lauren ralph lauren ribbed sleeveless mockneck sweater dress": {
-   "t": 1798005707,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|sam edelman jace": {
@@ -12997,7 +12998,7 @@
    "ua": null
   },
   "kasta|zappos|splendid stella linen trim pants": {
-   "t": 1798005707,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|vince vega strappy": {
@@ -13915,7 +13916,7 @@
    "ua": null
   },
   "kasta|zappos|veronica beard clea wedge thong sandals": {
-   "t": 1798005707,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|naturalizer rena": {
@@ -13927,7 +13928,7 @@
    "ua": null
   },
   "kasta|zappos|madewell mini straw basket bag": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|allsaints staffa sandals": {
@@ -13939,7 +13940,7 @@
    "ua": null
   },
   "kasta|zappos|allsaints ellie western sandals": {
-   "t": 1797989234,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|vince monterey derby shoes": {
@@ -13951,7 +13952,7 @@
    "ua": null
   },
   "kasta|zappos|vince clarita raffia slide": {
-   "t": 1798005707,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|birkenstock boston clog soft footbed - suede": {
@@ -14059,7 +14060,7 @@
    "ua": null
   },
   "kasta|zappos|vince salma strappy sandals": {
-   "t": 1798005707,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|franco sarto a-delmira": {
@@ -14135,7 +14136,7 @@
    "ua": null
   },
   "kasta|zappos|dolce vita talisa": {
-   "t": 1797989234,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|cole haan calli single band sandal": {
@@ -14143,11 +14144,11 @@
    "ua": null
   },
   "kasta|zappos|vince helena raffia slingback sandals": {
-   "t": 1797989234,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|eileen fisher willow wedge": {
-   "t": 1798005707,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|zappos|sam edelman lyla": {
@@ -14319,7 +14320,7 @@
    "ua": null
   },
   "kasta|zappos|dolce vita kilian h2o wide calf": {
-   "t": 1797989234,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|nydj gracie wide leg jeans in secret hollow": {
@@ -14327,7 +14328,7 @@
    "ua": null
   },
   "kasta|zappos|dolce vita halley-003": {
-   "t": 1798019416,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|allsaints ellie western sandals": {
@@ -14971,7 +14972,7 @@
    "ua": null
   },
   "kasta|6pm|marc fisher ltd dru": {
-   "t": 1797717598,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|dolce vita kilian h2o": {
@@ -16127,7 +16128,7 @@
    "ua": null
   },
   "kasta|6pm|vince tommi loafer/moc shoes": {
-   "t": 1797760418,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|vince barbara jelly slide sandals": {
@@ -16779,7 +16780,7 @@
    "ua": null
   },
   "kasta|shopify|reebok women's freestyle hi zip shoes": {
-   "t": 1797929740,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|6pm|stuart weitzman soluxe hudson chukka": {
@@ -16899,7 +16900,7 @@
    "ua": null
   },
   "kasta|shopify|steve madden colette bag chocolate": {
-   "t": 1797944079,
+   "t": 1798116810,
    "ua": null
   },
   "kasta|shopify|steve madden riggs faux fur bag natural": {
@@ -17685,9 +17686,33 @@
   "kasta|shopify|steve madden mishell bag natural multi": {
    "t": 1798113551,
    "ua": null
+  },
+  "kasta|shopify|steve madden vexa bag rust": {
+   "t": 1798116810,
+   "ua": null
+  },
+  "kasta|shopify|steve madden lucee black": {
+   "t": 1798116810,
+   "ua": null
+  },
+  "kasta|6pm|cole haan marisol footbed sandals": {
+   "t": 1798116810,
+   "ua": null
+  },
+  "kasta|6pm|calvin klein galiana": {
+   "t": 1798116810,
+   "ua": null
+  },
+  "kasta|6pm|vince oasis edge paint-w lace-up shoes": {
+   "t": 1798116810,
+   "ua": null
+  },
+  "kasta|6pm|vince la runner-w slip-on shoes": {
+   "t": 1798116810,
+   "ua": null
   }
  },
  "failed": {},
- "last_run": 1798113488,
+ "last_run": 1798116807,
  "last_loud": "2026-12-24"
 }
